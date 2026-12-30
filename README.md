@@ -203,13 +203,13 @@ C'est la dalle la plus contrastée : 247 m de dénivelé et une pente supérieur
 Une analyse séparée compare les plans archéologiques publiés de ces deux hameaux gallo-romains au relief LiDAR :
 
 - [le rapport](datasets/bannwald-wasserwald/analyse/RAPPORT.md), produit avec `scripts/analyser_wasserwald.py` ;
-- [la vue 3D interactive](datasets/bannwald-wasserwald/analyse/vue_3d.html), produite avec `scripts/visualiser_3d.py`.
+- [la vue 3D interactive](https://cedric-jung.eu/archeo-lidar/wasserwald/) ([fichier](datasets/bannwald-wasserwald/analyse/vue_3d.html)), produite avec `scripts/visualiser_3d.py`.
 
 ## Pour aller plus loin : Garrebourg
 
 [Le rapport sur Garrebourg](datasets/garrebourg/analyse/RAPPORT.md) étudie les vestiges autour du village, hors zones urbanisées d'après OpenStreetMap. Il est produit avec `scripts/analyser_garrebourg.py`.
 
-Quatre secteurs peu étudiés (Schlossgarten, Schlossberg, Langenbust, Holtzacker) ont [leur propre rapport](datasets/garrebourg/analyse_non_zones_recherchees/analyse_lidar/RAPPORT.md) et [une vue 3D interactive](datasets/garrebourg/analyse_non_zones_recherchees/analyse_lidar/vue_3d.html), produite avec `scripts/visualiser_3d_secteurs.py`.
+Quatre secteurs peu étudiés (Schlossgarten, Schlossberg, Langenbust, Holtzacker) ont [leur propre rapport](datasets/garrebourg/analyse_non_zones_recherchees/analyse_lidar/RAPPORT.md) et [une vue 3D interactive](https://cedric-jung.eu/archeo-lidar/garrebourg/) ([fichier](datasets/garrebourg/analyse_non_zones_recherchees/analyse_lidar/vue_3d.html)), produite avec `scripts/visualiser_3d_secteurs.py`.
 
 ## Pourquoi tant de barres rocheuses ?
 

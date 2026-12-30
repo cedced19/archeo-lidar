@@ -1,0 +1,40 @@
+# Publie les vues 3D sur GitHub Pages.
+# Réglage requis une fois : Settings > Pages > Source > GitHub Actions.
+name: Publier les vues 3D
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - site/**
+      - datasets/**/vue_3d.html
+      - .github/workflows/pages.yml
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+
+jobs:
+  publier:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploiement.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+      - name: Assembler le site
+        run: |
+          mkdir -p _site/wasserwald _site/garrebourg
+          cp site/index.html _site/
+          cp datasets/bannwald-wasserwald/analyse/vue_3d.html _site/wasserwald/index.html
+          cp datasets/garrebourg/analyse_non_zones_recherchees/analyse_lidar/vue_3d.html _site/garrebourg/index.html
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: _site
+      - id: deploiement
+        uses: actions/deploy-pages@v5

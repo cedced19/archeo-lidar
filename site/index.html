@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vues 3D du relief LiDAR</title>
+<style>
+  :root { --encre:#22302b; --doux:#5b6963; --papier:#fbfaf6; --trait:#d9d8cf; --actif:#1d5c4a; }
+  * { box-sizing:border-box; }
+  body { margin:0; min-height:100vh; padding:48px 20px; font:16px/1.5 "Segoe UI", system-ui, sans-serif; color:var(--encre); background:linear-gradient(#b9cdd6, #e9ece4 70%); }
+  main { max-width:640px; margin:0 auto; }
+  h1 { font-size:28px; line-height:1.25; margin:0 0 8px; }
+  h2 { font-size:19px; line-height:1.3; margin:0 0 4px; color:var(--actif); }
+  p { margin:0; }
+  .vue { display:block; margin-top:16px; padding:18px 20px; color:inherit; text-decoration:none; background:var(--papier); border:1px solid var(--trait); border-radius:8px; }
+  .vue:hover { border-color:var(--actif); }
+  a:focus-visible { outline:3px solid #1f6fd6; outline-offset:2px; }
+  .note { margin-top:24px; font-size:14px; }
+  .note a { color:var(--actif); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Vues 3D du relief LiDAR</h1>
+  <p>Le sol sous la forêt, autour de Garrebourg et du Wasserwald. Chaque vue pèse moins de 20 Mo et peut mettre quelques secondes à s'ouvrir.</p>
+  <a class="vue" href="wasserwald/">
+    <h2>Wasserwald et Bannwald</h2>
+    <p>Deux hameaux gallo-romains sous la forêt, avec les plans archéologiques publiés drapés sur le relief.</p>
+  </a>
+  <a class="vue" href="garrebourg/">
+    <h2>Garrebourg, secteurs peu étudiés</h2>
+    <p>Schlossgarten, Schlossberg, Langenbust et Holtzacker : ce que montre le relief, lieu par lieu.</p>
+  </a>
+  <p class="note">Relief : IGN, LiDAR HD, Licence Ouverte 2.0. Plans du Wasserwald et du Bannwald : <a href="https://hal.science/hal-01007619v1">Meyer et Nüsslein, 2014</a>. Rapports et scripts : <a href="https://github.com/cedced19/archeo-lidar">dépôt GitHub</a>.</p>
+</main>
+</body>
+</html>
