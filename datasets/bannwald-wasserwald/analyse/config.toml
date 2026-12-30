@@ -1,0 +1,156 @@
+# Réglages de l'analyse Wasserwald / Bannwald.
+# Toutes les positions terrain sont en mètres (E, N) depuis l'origine ci-dessous (Lambert-93).
+# Les positions sur les plans sont en points PDF (1/72 pouce), page affichée, y vers le bas.
+origine = [1014000, 6854000]
+pdf = "sources/meyer-nusslein-2014-habitats-parcellaires-vosges-du-nord.pdf"
+
+# --- Plans à caler ---------------------------------------------------------
+# recherche : décalage maximal accepté (m) entre un mur du plan et le relief.
+[plans.wasserwald]
+titre = "Wasserwald, plan d'après F. Pétry (fig. 6)"
+page = 5
+cadre = [53, 521, 540, 755]
+modele = "similitude"
+recherche = 12
+site = [1130, 180, 1960, 760]
+vue = [1130, 195, 1960, 770]
+etiquettes = [["Viehweg", 1345, 520], ["L1", 1480, 575], ["L2", 1412, 580], ["M", 1462, 484], ["T", 1602, 432],
+  ["C", 1626, 484], ["B", 1662, 584], ["Z", 1268, 588], ["Sanctuaire", 1592, 648], ["Tombes", 1660, 742],
+  ["Tombes", 1838, 582], ["Enclos 1972", 1450, 652]]
+# [x_pdf, y_pdf, E, N]
+reperes = [
+  [259.20, 623.04, 1619, 537], [222.00, 622.08, 1500, 514], [168.72, 648.48, 1364, 399],
+  [194.64, 666.96, 1467, 364], [131.52, 706.08, 1292, 213], [155.04, 616.56, 1297, 492],
+  [155.04, 602.16, 1296, 525], [325.92, 628.56, 1808, 562], [333.12, 644.16, 1850, 528],
+]
+
+[plans.wasserwald.noms]      # numéros des tracés dans murs_wasserwald.csv
+"Viehweg (deux murs)" = [20, 23, 32]
+"Voie ouest" = [24, 25, 26, 27, 28, 29]
+"Voie est et sanctuaire" = [30, 31, 91]
+"Mur SO n° 1" = [61, 62]
+"Mur SO n° 2" = [47]
+"Mur SO intermédiaire" = [348, 349]
+"Mur transversal SO" = [350]
+"Enclos du bâtiment T" = [48, 49, 50, 51]
+"Enclos des bâtiments M" = [81]
+"Parcelles NO (L1, L2, 1972)" = [67, 73, 77, 100, 102]
+"Murs de l'angle NO" = [64, 347, 65, 63]
+"Petits bâtiments" = [59, 66, 74, 82, 83, 98, 125, 233, 288, 309, 311]
+
+[plans.bannwald]
+titre = "Bannwald, plan d'après le relevé de 1858 (fig. 32)"
+page = 28
+cadre = [465, 40, 640, 285]
+modele = "affine"
+recherche = 30
+site = [150, 650, 760, 2000]
+vue = [150, 650, 760, 2000]
+route = [698, 699]        # voie antique suivie par la route forestière actuelle
+etiquettes = [["Sanctuaire", 270, 770], ["Voie", 335, 860], ["Nœud de murs", 625, 1560], ["Enclos", 335, 1690]]
+reperes = [
+  [592.56, 141.96, 558, 1540], [594.60, 130.56, 564, 1596], [585.00, 158.16, 522, 1400],
+  [578.28, 145.20, 462, 1487], [571.56, 132.96, 415, 1580], [577.56, 137.16, 465, 1538],
+  [569.16, 110.16, 366, 1733], [552.60, 178.80, 355, 1235], [562.56, 180.96, 388, 1222],
+  [555.60, 217.20, 376, 945], [573.96, 225.36, 480, 918], [554.76, 209.52, 347, 998],
+  [553.56, 234.96, 412, 829], [562.92, 239.52, 470, 820], [542.16, 238.56, 305, 772],
+  [537.36, 241.92, 275, 748], [570.96, 82.56, 368, 1912],
+]
+
+[plans.bannwald.noms]
+"Voie sud (deux murs)" = [675, 676]
+"Sanctuaire" = [677, 679, 836]
+"Murs est de la voie" = [680, 681]
+"Murs ouest de la voie" = [678, 682, 683, 685, 687]
+"Mur de la terrasse centrale" = [686]
+"Nœud de murs" = [690, 691, 692]
+"Murs est du nœud" = [693, 694]
+"Murs sous le chaos rocheux" = [688, 689]
+"Murs au sud de l'enclos nord" = [695, 696, 697]
+"Voie nord" = [698, 699]
+"Autres murs nord" = [700, 702, 799]
+
+[sanctuaires.wasserwald]
+titre = "Sanctuaire du Wasserwald"
+cadre = [355, 288, 440, 410]
+emprise = [1555, 585, 1665, 700]
+# S mur / voie ; angle SO ; coude de la voie au NE
+reperes = [[408.0, 370.2, 1610, 634], [361.1, 381.2, 1579.5, 623], [420.8, 322.6, 1613, 672]]
+
+[sanctuaires.bannwald]
+titre = "Sanctuaire du Bannwald"
+cadre = [412, 625, 530, 710]
+emprise = [255, 690, 365, 805]
+# angles NO, NE, SO ; extrémité ouest du mur sud
+reperes = [[460.4, 631.2, 305, 773], [514.7, 640.4, 345, 767], [442.4, 672.7, 292, 744], [417.9, 667.2, 275, 749]]
+
+# --- Formes du relief absentes des plans ------------------------------------
+# coupe : [E1, N1, E2, N2] ; trait : tracé lu sur le relief
+[[nouveau]]
+id = "A"
+titre = "Enclos à l'est du sanctuaire"
+emprise = [1600, 585, 1715, 700]
+trait = [[[1617, 661], [1631, 665], [1655, 673], [1688, 665], [1692, 640]]]
+coupe = [1635, 678, 1643, 656]
+[[nouveau]]
+id = "B"
+titre = "Longue levée vers l'est"
+emprise = [1605, 560, 1805, 760]
+trait = [[[1617, 597], [1645, 612], [1675, 631], [1700, 638], [1760, 652], [1850, 676], [2000, 712]]]
+coupe = [1655, 632, 1669, 610]
+[[nouveau]]
+id = "C"
+titre = "Tertre à cuvette centrale"
+emprise = [1530, 285, 1630, 385]
+trait = []
+coupe = [1565, 333, 1593, 333]
+[[nouveau]]
+id = "D"
+titre = "Structure creuse ovale"
+emprise = [415, 1115, 515, 1215]
+trait = []
+coupe = [444, 1158, 478, 1158]
+[[nouveau]]
+id = "E"
+titre = "Structure creuse rectangulaire"
+emprise = [430, 1155, 530, 1255]
+trait = []
+coupe = [483, 1222, 480, 1192]
+[[nouveau]]
+id = "F"
+titre = "Annexe au nord-est du sanctuaire"
+emprise = [290, 725, 390, 825]
+trait = []
+coupe = [330, 775, 360, 772]
+
+[[nouveau]]
+id = "G"
+titre = "Mur nord-sud, col ouest"
+emprise = [660, 390, 810, 540]
+trait = [[[746, 520], [730, 420]]]
+coupe = [724, 480, 756, 475]
+[[nouveau]]
+id = "H"
+titre = "Long talus est-ouest"
+emprise = [940, 455, 1090, 605]
+trait = [[[900, 530], [1040, 530], [1170, 515]]]
+coupe = [1000, 550, 1000, 512]
+
+# Secteur « non relevé » entre les deux hameaux : tracés lus sur le relief
+[secteur]
+titre = "Gross-Limmersberg, entre les deux hameaux"
+emprise = [560, 200, 1230, 580]
+murs = [
+  ["G", [[746, 520], [738, 470], [730, 420]]], ["G", [[718, 390], [709, 360], [700, 330], [699, 285], [698, 240]]],
+  ["I", [[897, 520], [893, 490], [885, 460]]], ["J", [[1130, 422], [1125, 385], [1122, 305]]],
+  ["L", [[1176, 512], [1173, 475], [1163, 440]]],
+]
+talus = [["H", [[900, 530], [1040, 530], [1100, 523], [1170, 515]]], ["M", [[702, 236], [745, 233], [780, 236]]]]
+
+# Ouvrages connus, pour comparaison
+[[temoin]]
+titre = "Viehweg du Wasserwald (E 1650)"
+coupe = [1652, 556, 1656, 526]
+[[temoin]]
+titre = "Voie du Bannwald (N 715)"
+coupe = [305, 725, 334, 707]

@@ -1,0 +1,42 @@
+﻿num,troncon,element,E,N,longueur_m,note_m,decalage_m,p,classe
+675,2,Voie sud (deux murs),310.424,688.21,91,0.103,18.795,0.133,incertain
+675,3,Voie sud (deux murs),342.209,774.064,90,0.086,25.5,0.272,non détecté
+675,4,Voie sud (deux murs),359.305,862.788,90,0.132,15.443,0.06,incertain
+675,5,Voie sud (deux murs),367.921,953.461,90,0.096,28.657,0.186,incertain
+676,1,Voie sud (deux murs),357.171,952.221,93,0.099,29.47,0.156,incertain
+676,2,Voie sud (deux murs),347.213,859.067,92,0.13,10.062,0.06,incertain
+677,1,Sanctuaire,318.491,772.53,82,0.085,14.151,0.13,incertain
+677,2,Sanctuaire,316.629,724.772,81,0.109,17.103,0.159,incertain
+678,1,Murs ouest de la voie,255.799,674.519,111,0.055,13.829,0.262,non détecté
+679,1,Sanctuaire,301.866,746.01,41,0.125,7.5,0.076,incertain
+680,1,Murs est de la voie,414.791,813.561,69,0.102,29.887,0.037,détecté
+681,1,Murs est de la voie,464.422,929.087,90,0.097,25.544,0.027,détecté
+681,2,Murs est de la voie,386.003,937.417,89,0.113,12.728,0.02,détecté
+682,1,Murs ouest de la voie,334.023,994.081,73,0.09,12.369,0.09,incertain
+683,1,Murs ouest de la voie,231.308,1056.267,131,0.05,6.364,0.259,non détecté
+685,1,Murs ouest de la voie,341.8,1069.014,60,0.037,18.31,0.867,non détecté
+686,1,Mur de la terrasse centrale,379.388,1107.862,99,0.075,22.5,0.272,non détecté
+686,2,Mur de la terrasse centrale,392.533,1207.085,99,0.12,28.853,0.076,incertain
+686,3,Mur de la terrasse centrale,392.69,1306.633,98,0.081,15.945,0.213,non détecté
+687,1,Murs ouest de la voie,361.967,1218.439,64,0.047,26.196,0.575,non détecté
+688,1,Murs sous le chaos rocheux,442.092,1216.501,102,0.067,28.302,0.415,non détecté
+689,1,Murs sous le chaos rocheux,487.286,1272.702,31,0.137,28.46,0.136,incertain
+690,1,Nœud de murs,493.936,1444.901,91,0.114,25.632,0.023,détecté
+690,2,Nœud de murs,530.623,1362.927,90,0.071,29.547,0.286,non détecté
+691,1,Nœud de murs,540.414,1462.799,120,0.107,24.418,0.086,incertain
+692,1,Nœud de murs,575.303,1497.7,82,0.087,25.894,0.066,incertain
+692,2,Nœud de murs,555.902,1573.725,81,0.09,28.539,0.219,non détecté
+693,1,Murs est du nœud,730.091,1438.067,94,0.06,16.155,0.239,non détecté
+694,1,Murs est du nœud,639.278,1441.94,69,0.035,28.853,0.837,non détecté
+695,1,Murs au sud de l'enclos nord,434.623,1555.253,46,0.109,15.945,0.086,incertain
+696,1,Murs au sud de l'enclos nord,404.067,1584.825,22,0.13,25.544,0.233,non détecté
+697,1,Murs au sud de l'enclos nord,353.081,1606.355,80,0.092,13.583,0.063,incertain
+698,1,Voie nord,426.026,1752.833,85,0.139,9.605,0.02,sous la route
+699,1,Voie nord,446.915,1824.956,79,0.077,23.286,0.316,sous la route
+699,2,Voie nord,470.196,1897.639,78,0.094,28.539,0.219,sous la route
+699,3,Voie nord,457.622,1895.775,78,0.077,11.715,0.339,sous la route
+699,4,Voie nord,438.468,1823.896,78,0.056,28.539,0.618,sous la route
+700,1,Autres murs nord,492.537,1901.741,47,0.12,30.0,0.11,incertain
+702,1,Autres murs nord,570.812,1705.818,54,0.096,23.431,0.12,incertain
+799,1,Autres murs nord,403.994,1707.874,71,0.111,18.125,0.01,détecté
+836,1,Sanctuaire,322.139,765.457,28,0.095,25.544,0.638,non détecté

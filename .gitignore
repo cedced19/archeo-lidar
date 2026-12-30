@@ -6,3 +6,7 @@ __pycache__/
 datasets/bannwald-wasserwald/bannwald-wasserwald.zip
 datasets/garrebourg/garrebourg.zip
 datasets/phalsbourg-trois-maisons/phalsbourg.zip
+datasets/garrebourg/garrebourg_MNS.zip
+.gitignore
+datasets/phalsbourg-trois-maisons/phalsbourg_MNT.zip
+datasets/garrebourg/garrebourg_MNT.zip

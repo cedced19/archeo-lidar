@@ -1,0 +1,77 @@
+﻿num,troncon,element,E,N,longueur_m,note_m,decalage_m,p,classe
+20,1,Viehweg (deux murs),1906.89,531.971,90,0.122,6.708,0.03,détecté
+20,2,Viehweg (deux murs),1825.038,543.952,90,0.098,4.743,0.003,détecté
+20,3,Viehweg (deux murs),1742.619,550.719,90,0.116,5.408,0.033,détecté
+20,4,Viehweg (deux murs),1658.0,534.047,90,0.104,1.5,0.033,détecté
+20,5,Viehweg (deux murs),1570.86,522.614,90,0.091,11.424,0.063,incertain
+20,6,Viehweg (deux murs),1481.782,516.573,90,0.092,6.0,0.083,incertain
+20,7,Viehweg (deux murs),1392.464,509.178,90,0.098,10.817,0.056,incertain
+20,8,Viehweg (deux murs),1307.679,478.707,90,0.105,5.408,0.05,détecté
+20,9,Viehweg (deux murs),1225.299,441.879,90,0.059,9.0,0.203,non détecté
+23,1,Viehweg (deux murs),1228.337,447.763,86,0.064,12.0,0.189,incertain
+23,2,Viehweg (deux murs),1307.029,483.773,86,0.105,11.424,0.033,détecté
+23,3,Viehweg (deux murs),1388.356,512.376,86,0.08,11.424,0.11,incertain
+23,4,Viehweg (deux murs),1471.721,523.382,85,0.074,11.424,0.14,incertain
+24,1,Voie ouest,1489.16,561.661,50,0.05,5.408,0.316,non détecté
+25,1,Voie ouest,1479.451,612.274,48,0.075,9.605,0.093,incertain
+26,1,Voie ouest,1476.965,658.919,44,0.095,10.92,0.053,incertain
+27,1,Voie ouest,1483.839,666.796,24,0.106,4.743,0.123,incertain
+28,1,Voie ouest,1480.367,637.977,32,0.091,4.743,0.11,incertain
+29,1,Voie ouest,1490.456,578.834,78,0.051,12.0,0.159,incertain
+30,1,Voie est et sanctuaire,1533.557,523.076,97,0.095,7.5,0.03,détecté
+30,2,Voie est et sanctuaire,1604.003,556.958,96,0.077,4.743,0.073,incertain
+30,3,Voie est et sanctuaire,1600.07,643.983,96,0.056,12.0,0.203,non détecté
+30,4,Voie est et sanctuaire,1585.856,706.1,96,0.059,12.0,0.123,incertain
+31,1,Voie est et sanctuaire,1593.747,712.511,83,0.069,10.062,0.08,incertain
+31,2,Voie est et sanctuaire,1605.022,653.62,83,0.063,9.487,0.106,incertain
+31,3,Voie est et sanctuaire,1612.395,574.294,83,0.086,8.485,0.043,détecté
+31,4,Voie est et sanctuaire,1664.643,543.191,83,0.109,4.243,0.06,incertain
+31,5,Voie est et sanctuaire,1746.9,556.347,82,0.115,10.92,0.03,détecté
+32,1,Viehweg (deux murs),1844.062,538.77,73,0.099,10.817,0.017,détecté
+32,2,Viehweg (deux murs),1913.392,537.669,73,0.123,11.715,0.033,détecté
+47,1,Mur SO n° 2,1429.055,233.267,99,0.06,7.5,0.123,incertain
+47,2,Mur SO n° 2,1483.992,316.615,99,0.096,8.485,0.037,détecté
+47,3,Mur SO n° 2,1538.095,400.351,99,0.064,10.92,0.06,incertain
+47,4,Mur SO n° 2,1582.824,489.337,99,0.074,6.0,0.066,incertain
+48,1,Enclos du bâtiment T,1576.635,442.133,91,0.064,5.408,0.126,incertain
+49,1,Enclos du bâtiment T,1576.767,406.865,26,0.109,11.715,0.07,incertain
+50,1,Enclos du bâtiment T,1589.608,370.874,43,0.073,4.743,0.159,incertain
+51,1,Enclos du bâtiment T,1543.652,371.301,36,0.087,8.746,0.163,incertain
+59,1,Petits bâtiments,1607.688,482.56,26,0.104,11.424,0.186,incertain
+61,1,Mur SO n° 1,1413.129,473.778,82,0.096,11.424,0.033,détecté
+61,2,Mur SO n° 1,1365.905,405.455,82,0.117,10.817,0.017,détecté
+61,3,Mur SO n° 1,1328.735,332.911,81,0.138,11.715,0.007,détecté
+61,4,Mur SO n° 1,1308.831,253.69,81,0.124,8.078,0.017,détecté
+62,1,Mur SO n° 1,1295.093,208.281,22,0.146,9.605,0.023,détecté
+63,1,Murs de l'angle NO,1258.976,442.708,22,0.114,3.0,0.143,incertain
+64,1,Murs de l'angle NO,1148.072,518.063,109,0.103,7.649,0.02,détecté
+65,1,Murs de l'angle NO,1281.602,579.481,38,0.113,3.0,0.047,détecté
+66,1,Petits bâtiments,1286.965,576.022,15,0.12,4.243,0.186,incertain
+67,1,"Parcelles NO (L1, L2, 1972)",1431.798,577.236,108,0.04,9.0,0.199,incertain
+73,1,"Parcelles NO (L1, L2, 1972)",1390.806,594.003,67,0.072,11.424,0.163,incertain
+73,2,"Parcelles NO (L1, L2, 1972)",1322.899,585.952,67,0.104,9.124,0.106,incertain
+74,1,Petits bâtiments,1308.605,615.397,18,0.099,4.243,0.392,non détecté
+77,1,"Parcelles NO (L1, L2, 1972)",1452.456,602.423,54,0.101,4.743,0.086,incertain
+81,1,Enclos des bâtiments M,1460.494,495.91,78,0.081,2.121,0.126,incertain
+82,1,Petits bâtiments,1466.41,495.442,12,0.11,12.0,0.485,non détecté
+83,1,Petits bâtiments,1455.916,499.581,20,0.111,11.424,0.306,non détecté
+91,1,Voie est et sanctuaire,1580.477,637.402,66,0.071,9.124,0.143,incertain
+98,1,Petits bâtiments,1532.815,605.389,16,0.056,9.487,0.787,non détecté
+100,1,"Parcelles NO (L1, L2, 1972)",1434.872,556.645,59,0.049,11.424,0.392,non détecté
+102,1,"Parcelles NO (L1, L2, 1972)",1449.752,624.427,54,0.085,12.0,0.113,incertain
+104,1,,1512.595,641.178,55,0.063,12.0,0.199,incertain
+111,1,,1643.345,714.428,70,0.072,4.243,0.126,incertain
+125,1,Petits bâtiments,1659.343,568.649,23,0.102,6.708,0.233,non détecté
+233,1,Petits bâtiments,1835.47,512.698,18,0.143,9.487,0.153,incertain
+282,1,,1609.553,720.964,15,0.11,11.424,0.193,incertain
+283,1,,1607.664,708.039,35,0.099,8.485,0.08,incertain
+288,1,Petits bâtiments,1521.887,609.58,13,0.103,7.649,0.266,non détecté
+309,1,Petits bâtiments,1710.961,583.109,46,0.086,9.124,0.189,incertain
+311,1,Petits bâtiments,1737.553,607.757,33,0.073,6.0,0.282,non détecté
+312,1,,1714.286,596.455,44,0.126,12.0,0.037,détecté
+347,1,Murs de l'angle NO,1299.345,508.381,46,0.102,1.5,0.037,détecté
+348,1,Mur SO intermédiaire,1482.582,414.521,45,0.049,10.92,0.442,non détecté
+349,1,Mur SO intermédiaire,1436.833,335.775,131,0.047,2.121,0.133,incertain
+350,1,Mur transversal SO,1408.477,384.536,95,0.088,4.5,0.06,incertain
+385,1,,1932.315,273.959,22,0.054,7.649,0.698,non détecté
+389,1,,1893.147,265.052,26,0.051,11.715,0.691,non détecté

@@ -1,0 +1,18 @@
+﻿forme,titre,longueur_coupe_m,bosse_max_m,creux_max_m,longueur_trace_m
+A,Enclos à l'est du sanctuaire,23.25,0.288,-0.271,
+B,Longue levée vers l'est,26.0,0.482,-0.165,
+C,Tertre à cuvette centrale,28.0,1.761,-0.076,
+D,Structure creuse ovale,34.0,0.816,-0.04,
+E,Structure creuse rectangulaire,30.0,0.597,-0.021,
+F,Annexe au nord-est du sanctuaire,30.0,1.056,-0.158,
+G,"Mur nord-sud, col ouest",32.25,0.363,-0.032,
+H,Long talus est-ouest,38.0,0.079,-1.067,
+témoin,Viehweg du Wasserwald (E 1650),30.25,0.654,-0.085,
+témoin,Voie du Bannwald (N 715),34.0,0.881,-0.298,
+G,"Gross-Limmersberg, entre les deux hameaux (murs)",,,,101.272
+G,"Gross-Limmersberg, entre les deux hameaux (murs)",,,,152.664
+I,"Gross-Limmersberg, entre les deux hameaux (murs)",,,,61.314
+J,"Gross-Limmersberg, entre les deux hameaux (murs)",,,,117.393
+L,"Gross-Limmersberg, entre les deux hameaux (murs)",,,,73.522
+H,"Gross-Limmersberg, entre les deux hameaux (talus)",,,,270.863
+M,"Gross-Limmersberg, entre les deux hameaux (talus)",,,,78.233

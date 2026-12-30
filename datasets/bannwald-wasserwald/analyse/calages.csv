@@ -1,0 +1,5 @@
+﻿plan,reperes,echelle_m_par_pt,echelle_min,echelle_max,rotation_deg,ecart_moyen_m,ecart_max_m,ecart_croise_m,note_plan_m,note_hasard_moy_m,note_hasard_max_m,p_ensemble
+wasserwald,9,3.013,3.013,3.013,12.812,6.931,12.816,8.898,0.017,0.007,0.012,0.003
+bannwald,17,6.823,6.467,7.198,8.85,17.827,29.881,21.795,0.022,0.012,0.02,0.003
+sanctuaire wasserwald (fig. 34),3,0.715,0.715,0.715,10.188,1.412,1.888,nan,,,,
+sanctuaire bannwald (fig. 34),4,0.718,0.718,0.718,-0.782,0.696,0.989,1.725,,,,
