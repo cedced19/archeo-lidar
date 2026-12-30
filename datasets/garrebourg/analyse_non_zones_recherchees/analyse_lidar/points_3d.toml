@@ -1,0 +1,210 @@
+# Lieux cliquables de la vue 3D. E, N : mètres depuis l'origine de config.toml (1 010 000 ; 6 852 000).
+# recul : distance de la caméra (m) ; azimut : direction du regard (0 = vers le nord, 90 = vers l'est).
+# court : nom affiché sur le relief. images : extrait d'une photo ancienne (cadre en mètres) ou coupe de config.toml.
+emprise = [300, 1300, 2300, 3650]     # carte du rapport, élargie à l'est jusqu'aux enclos du Schladen
+entourer = [[1676, 3212, 26], [1635, 3268.5, 7]]     # E, N, rayon : double tas et anneau de 7 m
+
+[page]
+titre = "Garrebourg, secteurs peu étudiés"
+exposant = 1.3        # au-dessus de 1, les couleurs d'altitude détaillent surtout les hauteurs
+accueil_titre = "Quatre secteurs peu étudiés autour de Garrebourg"
+accueil = [
+  "Schlossgarten, Schlossberg, Langenbust et Holtzacker : ce que montre le relief, lieu par lieu.",
+  "Aucune forme ne peut être attribuée aux Alamans. Le relief seul ne donne ni date ni peuple, et des maisons en bois ou des tombes à plat ne s'y voient presque pas.",
+  "Le relief vient du LiDAR HD de l'IGN, relevé en février 2022 : les arbres et les maisons ont été retirés.",
+]
+# vise : E, N, recul (m), azimut, plongée (degrés)
+vues = [
+  { id = "ensemble", nom = "Ensemble", vise = [1300, 2400, 3500, 15, 40] },
+  { id = "holtzacker", nom = "Holtzacker", vise = [740, 1600, 800, 0, 42] },
+  { id = "schlossberg", nom = "Schlossberg", vise = [590, 2420, 850, 60, 34] },
+  { id = "langenbust", nom = "Langenbust", vise = [1690, 3230, 1000, 0, 42] },
+  { id = "schlossgarten", nom = "Schlossgarten", vise = [1500, 1550, 520, 0, 42] },
+  { id = "dessus", nom = "Du dessus", vise = [1300, 2475, 3450, 0, 88.5] },
+]
+
+[page.genres]
+secteur = { coul = "#1f6fd6", court = "Secteur étudié", long = "Secteur étudié", prioritaire = true }
+lidar = { coul = "#f2b705", court = "Lu sur le relief, non vérifié", long = "Forme lue sur le relief, non vérifiée sur place" }
+temoin = { coul = "#1c9a5b", court = "Site gallo-romain publié, pour comparer", long = "Site gallo-romain publié, pour comparer" }
+
+[[point]]
+titre = "Schlossgarten"
+genre = "secteur"
+E = 1510
+N = 1545
+recul = 420
+azimut = 0
+texte = "Le « jardin du château » du cadastre. On n'y voit ni fossé ni enceinte, seulement des terrasses, des maisons et un remblai. Presque toutes les maisons sont postérieures à la photo de 1950-1965."
+images = [{ photo = "schlossgarten_1950-1965", cadre = [1330, 1390, 1650, 1690], legende = "Le Schlossgarten et ses abords : deux bâtiments seulement dans le lieu-dit." }]
+
+[[point]]
+titre = "Holtzacker"
+genre = "secteur"
+E = 740
+N = 1690
+recul = 620
+azimut = 0
+texte = "Le « champ du bois ». Des terrasses de culture en éventail couvrent presque tout le lieu-dit. Elles suivent la pente et portaient encore des champs en lanières vers 1950-1965."
+images = [{ photo = "holtzacker_1950-1965", cadre = [480, 1540, 1070, 1850], legende = "Les champs en lanières, avant les maisons récentes." }]
+
+[[point]]
+titre = "Levées A et B, sud du Holtzacker"
+court = "Levées A et B"
+genre = "lidar"
+E = 648
+N = 1448
+recul = 230
+azimut = 340
+texte = "Ces deux levées de terre se rejoignent presque à angle droit et font environ 90 cm de haut. Elles sont probablement récentes, mais une limite de champ peut reprendre un mur plus ancien : elles méritent une visite."
+images = [
+  { coupe = "Levée A", legende = "Coupe de la levée A, pente générale retirée." },
+  { coupe = "Levée B", legende = "Coupe de la levée B, pente générale retirée." },
+]
+
+[[point]]
+titre = "Levées D à H, sud du Holtzacker"
+court = "Levées D à H"
+genre = "lidar"
+E = 725
+N = 1490
+recul = 260
+azimut = 0
+texte = "D et G se trouvent dans un bosquet déjà visible en 1950-1965. F longe le bord d'un champ de 1965-1980. Ce sont sans doute des pierres et de la terre repoussées en bord de parcelle."
+images = [
+  { photo = "holtzacker_1950-1965", cadre = [550, 1370, 830, 1580], legende = "Même endroit : bosquet et champs clairs." },
+  { photo = "holtzacker_1965-1980", cadre = [550, 1370, 830, 1580], legende = "Même endroit : le bosquet s'est étendu, les limites de champs ont changé." },
+  { coupe = "Levée F", legende = "Coupe de la levée F, pente générale retirée." },
+]
+
+[[point]]
+titre = "Schlossberg"
+genre = "secteur"
+E = 645
+N = 2470
+recul = 480
+azimut = 60
+texte = "Le « mont du château », un éperon boisé au-dessus de la Zorn. Sa crête porte une barre de rochers d'environ 95 m, puis un second rocher plus petit au nord. Aucune fortification n'est visible. Un petit poste de guet en bois, posé sur les rochers, ne se verrait pas."
+images = [{ photo = "schlossberg_1950-1965", cadre = [300, 2000, 820, 2660], legende = "L'éperon boisé. La crête va du nord au sud, à droite du centre de l'image." }]
+
+[[point]]
+titre = "Entaille dans la barre rocheuse"
+court = "Entaille du rocher"
+genre = "lidar"
+E = 651
+N = 2417
+recul = 170
+azimut = 70
+texte = "Une entaille de 3 m de profondeur sépare deux blocs. D'autres fentes semblables découpent le rocher : c'est probablement une cassure naturelle du grès."
+
+[[point]]
+titre = "Accès sud de l'éperon"
+court = "Accès sud"
+genre = "lidar"
+E = 645
+N = 2190
+recul = 300
+azimut = 0
+texte = "L'éperon rejoint ici le plateau. C'est l'endroit où l'on attendrait une défense, mais aucun fossé ni talus ne barre le passage."
+
+[[point]]
+titre = "Chemins en éventail du Schlossberg"
+court = "Chemins en éventail"
+genre = "lidar"
+E = 540
+N = 2310
+recul = 330
+azimut = 30
+texte = "Plusieurs chemins et chemins creux se rejoignent sur le versant ouest, et un talus bas d'environ 130 m y aboutit. Ce sont sans doute des chemins d'exploitation de la forêt. Certains peuvent être plus anciens."
+images = [
+  { photo = "schlossberg_1950-1965", cadre = [400, 2180, 700, 2430], legende = "Une coupe de bois au même endroit." },
+  { coupe = "Talus du Schlossberg", legende = "Coupe du talus, pente générale retirée." },
+]
+
+[[point]]
+titre = "Langenboest"
+genre = "secteur"
+E = 1780
+N = 2610
+recul = 720
+azimut = 0
+texte = "Les parcelles de ce nom au cadastre sont couvertes de terrasses, en partie cultivées vers 1950-1965. Une grande carrière entame le sud. Les vestiges décrits par Reusch en 1911 sont donc plus probablement dans la forêt, au nord."
+images = [{ photo = "langenboest_1950-1965", cadre = [1530, 2260, 2060, 2900], legende = "Les terrasses de Langenboest." }]
+
+[[point]]
+titre = "Talus droit à l'est"
+court = "Talus droit"
+genre = "lidar"
+E = 1955
+N = 3080
+recul = 230
+azimut = 320
+texte = "Un talus droit d'environ 60 m, entre Langenboest et le Langenbust. Son origine et sa date sont inconnues."
+
+[[point]]
+titre = "Langenbust, sommet boisé"
+court = "Langenbust"
+genre = "secteur"
+E = 1690
+N = 3300
+recul = 640
+azimut = 0
+texte = "Le secteur le plus intéressant. Reusch y signalait en 1911 des « vestiges d'habitations » et des carrés de pierres sèches. Le relief montre 245 tertres, dont 201 groupés, à voir avec le calque « Tertres détectés ». Leur densité est proche de celle du Schladen, un secteur gallo-romain : ce n'est donc pas un indice alaman."
+
+[[point]]
+titre = "Gradin ouest du Langenbust"
+court = "Gradin ouest"
+genre = "lidar"
+E = 1478
+N = 3270
+recul = 380
+azimut = 50
+texte = "Ce grand gradin fait penser à une enceinte. Mais il garde presque la même altitude sur environ 380 m, et aucun mur continu ne le borde : la plus longue crête suivie mesure 28 m. C'est plutôt un banc de grès, peut-être aménagé en terrasse. Une palissade ou un rempart entièrement arasé échapperait à ce test."
+images = [{ coupe = "Gradin ouest du Langenbust", altitude = true, legende = "Coupe d'ouest en est, en altitude réelle." }]
+
+[[point]]
+titre = "Gradin nord-est du Langenbust"
+court = "Gradin nord-est"
+genre = "lidar"
+E = 1862
+N = 3331
+recul = 300
+azimut = 290
+texte = "Le même type de rebord, de l'autre côté du sommet. Aucun mur ni fossé continu n'y a été trouvé."
+images = [{ coupe = "Gradin nord-est du Langenbust", altitude = true, legende = "Coupe d'ouest en est, en altitude réelle." }]
+
+[[point]]
+titre = "Double tas du Langenbust"
+court = "Double tas"
+genre = "lidar"
+E = 1676
+N = 3212
+recul = 170
+azimut = 0
+texte = "Deux tas allongés et parallèles, longs d'environ 45 m et hauts de 25 à 45 cm. Leur nature est inconnue. C'est l'un des premiers endroits à aller voir."
+images = [{ coupe = "Double tas du Langenbust", legende = "Coupe en travers des deux tas, pente générale retirée." }]
+
+[[point]]
+titre = "Anneau de 7 m du Langenbust"
+court = "Anneau de 7 m"
+genre = "lidar"
+E = 1635
+N = 3268
+recul = 110
+azimut = 0
+texte = "Un petit anneau ouvert à l'ouest, haut de moins de 40 cm. C'est le seul candidat pour les « carrés » de Reusch, mais il est trop effacé pour l'affirmer."
+images = [{ coupe = "Anneau de 7 m du Langenbust", legende = "Coupe d'ouest en est, pente générale retirée." }]
+
+[[point]]
+titre = "Schladen, enclos sacrés"
+court = "Schladen"
+genre = "temoin"
+E = 2131
+N = 1815
+recul = 330
+azimut = 0
+texte = "Deux enclos cultuels gallo-romains déjà publiés, de 33 à 40 m de côté. Leurs murs dépassent encore de 30 à 40 cm. Ils montrent à quoi ressemble un vrai mur arasé sur ce type de relief. Autour du sommet du Langenbust, la même recherche n'a trouvé aucun mur continu."
+images = [
+  { coupe = "Schladen n° 1", legende = "Coupe de l'enclos sud, pente générale retirée." },
+  { coupe = "Schladen n° 2", legende = "Coupe de l'enclos nord, pente générale retirée." },
+]

@@ -10,6 +10,8 @@ Analyse du relief du Schlossgarten, du Schlossberg, du Langenbust et du Holtzack
 - **Schlossberg : une crête rocheuse naturelle, sans fortification visible.** Le versant ouest porte en revanche des chemins creux non datés.
 - **Schlossgarten : rien d'ancien n'est lisible**, même en gardant cette fois les zones habitées.
 
+Une [vue 3D interactive](vue_3d.html) permet de parcourir toute la zone, d'y draper les photos anciennes et d'ouvrir une fiche pour chaque lieu. Elle s'ouvre dans un navigateur, sans connexion.
+
 ![Carte des secteurs](01_carte_secteurs.png)
 
 ## Comment lire ces résultats
@@ -114,8 +116,16 @@ Depuis la racine du projet, en une minute environ :
 uv run python scripts/analyser_secteurs_peu_etudies.py
 ```
 
+La vue 3D a son propre script, à lancer ensuite (environ 30 secondes) :
+
+```
+uv run python scripts/visualiser_3d_secteurs.py
+```
+
 | Fichier | Contenu |
 |---|---|
+| [vue_3d.html](vue_3d.html) | Vue 3D interactive, en un seul fichier |
+| [points_3d.toml](points_3d.toml) | Textes, vues et lieux cliquables de la vue 3D |
 | [config.toml](config.toml) | Secteurs, témoins, levées et coupes |
 | [secteurs.csv](secteurs.csv) | Tertres par secteur |
 | [tertres.csv](tertres.csv) | Position des tertres dans les secteurs étudiés |

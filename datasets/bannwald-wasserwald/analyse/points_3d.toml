@@ -4,6 +4,23 @@
 # images : page du PDF, cadre [x0, y0, x1, y1] en points, légende.
 emprise = [0, 100, 2100, 2100]
 
+[page]
+titre = "Wasserwald et Bannwald"
+exposant = 2.4        # au-dessus de 1, les couleurs d'altitude détaillent surtout les hauteurs, où sont les sites
+accueil_titre = "Deux hameaux gallo-romains sous la forêt"
+accueil = ["Le relief vient du LiDAR HD de l'IGN, relevé en février 2022 : les arbres ont été retirés. Les plans et les images viennent de l'étude de N. Meyer et A. Nüsslein (2014)."]
+# vise : E, N, recul (m), azimut, plongée (degrés)
+vues = [
+  { id = "ensemble", nom = "Ensemble", vise = [1050, 1050, 2500, 20, 36] },
+  { id = "wasserwald", nom = "Wasserwald", vise = [1530, 480, 900, 0, 42] },
+  { id = "bannwald", nom = "Bannwald", vise = [440, 1250, 1500, 20, 42] },
+  { id = "dessus", nom = "Du dessus", vise = [1050, 1100, 2900, 0, 88.5] },
+]
+
+[page.genres]
+plan = { coul = "#1f6fd6", court = "Connu des plans publiés", long = "Lieu connu des plans publiés" }
+lidar = { coul = "#f2b705", court = "Lu sur le relief, non vérifié", long = "Forme lue sur le relief, non vérifiée sur place" }
+
 [[point]]
 titre = "Viehweg, la voie principale"
 genre = "plan"

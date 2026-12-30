@@ -4,6 +4,7 @@
 
 À lancer après analyser_wasserwald.py, dont il reprend les réglages et les résultats.
 La page analyse/vue_3d.html s'ouvre dans un navigateur, sans connexion ni serveur.
+La page modele_3d.html est commune avec visualiser_3d_secteurs.py : titres, vues et calques viennent des données.
 """
 import base64
 import csv
@@ -21,6 +22,9 @@ from analyser_wasserwald import DOSSIER, SORTIE, Terrain, caler, lire_plan, tron
 ICI = Path(__file__).resolve().parent
 PAS = 2                 # maille du relief 3D (m) ; les images drapées gardent 0,5 m
 MICRO = 2.0             # micro-relief transmis à la page : borné à ± 2 m
+SOURCE = "Meyer et Nüsslein 2014, page {} du PDF."
+MURS = {"détecté": ("#1f6fd6", "solid", []), "incertain": ("#ffd23f", "dashed", [8, 3]),
+        "non détecté": ("#e0218a", "dotted", [3, 3]), "sous la route": ("#111111", "dotted", [3, 3])}
 
 
 def b64(octets):
@@ -68,6 +72,12 @@ def relief(terrain, emprise):
     }
 
 
+def calque(ident, nom, coul, actif=False, images=(), traits=(), ronds=(), legende=()):
+    """Un calque de la page : images drapées, traits et ronds en mètres locaux, sous-légende."""
+    return {"id": ident, "nom": nom, "coul": coul, "actif": actif, "images": list(images), "traits": list(traits),
+            "ronds": list(ronds), "legende": [dict(zip(("nom", "coul", "style"), l)) for l in legende]}
+
+
 def figure_transparente(doc, page, cadre, dpi, efface=None):
     """Extrait d'une page en encre sur fond transparent, pour le draper sur le relief."""
     p = doc[page - 1].get_pixmap(clip=pymupdf.Rect(cadre), dpi=dpi)
@@ -90,10 +100,10 @@ def draper(doc, reperes, modele, page, cadre, dpi, efface=None):
 
 
 def plans(doc, cfg):
-    calques = {"plan_wasserwald": [], "plan_bannwald": [], "plan_sanctuaires": []}
+    images = {"wasserwald": [], "bannwald": [], "sanctuaires": []}
     traces = []
     for nom, plan in cfg["plans"].items():
-        calques[f"plan_{nom}"].append(
+        images[nom].append(
             draper(doc, plan["reperes"], plan["modele"], plan["page"], plan["cadre"], 300, plan.get("legende")))
         vers, _ = caler(plan["reperes"], plan["modele"])
         fichier = SORTIE / f"murs_{nom}.csv"
@@ -106,16 +116,17 @@ def plans(doc, cfg):
                 continue
             for j, t in enumerate(troncons(vers(o["pts"]))):
                 if classe := classes.get((o["num"], j + 1)):
-                    traces.append({"classe": classe, "pts": t.round(1).tolist()})
+                    coul, _, tirets = MURS[classe]
+                    traces.append({"pts": t.round(1).tolist(), "coul": coul, "larg": 1.2, "tirets": tirets})
     for s in cfg["sanctuaires"].values():
-        calques["plan_sanctuaires"].append(draper(doc, s["reperes"], "similitude", 30, s["cadre"], 400))
-    return calques, traces
+        images["sanctuaires"].append(draper(doc, s["reperes"], "similitude", 30, s["cadre"], 400))
+    return images, traces
 
 
 def formes_lidar(cfg):
-    traits = [{"nom": f["id"], "pts": t} for f in cfg["nouveau"] if f["id"] in "AB" for t in f["trait"]]
-    traits += [{"nom": n, "pts": p} for n, p in cfg["secteur"]["murs"] + cfg["secteur"]["talus"]]
-    ronds = [{"nom": f["id"], "centre": [float(np.mean(f["coupe"][::2])), float(np.mean(f["coupe"][1::2]))],
+    traits = [{"pts": t} for f in cfg["nouveau"] if f["id"] in "AB" for t in f["trait"]]
+    traits += [{"pts": p} for _, p in cfg["secteur"]["murs"] + cfg["secteur"]["talus"]]
+    ronds = [{"centre": [float(np.mean(f["coupe"][::2])), float(np.mean(f["coupe"][1::2]))],
               "rayon": 13} for f in cfg["nouveau"] if f["id"] in "CDEF"]
     return {"traits": traits, "ronds": ronds}
 
@@ -125,23 +136,34 @@ def points(doc, liste):
         for im in p.setdefault("images", []):
             pix = doc[im["page"] - 1].get_pixmap(clip=pymupdf.Rect(im.pop("cadre")), dpi=220)
             im["src"] = image(Image.frombytes("RGB", (pix.width, pix.height), pix.samples), quality=84)
+            im["source"] = SOURCE.format(im.pop("page"))
     return liste
 
 
-def main():
+def ecrire_page(sortie, donnees):
+    page = (ICI / "modele_3d.html").read_text(encoding="utf-8")
+    page = page.replace("/*TITRE*/", donnees["page"]["titre"])
+    page = page.replace("/*THREE*/", (ICI / "vendor" / "three.bundle.min.js").read_text(encoding="utf-8"))
+    page = page.replace('"DONNEES"', json.dumps(donnees, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/"))
+    sortie.write_text(page, encoding="utf-8", newline="\n")
+    print(f"{sortie} : {sortie.stat().st_size / 1e6:.0f} Mo")
+
+
+def main(sortie=SORTIE / "vue_3d.html"):
     cfg = tomllib.loads((SORTIE / "config.toml").read_text(encoding="utf-8"))
     vue = tomllib.loads((SORTIE / "points_3d.toml").read_text(encoding="utf-8"))
     doc = pymupdf.open(SORTIE / cfg["pdf"])
     terrain = Terrain(DOSSIER / "bannwald-wasserwald.zip", cfg["origine"])
-    calques, murs = plans(doc, cfg)
-    donnees = {"relief": relief(terrain, vue["emprise"]), "calques": calques, "murs": murs,
-               "lidar": formes_lidar(cfg), "points": points(doc, vue["point"]), "origine": cfg["origine"]}
-    page = (ICI / "modele_3d.html").read_text(encoding="utf-8")
-    page = page.replace("/*THREE*/", (ICI / "vendor" / "three.bundle.min.js").read_text(encoding="utf-8"))
-    page = page.replace('"DONNEES"', json.dumps(donnees, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/"))
-    sortie = SORTIE / "vue_3d.html"
-    sortie.write_text(page, encoding="utf-8", newline="\n")
-    print(f"{sortie} : {sortie.stat().st_size / 1e6:.0f} Mo")
+    images, murs = plans(doc, cfg)
+    calques = [
+        calque("murs", "Murs du plan, selon le test", "#1f6fd6", True, traits=murs,
+               legende=[("Mur " + n, c, s) for n, (c, s, _) in MURS.items()]),
+        calque("lidar", "Formes absentes des plans", "#ff7a1a", True, **formes_lidar(cfg)),
+        calque("plan_wasserwald", "Plan du Wasserwald (fig. 6)", "#111", images=images["wasserwald"]),
+        calque("plan_bannwald", "Plan de 1858, Bannwald (fig. 32)", "#111", images=images["bannwald"]),
+        calque("plan_sanctuaires", "Plans des sanctuaires (fig. 34)", "#111", images=images["sanctuaires"])]
+    ecrire_page(sortie, {"page": vue["page"], "relief": relief(terrain, vue["emprise"]), "calques": calques,
+                         "points": points(doc, vue["point"])})
 
 
 if __name__ == "__main__":

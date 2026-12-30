@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Wasserwald et Bannwald en 3D</title>
+<title>/*TITRE*/ en 3D</title>
 <style>
-  :root { --encre:#22302b; --doux:#5b6963; --papier:#fbfaf6; --trait:#d9d8cf; --plan:#1f6fd6; --lidar:#f2b705; --actif:#1d5c4a; }
+  :root { --encre:#22302b; --doux:#5b6963; --papier:#fbfaf6; --trait:#d9d8cf; --actif:#1d5c4a; }
   * { box-sizing:border-box; }
   html, body { margin:0; height:100%; overflow:hidden; font:15px/1.5 "Segoe UI", system-ui, sans-serif; color:var(--encre); }
   body { background:linear-gradient(#b9cdd6, #e9ece4 70%); }
@@ -33,7 +33,6 @@
   #liste button { display:flex; gap:8px; align-items:center; width:100%; text-align:left; border-color:transparent; background:none; padding:3px 4px; }
   #liste button:hover, #liste button[aria-current=true] { background:#e8ece4; }
   .rond { width:11px; height:11px; border-radius:50%; flex:none; border:1.5px solid #fff; box-shadow:0 0 0 1px #0006; }
-  .plan { background:var(--plan); } .lidar { background:var(--lidar); }
   #reperes { position:absolute; inset:0; overflow:hidden; pointer-events:none; }
   .repere { position:absolute; left:0; top:0; pointer-events:auto; display:flex; gap:6px; align-items:center; padding:2px 9px 2px 6px; border-radius:20px; background:#fbfaf6e8; border:1px solid #0003; font-size:13px; white-space:nowrap; will-change:transform; }
   .repere.cache { opacity:.35; } .repere[aria-current=true] { background:var(--encre); color:#fff; z-index:2; }
@@ -55,15 +54,13 @@
 </style>
 </head>
 <body>
-<canvas id="scene" aria-label="Relief 3D du Wasserwald et du Bannwald"></canvas>
+<canvas id="scene" aria-label="Relief 3D : /*TITRE*/"></canvas>
 <div id="reperes"></div>
 
 <section id="reglages" class="panneau" aria-label="Réglages">
-  <h1>Wasserwald et Bannwald</h1>
+  <h1>/*TITRE*/</h1>
   <p class="note">Glisser pour tourner, clic droit pour déplacer, molette pour zoomer.</p>
-  <div class="rang" id="vues">
-    <button data-vue="ensemble">Ensemble</button><button data-vue="wasserwald">Wasserwald</button><button data-vue="bannwald">Bannwald</button><button data-vue="dessus">Du dessus</button>
-  </div>
+  <div class="rang" id="vues"></div>
 
   <h3>Couleurs</h3>
   <div id="modes">
@@ -95,7 +92,7 @@
 <script>
 "use strict";
 const $ = s => document.querySelector(s);
-const D = JSON.parse($("#donnees").textContent), R = D.relief;
+const D = JSON.parse($("#donnees").textContent), R = D.relief, PAGE = D.page;
 const [E0, N0, E1, N1] = R.emprise, CE = (E0 + E1) / 2, CN = (N0 + N1) / 2;
 const octets = t => Uint8Array.from(atob(t), c => c.charCodeAt(0));
 const Z = new Uint16Array(octets(R.z).buffer), M = new Int8Array(octets(R.m).buffer);
@@ -131,7 +128,7 @@ const tCalques = texture(new THREE.CanvasTexture(toile));
 const image = src => new Promise((ok, non) => { const i = new Image(); i.onload = () => ok(i); i.onerror = non; i.src = src; });
 
 const matiere = new THREE.ShaderMaterial({
-  uniforms: { ex: { value: 1 }, mi: { value: 1 }, mode: { value: 0 }, op: { value: 1 }, zmax: { value: R.zmax - R.zmin }, mmax: { value: R.micro_max },
+  uniforms: { ex: { value: 1 }, mi: { value: 1 }, mode: { value: 0 }, op: { value: 1 }, zmax: { value: R.zmax - R.zmin }, expo: { value: PAGE.exposant }, mmax: { value: R.micro_max },
     tO: { value: null }, tM: { value: null }, tC: { value: tCalques } },
   vertexShader: `
     attribute float aZ, aM; uniform float ex, mi, mmax; varying vec2 vUv; varying vec3 vP;
@@ -140,7 +137,7 @@ const matiere = new THREE.ShaderMaterial({
       gl_Position = projectionMatrix * modelViewMatrix * vec4(position.x, aZ * ex + aM * mmax * (mi - 1.), position.z, 1.);
     }`,
   fragmentShader: `
-    uniform sampler2D tO, tM, tC; uniform float op, zmax; uniform int mode; varying vec2 vUv; varying vec3 vP;
+    uniform sampler2D tO, tM, tC; uniform float op, zmax, expo; uniform int mode; varying vec2 vUv; varying vec3 vP;
     vec3 rampe(float t, vec3 a, vec3 b, vec3 c, vec3 d, vec3 e) {
       t = clamp(t, 0., 1.) * 4.;
       return t < 1. ? mix(a, b, t) : t < 2. ? mix(b, c, t - 1.) : t < 3. ? mix(c, d, t - 2.) : mix(d, e, t - 3.);
@@ -148,7 +145,7 @@ const matiere = new THREE.ShaderMaterial({
     void main() {
       float o = texture2D(tO, vUv).r, m = texture2D(tM, vUv).r;
       vec3 k = vec3(.93);
-      if (mode == 0) k = rampe(pow(max(vP.y, 0.) / zmax, 2.4), vec3(.10,.36,.38), vec3(.30,.60,.42), vec3(.80,.80,.45), vec3(.91,.64,.33), vec3(.70,.28,.24));
+      if (mode == 0) k = rampe(pow(max(vP.y, 0.) / zmax, expo), vec3(.10,.36,.38), vec3(.30,.60,.42), vec3(.80,.80,.45), vec3(.91,.64,.33), vec3(.70,.28,.24));
       if (mode == 1) k = rampe((m - .5) * 1.7 + .5, vec3(.10,.30,.62), vec3(.45,.68,.88), vec3(.90,.90,.87), vec3(.93,.60,.42), vec3(.66,.16,.12));
       if (mode == 2) {
         vec3 n = normalize(cross(dFdx(vP), dFdy(vP)));
@@ -182,14 +179,7 @@ function terrain() {
 }
 
 // --- Calques drapés ----------------------------------------------------------
-const MURS = { "détecté": "#1f6fd6", "incertain": "#ffd23f", "non détecté": "#e0218a", "sous la route": "#111111" };
-const CALQUES = [
-  { id: "murs", nom: "Murs du plan, selon le test", actif: true, coul: "#1f6fd6" },
-  { id: "lidar", nom: "Formes absentes des plans", actif: true, coul: "#ff7a1a" },
-  { id: "plan_wasserwald", nom: "Plan du Wasserwald (fig. 6)", actif: false, coul: "#111" },
-  { id: "plan_bannwald", nom: "Plan de 1858, Bannwald (fig. 32)", actif: false, coul: "#111" },
-  { id: "plan_sanctuaires", nom: "Plans des sanctuaires (fig. 34)", actif: false, coul: "#111" },
-];
+const CALQUES = D.calques;
 const X = e => (e - E0) * PXM, Y = n => (N1 - n) * PXM;
 function ligne(pts, coul, larg, tirets = []) {
   for (const [c, w] of [["#ffffffaa", larg + .8], [coul, larg]]) {
@@ -199,16 +189,16 @@ function ligne(pts, coul, larg, tirets = []) {
 }
 function peindre() {
   dessin.setTransform(1, 0, 0, 1, 0, 0); dessin.clearRect(0, 0, toile.width, toile.height); dessin.lineJoin = "round";
-  for (const k of CALQUES) if (k.actif && D.calques[k.id]) for (const f of D.calques[k.id]) {
+  const actifs = CALQUES.filter(k => k.actif);
+  for (const f of actifs.flatMap(k => k.images)) {
     const [a, b, c] = f.coins.map(([e, n]) => [X(e), Y(n)]), { width: w, height: h } = f.bitmap;
     dessin.setTransform((b[0] - a[0]) / w, (b[1] - a[1]) / w, (c[0] - a[0]) / h, (c[1] - a[1]) / h, a[0], a[1]);
     dessin.fillStyle = "#ffffff99"; dessin.fillRect(0, 0, w, h); dessin.drawImage(f.bitmap, 0, 0);
   }
   dessin.setTransform(1, 0, 0, 1, 0, 0);
-  if (CALQUES[0].actif) for (const m of D.murs) ligne(m.pts, MURS[m.classe], 1.2, m.classe === "détecté" ? [] : m.classe === "incertain" ? [8, 3] : [3, 3]);
-  if (CALQUES[1].actif) {
-    for (const t of D.lidar.traits) ligne(t.pts, "#ff7a1a", 1.4);
-    for (const r of D.lidar.ronds) ligne(Array.from({ length: 49 }, (_, i) => [r.centre[0] + r.rayon * Math.cos(i * Math.PI / 24), r.centre[1] + r.rayon * Math.sin(i * Math.PI / 24)]), "#ff7a1a", .9);
+  for (const k of actifs) {
+    for (const t of k.traits) ligne(t.pts, t.coul || k.coul, t.larg || 1.4, t.tirets);
+    for (const r of k.ronds) ligne(Array.from({ length: 49 }, (_, i) => [r.centre[0] + r.rayon * Math.cos(i * Math.PI / 24), r.centre[1] + r.rayon * Math.sin(i * Math.PI / 24)]), r.coul || k.coul, r.larg || .9);
   }
   tCalques.needsUpdate = true; demander();
 }
@@ -223,27 +213,27 @@ function viser(e, n, recul, azimut, plongee = 38, direct = false) {
   else vol = { t: performance.now(), p0: camera.position.clone(), c0: orbite.target.clone(), p1: oeil, c1: cible };
   demander();
 }
-const VUES = { ensemble: [1050, 1050, 2500, 20, 36], wasserwald: [1530, 480, 900, 0, 42], bannwald: [440, 1250, 1500, 20, 42], dessus: [1050, 1100, 2900, 0, 88.5] };
+const VUES = Object.fromEntries(PAGE.vues.map(v => [v.id, v.vise]));
 $("#vues").onclick = e => { const v = VUES[e.target.dataset.vue]; if (v) viser(...v); };
 
 // --- Fiches et repères -------------------------------------------------------
 let courant = -1;
+const rond = genre => { const x = el("span", { className: "rond" }); x.style.background = PAGE.genres[genre].coul; return x; };
 const boutons = [], lignes = [];
 const el = (nom, props = {}, ...enfants) => { const x = Object.assign(document.createElement(nom), props); x.append(...enfants); return x; };
+for (const v of PAGE.vues) { const b = el("button", { textContent: v.nom }); b.dataset.vue = v.id; $("#vues").append(b); }
 D.points.forEach((p, i) => {
-  const court = p.titre.split(/[,.] /)[0].length > 3 ? p.titre.split(", ")[0] : p.titre.split(". ")[0];
-  const b = el("button", { className: "repere", title: p.titre, onclick: () => ouvrir(i) }, el("span", { className: "rond " + p.genre }), court);
-  const l = el("button", { onclick: () => ouvrir(i) }, el("span", { className: "rond " + p.genre }), p.titre);
+  const court = p.court || (p.titre.split(/[,.] /)[0].length > 3 ? p.titre.split(", ")[0] : p.titre.split(". ")[0]);
+  const b = el("button", { className: "repere", title: p.titre, onclick: () => ouvrir(i) }, rond(p.genre), court);
+  const l = el("button", { onclick: () => ouvrir(i) }, rond(p.genre), p.titre);
   $("#reperes").append(b); $("#liste").append(l); boutons.push(b); lignes.push(l);
 });
 function accueil() {
   courant = -1; marquer();
   $("#fiche").replaceChildren(
-    el("h2", { textContent: "Deux hameaux gallo-romains sous la forêt" }),
-    el("p", { textContent: "Le relief vient du LiDAR HD de l'IGN, relevé en février 2022 : les arbres ont été retirés. Les plans et les images viennent de l'étude de N. Meyer et A. Nüsslein (2014)." }),
-    el("p", { className: "genre" }, el("span", { className: "rond plan" }), "Lieu connu des plans publiés"), el("br"),
-    el("p", { className: "genre" }, el("span", { className: "rond lidar" }), "Forme lue sur le relief, non vérifiée sur place"),
-    el("p", { className: "note", textContent: "Les hauteurs sont exagérées au départ pour rendre les murs visibles. Les deux curseurs « Relief » à 1 redonnent les vraies proportions." }),
+    el("h2", { textContent: PAGE.accueil_titre }), ...PAGE.accueil.map(t => el("p", { textContent: t })),
+    ...Object.entries(PAGE.genres).map(([g, { long }]) => el("div", {}, el("p", { className: "genre" }, rond(g), long))),
+    el("p", { className: "note", textContent: "Les hauteurs sont exagérées au départ pour rendre les petites formes visibles. Les deux curseurs « Relief » à 1 redonnent les vraies proportions." }),
     el("div", { id: "nav" }, el("button", { textContent: "Commencer la visite", onclick: () => ouvrir(0) })));
 }
 function marquer() { [boutons, lignes].forEach(t => t.forEach((b, i) => b.setAttribute("aria-current", i === courant))); demander(); }
@@ -251,10 +241,10 @@ function ouvrir(i) {
   courant = (i + D.points.length) % D.points.length; marquer();
   const p = D.points[courant];
   $("#fiche").replaceChildren(
-    el("span", { className: "genre" }, el("span", { className: "rond " + p.genre }), p.genre === "plan" ? "Connu des plans publiés" : "Lu sur le relief, non vérifié"),
+    el("span", { className: "genre" }, rond(p.genre), PAGE.genres[p.genre].court),
     el("h2", { textContent: p.titre }), el("p", { textContent: p.texte }),
     ...p.images.map(im => el("figure", {}, el("button", { title: "Agrandir", onclick: () => agrandir(im) }, el("img", { src: im.src, alt: im.legende })),
-      el("figcaption", { textContent: `${im.legende} Meyer et Nüsslein 2014, page ${im.page} du PDF.` }))),
+      el("figcaption", { textContent: [im.legende, im.source].filter(Boolean).join(" ") }))),
     el("div", { id: "nav" }, el("button", { textContent: "Précédent", onclick: () => ouvrir(courant - 1) }), el("button", { textContent: "Présentation", onclick: accueil }), el("button", { textContent: "Suivant", onclick: () => ouvrir(courant + 1) })));
   $("#fiche").scrollTop = 0;
   viser(p.E, p.N, p.recul, p.azimut);
@@ -271,7 +261,7 @@ function masque(p) {          // le relief cache-t-il ce point ?
 }
 function placerReperes() {
   const w = innerWidth, h = innerHeight, pris = [];
-  const ordre = D.points.map((p, i) => ({ i, p: place(p.E, p.N, 6) })).map(o => ({ ...o, d: o.p.distanceTo(camera.position) - (o.i === courant ? 1e6 : 0) })).sort((a, b) => a.d - b.d);
+  const ordre = D.points.map((p, i) => ({ i, p: place(p.E, p.N, 6) })).map(o => ({ ...o, d: o.p.distanceTo(camera.position) - (o.i === courant ? 1e6 : PAGE.genres[D.points[o.i].genre].prioritaire ? 1e5 : 0) })).sort((a, b) => a.d - b.d);
   for (const { i, p } of ordre) {
     const v = p.clone().project(camera), b = boutons[i], x = (v.x + 1) / 2 * w, y = (1 - v.y) / 2 * h, large = b.offsetWidth || 120;
     const hors = v.z > 1 || x < -20 || x > w + 20 || y < 0 || y > h;
@@ -300,8 +290,8 @@ $("#scene").addEventListener("pointermove", e => {
 
 // --- Réglages --------------------------------------------------------------------
 const DEGRADES = [
-  // Couleurs resserrées vers le haut, là où se trouvent les deux sites (même exposant que dans le shader).
-  [["26,92,97", "77,153,107", "204,204,115", "232,163,84", "179,71,61"].map((c, i) => `rgb(${c}) ${100 * (i / 4) ** (1 / 2.4)}%`).join(), `${Math.round(R.zmin)} m`, `${Math.round(R.zmax)} m`],
+  // Couleurs resserrées vers le haut quand l'exposant dépasse 1 (même exposant que dans le shader).
+  [["26,92,97", "77,153,107", "204,204,115", "232,163,84", "179,71,61"].map((c, i) => `rgb(${c}) ${100 * (i / 4) ** (1 / PAGE.exposant)}%`).join(), `${Math.round(R.zmin)} m`, `${Math.round(R.zmax)} m`],
   ["rgb(26,77,158),rgb(115,173,224),rgb(230,230,222),rgb(237,153,107),rgb(168,41,31)", "Creux, 60 cm", "Bosse, 60 cm"],
   ["rgb(250,242,204),rgb(245,194,117),rgb(222,115,92),rgb(153,56,107),rgb(69,26,89)", "Plat", "45° et plus"],
   ["#444,#eee", "Ombre", "Lumière"]];
@@ -318,7 +308,7 @@ $("#modes").onchange = e => { etat.mode = +e.target.value; appliquer(); };
 CALQUES.forEach(k => {
   const c = el("input", { type: "checkbox", checked: k.actif, onchange: () => { k.actif = c.checked; peindre(); } }), i = el("i"); i.style.color = k.coul;
   $("#calques").append(el("label", {}, c, i, k.nom));
-  if (k.id === "murs") for (const [n, coul] of Object.entries(MURS)) { const j = el("i"); j.style.cssText = `color:${coul};width:14px;border-top-style:${n === "détecté" ? "solid" : n === "incertain" ? "dashed" : "dotted"}`; const l = el("label", { className: "note" }, j, "Mur " + n); l.style.cssText = "padding:0 0 0 22px;cursor:default"; $("#calques").append(l); }
+  for (const { nom, coul, style } of k.legende) { const j = el("i"); j.style.cssText = `color:${coul};width:14px;border-top-style:${style}`; const l = el("label", { className: "note" }, j, nom); l.style.cssText = "padding:0 0 0 22px;cursor:default"; $("#calques").append(l); }
 });
 
 function taille() { rendu.setSize(innerWidth, innerHeight, false); camera.aspect = innerWidth / innerHeight;
@@ -343,7 +333,7 @@ function boucle(t) {
 
 (async () => {
   const [o, m] = await Promise.all([image(R.ombre), image(R.micro)]);
-  for (const f of Object.values(D.calques).flat()) f.bitmap = await image(f.image);
+  for (const f of CALQUES.flatMap(k => k.images)) f.bitmap = await image(f.image);
   matiere.uniforms.tO.value = texture(new THREE.Texture(o)); matiere.uniforms.tM.value = texture(new THREE.Texture(m));
   terrain(); taille(); appliquer(); peindre();
   const ancre = decodeURIComponent(location.hash.slice(1)), i = D.points.findIndex(p => p.titre === ancre);

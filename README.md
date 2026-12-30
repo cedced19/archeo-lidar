@@ -209,6 +209,8 @@ Une analyse séparée compare les plans archéologiques publiés de ces deux ham
 
 [Le rapport sur Garrebourg](datasets/garrebourg/analyse/RAPPORT.md) étudie les vestiges autour du village, hors zones urbanisées d'après OpenStreetMap. Il est produit avec `scripts/analyser_garrebourg.py`.
 
+Quatre secteurs peu étudiés (Schlossgarten, Schlossberg, Langenbust, Holtzacker) ont [leur propre rapport](datasets/garrebourg/analyse_non_zones_recherchees/analyse_lidar/RAPPORT.md) et [une vue 3D interactive](datasets/garrebourg/analyse_non_zones_recherchees/analyse_lidar/vue_3d.html), produite avec `scripts/visualiser_3d_secteurs.py`.
+
 ## Pourquoi tant de barres rocheuses ?
 
 On retrouve une corniche presque continue sur la plupart des dalles. Le sous-sol régional est fait de grès du Trias, surmontés par endroits d'un conglomérat plus résistant à l'érosion. Les bancs durs forment des corniches, les niveaux tendres des pentes, et les blocs détachés s'accumulent au pied. Cette explication vaut pour les Vosges gréseuses en général : la couche exacte de chaque barre n'a pas été vérifiée sur une carte géologique.
