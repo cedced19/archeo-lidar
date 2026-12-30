@@ -1,0 +1,67 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "id": "detail_orographique.78823",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.2537118,
+     48.73258159
+    ]
+   },
+   "geometry_name": "geometrie",
+   "properties": {
+    "cleabs": "PAIOROGR0000000059905200",
+    "nature": "Sommet",
+    "nature_detaillee": null,
+    "toponyme": "Scholssberg",
+    "statut_du_toponyme": "Validé",
+    "importance": "5",
+    "date_creation": "2007-02-16T07:21:27.868Z",
+    "date_modification": "2019-09-20T16:10:23.317Z",
+    "date_d_apparition": null,
+    "date_de_confirmation": null,
+    "sources": null,
+    "identifiants_sources": null,
+    "methode_d_acquisition_planimetrique": "BDNyme",
+    "precision_planimetrique": 30,
+    "insee_commune": "57427",
+    "identifiant_voie_ban": null,
+    "id_ban_odonyme": null
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "detail_orographique.78852",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.22345254,
+     48.71382065
+    ]
+   },
+   "geometry_name": "geometrie",
+   "properties": {
+    "cleabs": "PAIOROGR0000000059905229",
+    "nature": "Versant",
+    "nature_detaillee": null,
+    "toponyme": "Schlossberg",
+    "statut_du_toponyme": "Validé",
+    "importance": "5",
+    "date_creation": "2007-02-16T07:21:27.868Z",
+    "date_modification": "2019-09-20T16:10:23.317Z",
+    "date_d_apparition": null,
+    "date_de_confirmation": null,
+    "sources": null,
+    "identifiants_sources": null,
+    "methode_d_acquisition_planimetrique": "BDNyme",
+    "precision_planimetrique": 30,
+    "insee_commune": "57244",
+    "identifiant_voie_ban": null,
+    "id_ban_odonyme": null
+   }
+  }
+ ]
+}

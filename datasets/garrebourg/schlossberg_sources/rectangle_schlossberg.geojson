@@ -1,0 +1,52 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "nom": "Schlossberg (Garrebourg), rectangle avec marge"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       7.218,
+       48.71
+      ],
+      [
+       7.23,
+       48.71
+      ],
+      [
+       7.23,
+       48.721
+      ],
+      [
+       7.218,
+       48.721
+      ],
+      [
+       7.218,
+       48.71
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "nom": "Schlossberg, point OpenStreetMap",
+    "osm": "node/11387752338"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.223449,
+     48.7138231
+    ]
+   }
+  }
+ ]
+}

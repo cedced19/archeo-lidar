@@ -1,0 +1,155 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API via overpass-rust v.0.5.0",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-30T16:39:09Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 564092850,
+  "lat": 48.7600388,
+  "lon": 7.2629277,
+  "tags": {
+    "name": "Am Schlossbrunnen",
+    "place": "locality",
+    "source": "cadastre-dgi-fr source : Direction Générale des Impôts - Cadastre ; mise à jour : 2009"
+  }
+},
+{
+  "type": "node",
+  "id": 3812919130,
+  "lat": 48.6830622,
+  "lon": 7.2998215,
+  "tags": {
+    "ele": "584",
+    "name": "Schlossberg",
+    "name:de": "Schlossberg",
+    "natural": "peak",
+    "wikidata": "Q2244428"
+  }
+},
+{
+  "type": "node",
+  "id": 6311614655,
+  "lat": 48.7851308,
+  "lon": 7.2529989,
+  "tags": {
+    "name": "Schlossgarten",
+    "place": "locality",
+    "source": "Direction Générale des Finances Publiques - cadastre",
+    "source:date": "2019"
+  }
+},
+{
+  "type": "node",
+  "id": 8720667587,
+  "lat": 48.7081453,
+  "lon": 7.1032491,
+  "tags": {
+    "name": "Schlossberg",
+    "place": "locality",
+    "source": "Direction Générale des Finances Publiques - cadastre",
+    "source:date": "2021"
+  }
+},
+{
+  "type": "node",
+  "id": 8730240358,
+  "lat": 48.7323648,
+  "lon": 7.2526837,
+  "tags": {
+    "name": "Schlossberg",
+    "place": "locality",
+    "source": "Direction Générale des Finances Publiques - cadastre",
+    "source:date": "2021"
+  }
+},
+{
+  "type": "node",
+  "id": 8730253418,
+  "lat": 48.7062411,
+  "lon": 7.2348824,
+  "tags": {
+    "name": "Schlossgarten",
+    "place": "locality",
+    "source": "Direction Générale des Finances Publiques - cadastre",
+    "source:date": "2021"
+  }
+},
+{
+  "type": "node",
+  "id": 11387752338,
+  "lat": 48.7138231,
+  "lon": 7.2234490,
+  "tags": {
+    "name": "Schlossberg",
+    "place": "locality"
+  }
+},
+{
+  "type": "node",
+  "id": 11964639322,
+  "lat": 48.6997285,
+  "lon": 7.1130861,
+  "tags": {
+    "name": "le Schlossberg",
+    "name:de": "Schlossberg",
+    "natural": "peak",
+    "source": "IGN - 2024-03-15"
+  }
+},
+{
+  "type": "node",
+  "id": 11964639499,
+  "lat": 48.6876765,
+  "lon": 7.3023636,
+  "tags": {
+    "name": "Schlossberg",
+    "natural": "peak",
+    "source": "IGN - 2024-03-15"
+  }
+},
+{
+  "type": "way",
+  "id": 29248418,
+  "center": {
+    "lat": 48.7100296,
+    "lon": 7.1055284
+  },
+  "tags": {
+    "cycleway:both": "no",
+    "highway": "residential",
+    "name": "Rue Schlossberg",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 211517876,
+  "center": {
+    "lat": 48.7851355,
+    "lon": 7.2527811
+  },
+  "tags": {
+    "highway": "residential",
+    "name": "Rue du Schlossgarten"
+  }
+},
+{
+  "type": "way",
+  "id": 1514018968,
+  "center": {
+    "lat": 48.7081841,
+    "lon": 7.1060054
+  },
+  "tags": {
+    "highway": "residential",
+    "name": "Rue Schlossberg"
+  }
+}
+
+  ]
+}

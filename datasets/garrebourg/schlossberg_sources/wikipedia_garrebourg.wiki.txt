@@ -1,0 +1,398 @@
+{{Infobox Commune de France
+ | nom                         = Garrebourg
+ | image                       = Garrebourg_Village_Moselle.jpg
+ | légende                     = Vue de Garrebourg.
+ | blason                      = Blason ville fr Garrebourg (Moselle).svg
+ | légende blason              = Garrebourg#Héraldique
+ | drapeau                     = 
+ | région                      = [[Grand Est]]
+ | département                 = [[Moselle (département)|Moselle]]
+ | arrondissement              = [[Arrondissement de Sarrebourg-Château-Salins|Sarrebourg-Château-Salins]]
+ | canton                      = [[Canton de Phalsbourg]]
+ | circonscription législative = [[Quatrième circonscription de la Moselle|Quatrième circonscription]]
+ | insee                       = 57244
+ | cp                          = 57820
+ | maire                       = Christian Fries
+ | mandat maire                = [[Élections municipales de 2026 en Moselle|2026]]-2032
+ | intercomm                   = [[Communauté de communes du Pays de Phalsbourg]]
+ | longitude                   = 7.2339
+ | latitude                    = 48.7119
+ | alt mini                    = 215
+ | alt maxi                    = 491
+ | superficie                  = 8.34
+ | type                        = Commune rurale à habitat dispersé
+ | unité urbaine               = Hors unité urbaine
+ | aire d'attraction           = Hors attraction des villes
+ | population                  = {{Population de France/dernière_pop}}<!-- Insertion automatique, ne pas modifier -->
+ | année_pop                   = {{Population de France/dernière_année_Infobox}}<!-- Insertion automatique, ne pas modifier -->
+ | population agglomération    = 
+ | année_pop agglomération     = 
+ | gentilé                     = Garrebourgeois
+ | siteweb                     = 
+ | géoloc-département          = Moselle/Grand Est
+}}
+
+'''Garrebourg''' (''Gaarbuerj'' en [[Francique rhénan de Lorraine|lorrain]], ''Garburg'' lors des annexions allemandes) est une [[Commune (France)|commune française]] située dans le [[département français|département]] de la [[Moselle (département)|Moselle]], en [[Région française|région]] administrative [[Grand Est]].
+
+Cette commune se trouve dans la région historique de [[Lorraine]] et fait partie du [[pays de Sarrebourg]].
+
+En conclusion, Garrebourg est un village de culture et de langue alsacienne devenu lorrain à la suite de la réorganisation administrative qui a suivi la [[Révolution française]].
+
+== Géographie ==
+=== Localisation ===
+Situé à l’extrême est du département de la [[Moselle (département)|Moselle]], entre [[Sarrebourg]] ([[Lorraine]]) et [[Saverne]] ([[Alsace]]), le village est à environ {{unité|5|km}} à vol d’oiseau du [[Bas-Rhin]].
+
+En fait, Garrebourg a fait partie dès le {{s-|IX}} de la Marche de Marmoutier, donc d’un territoire alsacien alors délimité à l’ouest par la rivière [[Zorn]].
+
+Mais la délimitation des départements français en 1790 l’a situé dans la Meurthe, donc en Lorraine, et ce malgré les protestations des habitants de [[Phalsbourg]], de [[Lixheim]] et de Garrebourg, et malgré l’accord du [[district de Haguenau]] de les intégrer au Bas-Rhin<ref name="procès verbal">Procès-verbal des séances de l’administration du département de la Meurthe. Session ouverte le 3 novembre 1790 et close le 15 décembre suivant. Nancy, 1791</ref>.
+
+Quant aux cartes géographiques anciennes, elles ne sont guère d’accord sur la situation de ''Garburg'' : celle de [[Daniel Specklin]] (1575) le situe hors de l’Alsace<ref>[http://w1.bnu.fr/cartes/alsace/cartes_imprimees/M_Carte_2.jpg Carte de l’Alsace de Daniel Specklin]</ref>, ainsi que celles de [[Gérard Mercator]] et de [[Nicolas Visscher]] (1680)<ref>[http://w1.bnu.fr/cartes/alsace/cartes_imprimees/M_Carte_10038.jpg ''Landgraviatus Alsatiae Inferioris'' de Nicolas Visscher]</ref>, alors que celle de [[Nicolas Sanson (cartographe)|Nicolas Sanson]] (1659) le situe bien en Alsace<ref>[https://gallica.bnf.fr/ark:/12148/btv1b7710151h.r=Strasbourg.langFR ''Tribocci. Evesché de Strasbourg'' de Nicolas Sanson]</ref>.
+
+=== Géologie et relief ===
+Situé au sommet d’un petit mont vosgien gréseux au pied duquel coule la [[Zorn]], Garrebourg est aujourd’hui (ce ne fut pas toujours le cas autrefois) un village sans issue : il faut prendre la même route pour y monter et pour en descendre.
+
+De plus, entouré de forêts, cela en fait un village quelque peu isolé mais très protégé, avec une vue merveilleuse sur les monts vosgiens environnants.
+
+=== Intercommunalité ===
+Commune membre de la [[Communauté de communes du Pays de Phalsbourg]].
+
+=== Sismicité ===
+Commune située dans une zone de sismicité moyenne<ref>[http://hamsousvarsberg.fr/wp-content/uploads/2020/06/risque_seisme.pdf Didacticiel de la réglementation parasismique]. Garrebourg : Zone 3 risque modéré</ref>.
+
+=== Communes limitrophes ===
+{{Communes limitrophes
+|align      = center
+|commune    = Garrebourg
+|nord       = [[Mittelbronn]], <br>[[Dannelbourg]]
+|nord-est   = [[Lutzelbourg]], <br>[[Phalsbourg]]
+|est        = [[Hultehouse]],  <br>[[Haegen]]
+|sud-est    = [[Reinhardsmunster]]
+|sud        = [[Dabo]]
+|sud-ouest  = [[Haselbourg]], [[Hommert]]
+|ouest      = [[Saint-Louis (Moselle)|Saint-Louis]] <br>[[Arzviller]]
+|nord-ouest = [[Henridorff]]
+}}
+
+=== Hydrographie ===
+La commune est située dans le [[bassin versant du Rhin]] au sein du [[bassin Rhin-Meuse]]. Elle est drainée par le canal de la Marne au Rhin, la Zorn, le ruisseau Fischbach, le ruisseau Forellenbaechel et le ruisseau l'Andlau<ref group=Carte>{{Géoportail |latitude=48.7119|longitude=7.2339 |couches=Hydro|desc=Réseau hydrographique de Garrebourg|consulté le=29 juillet 2022}}</ref>.
+
+Le [[canal de la Marne au Rhin]], d'une longueur totale de {{Unité|314|km}}, et 178 écluses à l'origine, relie la [[Marne (rivière)|Marne]] (à [[Vitry-le-François]]) au [[Rhin]] (à [[Strasbourg]]). Par le [[canal latéral]] de la Marne, il est connecté au réseau navigable de la [[Seine]] vers l'[[Île-de-France]] et la [[Normandie]]<ref>{{sandre|----0092|texte=le canal de la Marne au Rhin}}</ref>.
+
+La [[Zorn]], d'une longueur totale de {{Unité|96,7|km}}, prend sa source dans la commune de [[Walscheid]] et se jette dans le [[canal de la Marne au Rhin]] à [[Rohrwiller]], après avoir traversé {{nobr|34 communes}}<ref>{{sandre|A34-0200|texte=la Zorn}}</ref>.
+
+[[Fichier:57244-Garrebourg-Routes-Hydro.png|vignette|centre|redresse=1.8|alt=Carte en couleur présentant le réseau hydrographique de la commune|<center>Réseaux hydrographique et routier de Garrebourg.</center>]]
+
+La qualité des eaux des principaux cours d’eau de la commune, notamment du canal de la Marne au Rhin et de la Zorn, peut être consultée sur un site spécial géré par les [[Agence de l'eau (France)|agences de l’eau]] et l’[[Agence française pour la biodiversité]]<ref group=Carte>{{Lien web |url=https://qualite-riviere.lesagencesdeleau.fr/ |titre=Qualité des eaux de rivière et de baignade. |site=qualite-riviere.lesagencesdeleau.fr/|consulté le=31 juillet 2022}} - Pour recentrer la carte sur les cours d'eau de la commune, entrer son nom ou son code postal dans la fenêtre "Rechercher".</ref>.
+
+=== Climat ===
+{{Article général|Climat du Grand Est|Climat de la Moselle}}
+Plusieurs études ont été menées afin de caractériser les types climatiques auxquels est exposé le territoire national. Les zonages obtenus diffèrent selon les méthodes utilisées, la nature et le nombre des paramètres pris en compte, le maillage territorial des données et la période de référence. En 2010, le climat de la commune était ainsi de type [[Climat de la France#2010-T2|climat des marges montagnardes]], selon une étude du [[Centre national de la recherche scientifique]] (CNRS) s'appuyant sur une méthode combinant données climatiques et facteurs de milieu (topographie, occupation des sols{{etc.}}) et des données couvrant la [[normale climatique|période 1971-2000]]<ref name=Joly>{{Article |langue= fr |auteur1=Daniel Joly, Thierry Brossard, Hervé Cardot, Jean Cavailhes, Mohamed Hilal et Pierre Wavresky |titre=Les types de climats en France, une construction spatiale |périodique=Cybergéo, revue européenne de géographie - European Journal of Geography |numéro=501 |date=18 juin 2010 |doi=10.4000/cybergeo.23155 }}.</ref>. En 2020, le climat prédominant est classé Cfb, selon la [[classification de Köppen|classification de Köppen-Geiger]], pour la période 1988-2017, à savoir un climat tempéré à été frais sans saison sèche<ref>{{Article |langue= fr |auteur1=Vincent Dubreuil |titre=Le changement climatique en France illustré par la classification de Köppen |périodique=La Météorologie |numéro=116 |date=février 2022 |doi= 10.37053/lameteorologie-2022-0012 |consulté le=31 octobre 2025}}.</ref>. Par ailleurs [[Météo-France]] publie en 2020 une nouvelle typologie des [[Climat de la France|climats de la France métropolitaine]] dans laquelle la commune est exposée à un [[Climat de la France#MF-T3|climat semi-continental]]<ref>{{Lien web |titre=Le climat en France hexagonale et Corse. |url=https://meteofrance.com/comprendre-climat/france/le-climat-en-france-metropolitaine |site=meteofrance.com |consulté le=31 octobre 2025}}.</ref> et est dans la région climatique [[Climat de la France#MF-R7| Vosges]], caractérisée par une pluviométrie très élevée ({{formatnum:1500}} à {{Unité|2000 mm/an}}) en toutes saisons et un hiver rude (moins de {{tmp|1| °C}})<ref>{{Lien web |url=http://pluiesextremes.meteo.fr/france-metropole/Un-peu-de-geographie.html|titre=Zonages climatiques en France métropolitaine.|site =pluiesextremes.meteo.fr |consulté le=31 octobre 2025 |archive-url=https://archive.wikiwix.com/cache/index2.php?url=http%3A%2F%2Fpluiesextremes.meteo.fr%2Ffrance-metropole%2FUn-peu-de-geographie.html |archive-date=5 octobre 2023 |brisé le=oui}}.</ref>. Elle est en outre dans la [[Climat de la France#Zonage climatique 2020, support de la RE 2020|zone H1b]] au titre de la [[réglementation environnementale 2020]] des constructions neuves<ref>{{Lien web|titre=Réglementation environnementale RE2020 |url=https://www.ecologie.gouv.fr/politiques-publiques/reglementation-environnementale-re2020 |site=ecologie.gouv.fr |date=18 novembre 2020 |consulté le=5 octobre 2025}}.</ref>{{,}}<ref>{{Lien web|titre=Répartition des départements par zone climatique |url=https://www.ecologie.gouv.fr/sites/default/files/documents/La%20r%C3%A9partition%20des%20d%C3%A9partements%20par%20zone%20climatique.pdf |format=pdf |site=ecologie.gouv.fr |consulté le=31 octobre 2025}}</ref>.
+
+Pour la période 1971-2000, la température annuelle moyenne est de {{tmp|9.6| °C }}, avec une [[amplitude thermique]] annuelle de {{tmp|17| °C }}. Le cumul annuel moyen de précipitations est de {{Unité|1028 mm}}, avec {{nobr|11,8 jours}} de précipitations en janvier et {{nobr|10,7 jours}} en juillet<ref name=Joly/>. Pour la période 1991-2020, la température moyenne annuelle observée sur la [[station météorologique]] de [[Météo-France]] la plus proche, sur la commune de [[Danne-et-Quatre-Vents]] à {{nobr|8 km}} à [[orthodromie|vol d'oiseau]]<ref>{{Lien web |url=https://fr.distance.to/Garrebourg,Moselle/Danne-et-Quatre-Vents,Moselle |titre=Orthodromie entre Garrebourg et Danne-et-Quatre-Vents |site=fr.distance.to |consulté le=31 octobre 2025}}.</ref>, est de {{tmp|10.4| °C }} et le cumul annuel moyen de précipitations est de {{Unité|864.9|mm}}<ref>{{Lien web |url=https://object.files.data.gouv.fr/meteofrance/data/synchro_ftp/REF_STATION/FICHECLIM_57168001.pdf |titre= Station Météo-France « Phalsbourg_sapc », sur la commune de Danne-et-Quatre-Vents - fiche climatologique - période 1991-2020.|site=object.files.data.gouv.fr/meteofrance/|consulté le=31 octobre 2025}}.</ref>{{,}}<ref>{{Lien web |url=https://donneespubliques.meteofrance.fr/metadonnees_publiques/fiches/fiche_57168001.pdf|titre= Station Météo-France « Phalsbourg_sapc », sur la commune de Danne-et-Quatre-Vents - fiche de métadonnées.|site=donneespubliques.meteofrance.fr|consulté le=31 octobre 2025}}.</ref>. {{StationMétéo|57168001}}.<!-- Un tableau météorologique est affiché pour toutes les communes :
+* disposant sur leur territoire d'une station météorologique en activité ;
+* de plus de 2000 habitants et dont une station météorologique est située dans une commune à moins de 5 km (les distances étant mesurées de chef-lieu à chef-lieu et non de chef-lieu à station météo) ;
+* de statut préfecture ou sous-préfecture ou de plus de 5000 habitants et dont une station météorologique est située dans une commune à moins de 10 km. -->
+== Urbanisme ==
+=== Typologie ===
+Au {{date|1er janvier 2024}}, Garrebourg est catégorisée commune rurale à habitat dispersé, selon la nouvelle grille communale de densité à sept niveaux définie par l'Insee en 2022<ref>{{Lien web |titre=La grille communale de densité |url=https://www.insee.fr/fr/information/6439600 |site=le site de l'[[Institut national de la statistique et des études économiques|Insee]] |date=28 mai 2024 |consulté le=28 juin 2024}}.</ref>.
+Elle est située hors unité urbaine<ref name=meta-insee>{{Métadonnées Commune|57244|garrebourg|Garrebourg}}</ref> et hors attraction des villes<ref name="AAV2020">{{Lien web |titre=Base des aires d'attraction des villes 2020. |url=https://www.insee.fr/fr/information/4803954 |site=le site de l'[[Institut national de la statistique et des études économiques|Insee]] |date=21 octobre 2020 |consulté le=28 juin 2024}}.</ref>{{,}}<ref name="AAV20202b">{{Lien web |auteur=Marie-Pierre de Bellefon, Pascal Eusebio, Jocelyn Forest, Olivier Pégaz-Blanc et Raymond Warnod (Insee) |titre=En France, neuf personnes sur dix vivent dans l’aire d’attraction d’une ville |url=https://www.insee.fr/fr/statistiques/4806694 |site=le site de l'[[Institut national de la statistique et des études économiques|Insee]] |date=21 octobre 2020 |consulté le=28 juin 2024}}.</ref>.
+
+=== Occupation des sols ===
+L'occupation des sols de la commune, telle qu'elle ressort de la [[base de données]] [[Europe|européenne]] d’occupation [[biophysique]] des sols [[Corine Land Cover]] (CLC), est marquée par l'importance des forêts et milieux semi-naturels (83,3 % en 2018), une proportion identique à celle de 1990 (83,3 %). La répartition détaillée en 2018 est la suivante : 
+forêts (83,3 %), prairies (11,8 %), zones urbanisées (4,9 %)<ref name="CLC">{{Lien web |url=https://www.statistiques.developpement-durable.gouv.fr/corine-land-cover-0 |titre=CORINE Land Cover (CLC) - Répartition des superficies en 15 postes d'occupation des sols (métropole). |site=le site des données et études statistiques du ministère de la Transition écologique.|consulté le= 20 mai 2021}}.</ref>. L'évolution de l’occupation des sols de la commune et de ses infrastructures peut être observée sur les différentes représentations cartographiques du territoire : la [[carte de Cassini]] ({{s-|XVIII}}), la [[carte d'état-major]] (1820-1866) et les cartes ou photos aériennes de l'[[Institut national de l'information géographique et forestière|IGN]] pour la période actuelle (1950 à aujourd'hui)<ref group=Carte>{{Lien web |auteur=IGN |titre=Évolution comparée de l'occupation des sols de la commune sur cartes anciennes |url=https://remonterletemps.ign.fr/comparer/basic?x=7.2339&y=48.7119&z=14&layer1=GEOGRAPHICALGRIDSYSTEMS.PLANIGNV2&layer2=GEOGRAPHICALGRIDSYSTEMS.ETATMAJOR40&mode=doubleMap |site=remonterletemps.ign.fr |consulté le=16 juillet 2023}}.</ref>.
+[[Fichier:57244-Garrebourg-Sols.png|vignette|redresse=1.4|centre|alt=Carte en couleurs présentant l'occupation des sols.|Carte des infrastructures et de l'occupation des sols de la commune en 2018 ([[Corine Land Cover|CLC]]).]]
+
+La commune est couverte par le [[plan local d'urbanisme]] intercommunal de Niederbronn-les-Bains<ref>{{Lien web |titre=PLUi de Niederbronn-les-Bains |url=https://www.geoportail-urbanisme.gouv.fr/map/#tile=1&lon=7.186510771732468&lat=48.67476986154105&zoom=12&mlon=7.233077&mlat=48.710872 |site=geoportail-urbanisme.gouv.fr}}.</ref>.
+
+=== Voies de communications et transports ===
+
+==== Voies routières ====
+* D98b vers Lutzlbourg<ref>{{Lien web |titre=Voies d'accès |url=https://fr.mappy.com/plan#/Garrebourg%2057820 |site=mappy.com}}.</ref>.
+* D98c vers Haselbourg.
+
+==== Transports en commun ====
+[[Fichier:Gare lutzelbourg.jpg|vignette|190px|<center>Vue de la [[Gare de Lutzelbourg]] depuis le [[Château de Lutzelbourg (Lutzelbourg)|château]].</center>]]
+* [[Transports en Alsace]].
+* [[Fluo Grand Est]].
+
+===== SNCF =====
+* [[Gare de Lutzelbourg]],
+* [[Gare de Saverne]],
+* [[Gare de Réding]],
+* [[Gare de Sarrebourg]].
+
+== Toponymie ==
+Tout au long de l’histoire, le nom du village s’est écrit de différentes manières et bien des historiens ne sont pas d’accord sur son origine.
+ 
+Dans un document allemand d’Ernst Herr<ref>{{de}} {{article|auteur=Herr Ernst|titre=Die Schenkung der Mark Maursmünster|périodique=Zeitschrift für die Geschichte des Oberrheins|date=1906|volume=21|page=568}}.</ref>, il est écrit que ''Garebergh'', à la limite de la Marche de Marmoutier, aurait existé dès le début du {{s-|IX}}.
+ 
+Dans la ''Toponymie générale de la France'', il est noté que ''Garebeurc'' aurait déjà été cité au {{s-|X}} et serait devenu ''Garburg'' en 1576<ref>Nègre Ernest : ''Toponymie générale de la France'', Vol. 2, page 805, Librairie Droz, Genève, 1996 [https://books.google.fr/books?id=jbpVLN1tRNoC&pg=PA805&dq=Garebeurc+Toponymie+générale+de+la+France&hl=fr&ei=71NqTefJNZKp8QPR7tXyBw&sa=X&oi=book_result&ct=result&resnum=1&ved=0CCoQ6AEwAA#v=onepage&q&f=false]</ref> Puis ''Garbourg'' et ''Garburg'' en 1719. Le texte précise que le nom de Garrebourg serait originaire du germanique ''Garo'' (nom propre d’un homme) et de ''Burg'' (mont, lieu fortifié).
+
+D’après Sigrist, le village est mentionné dans les chartes du {{s-|XII}} sous le nom de ''Bareberch'', village du mont de ''Borra'' devenu par corruption le ''Garberg'' ou ''Garbourg'' moderne<ref>{{article|auteur=Sigrist Félix|titre=Histoire de l’abbaye de Marmoutier|périodique=Revue Catholique d’Alsace|date=1882}}.</ref>. Curieusement, le mot ''Borra'' a aussi été utilisé dans des documents anciens pour désigner le Haut-Barr.
+
+D’après Langethal, l’évolution du nom aurait été : ''Bareberg'', ''Barberch'', puis ''Garberch''<ref>{{de}} Langethal Christian Eduard : ''Geschichte der teutschen Landwirthschaft'', Vol. 1, 1847, page 220 [https://books.google.fr/books?id=en81AAAAMAAJ&printsec=frontcover&dq=Langethal+Christian+Eduard&hl=fr&ei=1lBqTYDlDYau8gPW4b2iAw&sa=X&oi=book_result&ct=result&resnum=2&ved=0CDAQ6AEwATgU#v=onepage&q&f=false]</ref>.
+
+Enfin selon Guy Kremer, les ''Burgi'' étaient des fortins du Bas-Empire romain qui commandaient les passages dans le nord des Vosges, et ''Garre'' viendrait de ''Guaita'', terme militaire germanique qui a évolué vers ''Warte'' (observatoire) et vers ''garde'' en français. « Garrebourg » signifierait donc  « fortin de l’observatoire » ce qui pourrait trouver son sens en considérant le lieu-dit ''Schlossberg'', monticule qui domine la vallée de la Zorn<ref>Kremer Guy : ''Les domaines de l’abbaye de Marmoutier et en particulier ceux de la région de Garrebourg'', Mémoire de maìtrise, Strasbourg, 1988</ref>.
+
+Se nomme ''Gaarbuerj'' en [[francique lorrain]].
+=== Sobriquets ===
+Anciens sobriquets désignant les habitants : les ''Mounis'' : ''D'Garburger Munnizieher'' (« ceux qui hissent le taureau »)<ref>Cercle Die Furbacher, ''Histoire locale de Forbach'', {{n°|62}}, 2008.</ref>, ''Die Mounie'' (« les taureaux »).
+
+== Histoire ==
+Garrebourg a une histoire très ancienne, son site ayant été habité dès le Néolithique.
+
+=== Antiquité ===
+Le village de Garrebourg semble avoir été habité depuis la nuit des temps. Une hachette en silex datant du néolithique y a été trouvée<ref>Émile Linckenheld : ''Répertoire archéologique de l'arrondissement de Sarrebourg'', Monographie éditée par F. Sausy, imprimeur (1929)</ref>.
+
+Des vestiges gallo-romains y attestent une présence humaine dès le début de l'ère chrétienne aux lieux-dits Kreuzkopf, Tiergarten, Schladen, Kessel, Langenbust et Wintersberg. Ces vestiges ont un caractère très celtique : les stèles-maisons sont des pierres funéraires en forme de maisons avec une cavité pour recevoir l’urne contenant les cendres du défunt. [[Mercure (mythologie)|Mercure]] représente [[Teutatès]], et [[Rosmerta]] est la déesse celtique de l’abondance. Ces stèles-maison sont une production typique de la « civilisation des sommets vosgiens »<ref>Marcel Lutz : « La civilisation des sommets vosgiens », dans ''Archéologia'' {{n°|37}}, 1970, {{p.|50-57}}. - Voir aussi : Murielle Georges-Leroy ''et al.'' : « Les parcellaires anciens fossilisés dans les forêts lorraines », dans ''La mémoire des forêts : Actes du colloque Forêt, archéologie & environnement'', Lavoisier (2004) [https://www2.nancy.inra.fr/collectif/sylva2004/textes/actes/pdf_final/Georges_Leroy_121_131.pdf]</ref> appelée encore « culture des sommets vosgiens »<ref>{{Lien web |titre=La culture des sommets vosgiens |url=http://all.pagesperso-orange.fr/activites/culturel1/wasserwald.html |site=pagesperso-orange.fr |brisé le=10 décembre 2026 |archive-url=https://web.archive.org/web/20160304062326/http://all.pagesperso-orange.fr/activites/culturel1/wasserwald.html |archive-date=4 mars 2016}}.</ref> qui s'est développée lors de la conquête romaine dans le Nord des Vosges. Selon François Pétry, ces villages se seraient créés par l’installation de populations [[médiomatriques]] refluant devant « la civilisation romaine », d’où leur « marginalité » et leur « archaïsme »<ref>François Pétry : « Une population marginale face à la civilisation gallo-romaine dans l’Est de la Gaule aux {{s2-|I|er|II|e}} », dans ''Bulletin des Antiquités Luxembourgeoises'' (1979)</ref>. Ainsi, l’influence romaine n'a guère détruit le panthéon celte : sous de nouveaux noms et une apparence romanisée, les divinités celtes ont conservé leur caractère.
+
+Bien des vestiges trouvés à Garrebourg (stèles de [[Mercure (mythologie)|Mercure]], [[Rosmerta]], [[Épona]], [[Mars (mythologie)|Mars]]…) sont actuellement conservés au [[musée du Pays de Sarrebourg]] ([[Lorraine]])<ref>Des photos sont disponibles sur le site de l’Archéographe, le webzine du patrimoine [http://www.archeographe.net/Le-Musee-du-Pays-de-Sarrebourg.html?artpage=2-7]</ref>, alors que d’autres (stèle-maison) se trouvent au [[Musées du château des Rohan à Saverne|Musée archéologique de Saverne]] ([[Alsace]])<ref>{{Lien web |titre=Sur le site de l’Archéographe |url=http://www.archeographe.net/Le-Musee-Archeologique-de-Saverne?artpage=6-7 |site=Archeographe}}.</ref>. Dans la forêt environnante, il reste encore des bases de maisons autour d’une voie gallo-romaine, et les restes d’une nécropole au lieu-dit Tiergarten<ref>[http://theses.univ-lyon2.fr/documents/lyon2/2010/ancel_mj/pdfAmont/ancel_mj_catalogue_des_sites_funeraires.pdf Catalogue des sites funéraires, page 376]</ref>.
+
+Vers 70 avant Jésus-Christ, une coalition de tribus ([[Suèves]], [[Triboques]], [[Némètes]]...) situées à l’est du Rhin envahissent le territoire des Médiomatriques sous la conduite d’[[Arioviste]]. En 58 avant Jésus-Christ, [[Jules César]] refoule les troupes d'Arioviste au-delà du [[Rhin]] mais, pour bien garder la frontière du Rhin, il autorise les [[Triboques]] à rester en [[Basse-Alsace]]. Ceux-ci s'installent dans la région de [[Brumath]] et repoussent ainsi les tribus médiomatriques vers l’ouest. Selon François Linckenheld<ref>Émile Linckenheld : « La cité des Triboques », dans ''Annuaire de la Société historique, littéraire et scientifique du Club Vosgien'' (1936) [http://juillot.home.cern.ch/juillot/triboques.html]</ref>, la limite ouest du territoire des Triboques passe par le [[Donon]], la Hoube, Baerenbach et Stambach. Le village de Garrebourg, à environ {{unité|4|km}} à vol d’oiseau de Baerenbach, se situe alors à la limite du territoire des Médiomatriques et de celui des Triboques. Dans le ''Catalogue des sites funéraires''<ref>[http://theses.univ-lyon2.fr/documents/lyon2/2010/ancel_mj/pdfAmont/ancel_mj_catalogue_des_sites_funeraires.pdf ''Catalogue des sites funéraires'', page 376]</ref>, il est considéré comme appartenant au territoire triboque.
+
+Au début de la période impériale romaine, les frontières de la [[Gaule belgique]], tant avec la [[Gaule lyonnaise]] qu'avec la [[Germanie]], sont floues. Un événement vient quelque peu clarifier ces limites : la création par l'empereur [[Domitien]] de la [[Germanie inférieure]] et de la [[Germanie supérieure]]<ref>Page Wikipédia sur la [[Gaule belgique]]</ref>. Bien que les cartes ne soient pas suffisamment précises, on peut se demander si les terres du futur village de Garrebourg ne sont pas déjà à la limite de deux provinces: la ''Belgica'' et la ''Germania Superior''.
+
+Mais si les vestiges montrent que la zone du village a bien été habitée à l’époque gallo-romaine, il est vraisemblable qu’il fut inhabité les siècles suivants : incursions successives de [[Vandales]], d’[[Alamans]], de [[Francs]], de [[Suèves]], complémentées de guerres civiles…
+
+=== Moyen Âge ===
+En 589, [[Childebert II]], roi d’[[Austrasie]], pour mieux asseoir son autorité sur des zones un peu « sauvages » et favoriser l’[[expansion du christianisme]] confie au moine irlandais Léobard un domaine royal appelé ''Marca Aquileiensis''. Un monastère y est construit qui prend le nom de ''Leobardi cella''. Détruit par un incendie, [[Thierry IV]], roi des Francs, confirme à l'abbé Maur, cinquième abbé responsable du lieu, la donation du domaine en 724. L’abbaye est reconstruite et prend le nom de ''Mauri Monasterium''. Après un autre incendie en 827, [[Louis le Pieux]] remet le domaine à son demi-frère Drogon, évêque de Metz, avec l'obligation de reconstruire le monastère. Le domaine de l'abbaye auparavant royal devient épiscopal. Diverses chartes font l’inventaire du patrimoine de ce domaine et l’historien [[Charles-Edmond Perrin]] en étudie les différentes copies<ref>Perrin Charles-Edmond : ''Essai sur la fortune immobilière de l'abbaye alsacienne de Marmoutier au {{s2-|X|XI}}'', Collection d'études sur l'histoire du droit et des institutions de l'Alsace (1935)</ref>. Limité à l’ouest par la rivière Zorn, Garrebourg fait bien partie des terres alsaciennes de l’[[Abbaye de Marmoutier (Alsace)|abbaye de Marmoutier]] (''Eichelmarck'' en allemand).
+
+À partir du [[traité de Verdun]] (843) la Marche de Marmoutier fait partie du [[Saint-Empire romain germanique]]. Les moines de l’abbaye ne pouvant ni porter armes, ni rendre justice, sont obligés de déléguer la défense de leurs biens à des hommes d'armes : les [[Avouerie|avoués]]. Au cours des siècles, ces « seigneurs », les Geroldseck entre autres, devinrent les principaux spoliateurs des biens qu’ils avaient à protéger.
+
+En 1140, une église est construite à Garrebourg, laquelle est consacrée par le cardinal Théodovin, ancien moine de Marmoutier, en 1141 en l’honneur de [[Colman de Stockerau|saint Coloman]]. À cette époque, le maire de Garrebourg perçoit la dîme de plusieurs manses pour entretenir le curé du village<ref>Hanauer Auguste-Charles (abbé) : ''Les Constitutions des campagnes de l’Alsace au Moyen Âge'' (1864) [https://books.google.fr/books?id=PTAbAAAAYAAJ&printsec=frontcover&dq=Les+Constitutions+des+campagne+de+l’Alsace+au+Moyen-Âge&hl=fr&ei=kEqGTbz7C47FtAayjI2uAw&sa=X&oi=book_result&ct=result&resnum=1&ved=0CC0Q6AEwAA#v=onepage&q&f=false]</ref>. Peu avant, le comte Pierre de [[Lutzelbourg]], baron du domaine de Marmoutier qu’il avait mission de défendre, s’était approprié de cette dîme ainsi que de la forêt du village voisin de [[Hultehouse]]. Réginald, fils de Pierre, restitua les biens volés à l’abbaye lors de la visite du cardinal Théodovin à Garrebourg<ref>{{article|auteur=Sigrist Félix|titre=Histoire de l’abbaye de Marmoutier|périodique=Revue Catholique d’Alsace|date=1882, page 580}}.</ref>.
+
+En 1390, à l’extinction des seigneurs de [[Maison de Geroldseck (Vosges)|Geroldseck]], le domaine de la Marche de Marmoutier est démembré en plusieurs seigneuries. Le village de Garrebourg acquiert alors un statut très particulier : il est considéré comme indivis entre ses copropriétaires dont certains sont [[Lorrains]] et d’autres [[Alsaciens]]… Une partie de la Marche est donnée aux [[Lutzelstein]] qui, à l’extinction de ces derniers en 1490, passe pour moitié aux [[Famille de Linange|Linange]] et pour moitié aux La Palud, et bientôt aux [[Ribeaupierre]]. Une deuxième partie de la Marche passe successivement aux [[Ochsenstein]], aux [[Comté de Deux-Ponts-Bitche|Deux-Ponts-Bitche]] (1485), puis aux [[Comté de Hanau-Lichtenberg|Hanau-Lichtenberg]] (1570). La troisième partie revient aux Wangen. La Marche ainsi partagée conserva cependant jusqu’au {{s-|XVII}} une administration unique et chacun des propriétaires se borna à percevoir sa part des revenus<ref>[[Jean-Daniel Schoepflin]] : ''L'Alsace illustrée ou son histoire sous les empereurs d'Allemagne'' - Tome 4: ''L'Allemagne germanique, l'histoire des seigneuries'', Mulhouse, François Perrin, libraire-éditeur (1851), pages 482-483 [https://books.google.fr/books?id=5XdW3c3G7PkC&dq=editions%3AbQoqoppc8SQC&pg=PA3#v=onepage&q&f=false]</ref>.
+
+=== L’Époque moderne ===
+[[Fichier:Garrebourg Borne 1661.jpg|vignette|redresse|La borne royale de 1661 placée en face de l’église]]
+[[Fichier:Garrebourg Borne 1784.jpg|vignette|redresse|Borne de l’abbaye de Marmoutier dans la forêt de Garrebourg.]]
+En 1525, la [[Guerre des paysans en Alsace et en Lorraine]] met à sac de nombreux villages entre [[Sarrebourg]] et [[Saverne]], dont vraisemblablement Garrebourg.
+
+En [[1549]], Garrebourg n’est habité que par 13 bourgeois dont les impôts vont alors pour un quart au duc de Lorraine, pour un quart aux [[Ribeaupierre]], pour un quart au comte de [[Comté de Hanau-Lichtenberg|Hanau-Lichtenberg]] et pour le dernier quart au baron de Wangen<ref>Arthur Benoit : « Essai sur les limites du diocèse de Strasbourg dans le département de la Meurthe », dans Mémoires de la Société d'archéologie lorraine, seconde série, {{XIe}} volume, imprimeur Lepage, Nancy (1869), pages 561 et 562 [https://books.google.fr/books?id=bacTAAAAYAAJ&pg=PA562&dq=Garrebourg+Ribeaupierre+Wangen&hl=fr&ei=teWSTeP1DoGy8QOv8NTmAw&sa=X&oi=book_result&ct=result&resnum=2&ved=0CDQQ6AEwAQ#v=onepage&q=Garrebourg%20Ribeaupierre%20Wangen&f=false]</ref>.
+
+La [[guerre de Trente Ans]] (1618-1648), à laquelle s’ajoute la famine de 1636, ravage Garrebourg qui reste désert pendant une vingtaine d’années. Au [[traité de Westphalie]] (1648), Garrebourg est toujours indivis entre les descendants des quatre coproprétaires : les [[Comté de Hanau-Lichtenberg|Hanau-Lichtenberg]], [[Famille de Ribeaupierre|Ribeaupierre]], Wangen et le duc [[Charles IV de Lorraine]]. Un repeuplement est nécessaire. « En 1659, les cinq bourgeois (de Garrebourg) qui avaient survécu aux désordres des guerres, et sur l’invitation de leurs seigneurs, regagnèrent leurs masures ruinées et leurs champs en friches »<ref>Christian Lepinte : « Le pays de Phalsbourg, une terre de rencontre » dans ''Trois provinces de l’Est : Lorraine, Alsace, Franche-Comté'', Le Roux, Strasbourg (1957), pages 37-75</ref>.
+
+Le {{date|28 février 1661}}, le [[traité de Vincennes]], signé entre le duc [[Charles IV de Lorraine]] et le roi de France [[Louis XIV]], prévoit la cession d'un corridor de {{unité|2|km}} de large entre Metz et Phalsbourg. Celui-ci permet au roi de France de rejoindre l'Alsace sans passer par une terre étrangère. C'est la route de France ou route royale<ref>{{Lien web |auteur1=Anne Berthes |titre=Les bornes royales |url=https://www.pierres-info.fr/les_bornes_royales/index.html |site=pierres-info.fr}}.</ref>. Garrebourg fait partie de ce corridor et un quart du village devient ainsi royal<ref>[http://www.archives57.com/phocadownload/2._COMMUNES/frad57-ed247-garrebourg-20210802.pdf 247 ED - Archives communales de Garrebourg]</ref>. Pour marquer cette souveraineté, Jean-Baptiste Colbert de Saint-Pouange (cousin de [[Jean-Baptiste Colbert]]) fit planter, le {{date|23 octobre 1661}}, une borne aux armes de France devant l’église<ref>Arthur Benoit : « Essai sur les limites du diocèse de Strasbourg dans le département de la Meurthe », dans ''Mémoires de la Société d'archéologie lorraine'', seconde série, {{XIe}} volume, imprimeur Lepage, Nancy (1869), pages 561 et 562 [https://books.google.fr/books?id=bacTAAAAYAAJ&pg=PA562&dq=Garrebourg+Ribeaupierre+Wangen&hl=fr&ei=teWSTeP1DoGy8QOv8NTmAw&sa=X&oi=book_result&ct=result&resnum=2&ved=0CDQQ6AEwAQ#v=onepage&q=Garrebourg%20Ribeaupierre%20Wangen&f=false]</ref>.
+
+Garrebourg continue de se repeupler essentiellement par des immigrants suisses, tiroliens, ou bavarois lesquels imposent la langue allemande aux minorités romanes très réduites. Entre 1667 et 1710, pour 2 Picards et 1 Comtois, il y a à Garrebourg 2 Alsaciens, 4 Suisses, 3 Souabes, 1 Bavarois et 4 Tiroliens<ref>Christian Lepinte : « Le pays de Phalsbourg, une terre de rencontre » dans ''Trois provinces de l’Est : Lorraine, Alsace, Franche-Comté'', Le Roux, Strasbourg (1957), page 59 [https://books.google.fr/books?id=RMcZAAAAIAAJ&q=A+Garbourg,+entre+1667+et+1710&dq=A+Garbourg,+entre+1667+et+1710&hl=fr&ei=l9-STbSWO8a38gOp5cXmAw&sa=X&oi=book_result&ct=result&resnum=1&ved=0CDcQ6AEwAA]</ref>.
+
+Vers 1705, la Marche de Marmoutier, auparavant reconstituée en partie par l’évêque de Strasbourg [[François Egon de Furstenberg]], retrouve la majorité de ses possessions d’origine. Garrebourg appartient alors pour ¼ au roi de France et pour ¾ à l’abbaye de Marmoutier<ref name="Christian Lepinte">Christian Lepinte : « Garbourg, vieux village de la Marche de Marmoutier » dans ''Monographie Marmoutier'', 9-10, III / IV, 1954, page 15, publiée par la Société d'histoire et d'archéologie de Saverne et environs (SHASE)</ref> et fait donc partie du [[diocèse de Strasbourg]].
+
+Mais les Garrebourgeois perdent nombre de leurs droits communaux d’autrefois, notamment les droits forestiers. De nombreux litiges naissent entre les Garrebourgeois et l’abbaye. Les 3 et {{date|4 avril 1708}}<ref>Archives Départementales du Bas-Rhin, liasse H 622, pièce 31</ref>, des experts retracent les limites du ban de Garrebourg dans un acte du greffe de la [[prévôté de Phalsbourg]]. Le {{date|15 mai 1717}}, une délimitation est ordonnée par J.-B. Coulon<!-- impossible : Jean-Baptiste Coulon grand-Maître des Eaux et Forêt est né le 8 juillet 1731. Son père, Edmond, également Gd Maître est né le 18 juillet 1704 (sources archives départementales des Ardennes) --> de la Grange-aux-Bois, Grand Maistre des Eaux et Forêts de la Généralité de Metz. Le {{date|19 mai}}, l’abbaye est priée de présenter à J.-B. Coulon les titres justificatifs de la propriété et « sans indivise » qu’ils prétendent avoir dudit bois de « la Taiche » (Titschel) lieu du conflit. Et le {{date|26 mai}}, il est décidé qu’il sera procédé à la « reconnaissance des limites dudit bois de la Teitschel d’avec le ban de Garrebourg et qu’il sera planté des bornes de pierre »<ref>Archives Départementales du Bas-Rhin, liasse H 623, pièces 16, 90 et 91</ref>. Des bornages auront lieu fin 1717, puis en 1760, ainsi qu’en 1784<ref>Simone et Jean-Joseph Ring : ''Abornements forestiers anciens dans la Marche de Marmoutier'', 2008, page 15, cahier n° 222a de la Société d'histoire et d'archéologie de Saverne et environs (SHASE)</ref>. Sur la borne se trouve le dessin d'une crosse abbatiale et du « M » symbole de la Marche de Marmoutier.
+
+=== La période révolutionnaire ===
+Mais les plaintes et litiges entre Garrebourg et l’abbaye se poursuivent jusqu’à la Révolution et sont rapportées dans deux cahiers de doléances de 1789<ref name="Robert Boehm">Robert Boehm : ''Les anciennes populations de Garrebourg'', 2007, Éditions Robert Boehm, Sarrebourg</ref>.
+
+Le {{date|13 février 1790}}, l’abolition des vœux monastiques et des ordres religieux réguliers met fin à l’antique appartenance de Garrebourg à l’abbaye alsacienne. La forêt de Garrebourg marquée aux armes de Marmoutier est vendue comme bien national<ref name="Christian Lepinte"/>.
+
+La même année, la délimitation des départements français situe Garrebourg dans la Meurthe, donc en Lorraine, et ce malgré les protestations des Garrebourgeois et des habitants de villages environnants, et malgré l’accord du district de Haguenau et du département du Bas-Rhin de les intégrer<ref name="procès verbal"/>{{,}}<ref>Dagobert Fischer : « Lutzelbourg, le château et le village », dans ''Mémoires de la Société d'archéologie lorraine et du Musée historique lorrain'', Vol. 21, Nancy, 1871, page 194-195 [https://archive.org/stream/memoiresdelasoci21soci/memoiresdelasoci21soci_djvu.txt]</ref>. De plus, la loi du {{date|12 juillet 1790}} sur la [[constitution civile du clergé]] stipulant l’adaptation des diocèses aux limites départementales élimine Garrebourg du diocèse de Strasbourg. Le village de Garrebourg devient définitivement lorrain.
+
+=== Le {{s-|XIX}} (1815-1914) ===
+Vers le milieu du {{s-|XIX}}, divers évènements incitent des Garrebourgeois à quitter le village pour émigrer en Amérique vue comme une terre promise de liberté. Ainsi, entre 1840 et 1875, au moins 179 personnes y émigrent<ref name="Robert Boehm" />. Les raisons peuvent être diverses : crise agricole et paupérisation rurale en 1846, épidémie de fièvre typhoïde dans le village en 1851, fermeture de la fabrique d'allumettes en 1852<ref>Service départemental d'archives de la Moselle, E-Dépôt 247, série D, [[Saint-Julien-lès-Metz]]</ref>, nouvelles facilités de transport (voie ferrée Paris-Strasbourg achevée en 1848 et [[canal de la Marne au Rhin]] en 1853 passant tous deux au pied de Garrebourg), refus du service militaire pour se soustraire au recrutement pour la guerre de Crimée (1853-1856) et, plus tard, annexion de l’Alsace-Moselle "[[Reichsland Elsass-Lothringen]]" par l’[[Empire allemand]] en 1871.
+
+Une clause du [[traité de Francfort]] du {{date|10 mai 1871}} permet aux Alsaciens-Lorrains la possibilité de conserver la nationalité française. Les autorités imposent ensuite qu'ils quittent la région avant le {{date|1 octobre 1872}} pour conserver la nationalité française. Une dizaine de Garrebourgeois quittent le village, et ceux qui y sont restés deviennent, de fait, automatiquement Allemands<ref name="Robert Boehm" />. Ainsi Garrebourg fait alors partie du [[district de Lorraine]] et de l'[[Arrondissement de Sarrebourg (Empire allemand)|arrondissement de Sarrebourg]]. En complément de ce changement de nationalité, Garrebourg passe du [[diocèse de Nancy-Toul]] resté français au [[diocèse de Metz]].
+
+== Politique et administration ==
+=== Administration municipale ===
+==== Élections de 2026 ====
+Depuis la loi du {{date|21 mai 2025}}, le [[Conseil municipal (France)|conseil municipal]] de Garrebourg, commune de moins de {{unité|1000|habitants}}, est élu au scrutin de liste proportionnel à deux tours avec prime majoritaire, comme l'ensemble des autres communes<ref>{{Lien web |titre=Quelles sont les principales règles des élections municipales ? |url=https://www.vie-publique.fr/fiches/20202-quelles-sont-les-principales-regles-des-elections-municipales  |date=16 février 2026 |site =vie-publique.fr |consulté le= 22 novembre 2026}}</ref>. Le nombre d'habitants au recensement de 2023<ref group=Note>Pour déterminer le nombre de conseillers municipaux à élire, la dernière population municipale authentifiée entrée en vigueur avant le scrutin est retenue, à savoir la population millésimée 2023 pour les élections de 2026.</ref> étant compris entre 100 et 499, le [[Élection municipale en France#Nombre et élection des conseillers municipaux|nombre de sièges de conseillers municipaux]] à pourvoir lors de l'élection de 2026 est de onze<ref>{{Légifrance|base=CGCT|numéro=L2121-2|texte=art L. 2121-2 du code général des collectivités territoriales}}.</ref>. 
+
+Une seule liste, menée par Christian Fries, maire sortant<ref name=RNE2025>{{Lien web |url=https://explore.data.gouv.fr/fr/datasets/69a233819c17f13feedbc2cc/?Code%20de%20la%20commune__contains=57244#/resources/c5026511-0a7f-4d79-9c2f-5c61376d2c0b |titre=Répertoire national des élus - Elections municipales 2026 - Maires et conseillers municipaux sortants  |date=2 mars 2026|site =le portail des données publiques de l'État |consulté le= 22 novembre 2026}}.</ref>, est déposée lors du premier tour qui a lieu le {{date-|15 mars 2026}}. Les {{nobr|11 conseillers}} municipaux sont ainsi élus dès le premier tour. Le taux de participation est de 57,52 %<ref name=Monde>{{Lien web |url=https://www.lemonde.fr/resultats-municipales-2026/garrebourg-57244/ |titre=Résultats des élections municipales 2026 à Garrebourg  |date=mars 2026|site =lemonde.fr|consulté le= 22 novembre 2026}}.</ref>{{,}}<ref name=Result>{{Lien web |titre=Publication des résultats au 1er tour - commune de Garrebourg |url=https://www.resultats-elections.interieur.gouv.fr/municipales2026/ensemble_geographique/44/57/57244/ |date=16 mars 2026 |site =resultats-elections.interieur.gouv.fr |consulté le=22 novembre 2026 }}</ref>. Christian Fries est réélu maire le {{date|20 mars 2026}}<ref name=RNE>{{Lien web |url=https://explore.data.gouv.fr/fr/datasets/5c34c4d1634f4173183a64f1/?Code%20de%20la%20commune__contains=57244#/resources/2876a346-d50c-4911-934e-19ee07b0e503|titre= Répertoire national des élus (RNE) - version du 11 août 2026 |site =le portail des données publiques de l'État |consulté le= 22 novembre 2026}}.</ref>.
+
+==== Liste des maires ====
+{{ÉluDébut |Titre=Liste des maires successifs}}
+|-
+|colspan="5" align="center" bgcolor="#f3fff3" |
+{{boîte déroulante
+|align=center
+|alignB=center
+|alignT=center
+|couleurFondT=#f3fff3
+|couleurFondB=green
+|titre=Maires avant 1945
+|label=
+|largeur=100%
+|contenu=
+
+{{ÉluDébut |Titre=}}
+{{Élu |Début=           |Fin= |Identité=                   }}
+{{Élu |Début= 1628 |Fin= 1661|Identité= Christmann Diebolt |Parti= |Qualité= }}
+{{Élu |Début= 1671 |Fin= 1708|Identité= Pierre Schmitt |Parti= |Qualité= }}
+{{Élu |Début= 1708 |Fin= 1715|Identité= Gaspard Bollo (ou Bolle) |Parti= |Qualité= }}
+{{Élu |Début= 1714 |Fin= 1716|Identité= Jean-Jacques Marvette |Parti= |Qualité= }}
+{{Élu |Début= 1716 |Fin= 1722|Identité= Jean Meinrad Roettig |Parti= |Qualité= }}
+{{Élu |Début= 1722 |Fin= |Identité= Pierre Henry (Heinrich) |Parti= |Qualité= }}
+{{Élu |Début= 1732 |Fin= |Identité= Jean Meinrad Roettig |Parti= |Qualité= }}
+{{Élu |Début= 1788 |Fin= 1790|Identité= Michel Chable |Parti= |Qualité= }}
+{{Élu |Début= 1790 |Fin= 1791|Identité= Michel Brandmayer |Parti= |Qualité= Procureur}}
+{{Élu |Début= 1791 |Fin= 1793|Identité= Michel Elsensohn |Parti= |Qualité= }}
+{{Élu |Début= 1793 |Fin= 1795|Identité= Blaise End |Parti= |Qualité= }}
+{{Élu |Début= 1795 |Fin= 1796|Identité= Michel Stiltz |Parti= |Qualité= }}
+{{Élu |Début= 1796 |Fin= 1797|Identité= Michel Kayser |Parti= |Qualité= }}
+{{Élu |Début= 1797 |Fin= 1798|Identité= Antoine Kuhn |Parti= |Qualité= }}
+{{Élu |Début= 1798 |Fin= 1802|Identité= Nicolas Martin |Parti= |Qualité= }}
+{{Élu |Début= 1802 |Fin= 1804|Identité= Nicolas Droste |Parti= |Qualité= }}
+{{Élu |Début= 1804 |Fin= 1809|Identité= Jean Georges Elsensohn |Parti= |Qualité= }}
+{{Élu |Début= 1809 |Fin= 1813|Identité= Jacques Heller (Hellert) |Parti= |Qualité= }}
+{{Élu |Début= 1813 |Fin= 1815|Identité= Joseph Elsensohn |Parti= |Qualité= }}
+{{Élu |Début= 1815 |Fin= 1816|Identité= Joseph Cund |Parti= |Qualité= }}
+{{Élu |Début= 1816 |Fin= 1830|Identité= Joseph Colman Elsensohn |Parti= |Qualité= }}
+{{Élu |Début= 1830 |Fin= 1832|Identité= Jacques Karleskind |Parti= |Qualité= }}
+{{Élu |Début= 1832 |Fin= 1848|Identité= Antoine Stiltz |Parti= |Qualité= }}
+{{Élu |Début= 1848 |Fin= 1855|Identité= Bernard Frœliger |Parti= |Qualité= }}
+{{Élu |Début= 1855 |Fin= 1865|Identité= Antoine Stiltz |Parti= |Qualité= }}
+{{Élu |Début= 1865 |Fin= 1881|Identité= Bernard Froeliger |Parti= |Qualité= }}
+{{Élu |Début= 1881 |Fin= 1886|Identité= Bernard Bertanier |Parti= |Qualité= }}
+{{Élu |Début= 1886 |Fin= 1893|Identité= Michel Frœliger |Parti= |Qualité= }}
+{{Élu |Début= 1893 |Fin= 1907|Identité= Auguste Linck |Parti= |Qualité= }}
+{{Élu |Début= 1907 |Fin= 1908|Identité= Jacques Frœliger |Parti= |Qualité= }}
+{{Élu |Début= 1908 |Fin= 1918|Identité= Léon Schott |Parti= |Qualité= }}
+{{Élu |Début= 1918 |Fin= 1924|Identité= Florent Soudier |Parti= |Qualité= }}
+{{Élu |Début= 1924 |Fin= 1945|Identité= Léger Kuhn |Parti= |Qualité= }}
+
+{{ÉluFin}}
+}}
+{{ÉluDonnées}}
+{{Élu |Début= 1945 |Fin= 1947|Identité= Alfred Négelé |Parti= |Qualité= }}
+{{Élu |Début= 1947 |Fin= 1965|Identité= Philippe Seiser |Parti= |Qualité= }}
+{{Élu |Début= 1965 |Fin= 1983|Identité= Antoine Thiry |Parti= |Qualité= }}
+{{Élu |Début= 1983 |Fin= 2008|Identité= Aloyse Soudier |Parti= |Qualité= }}
+{{Élu |Début= 2008 |Fin= ?|Identité= Aloyse Soudier |Parti= |Qualité= }}
+{{Élu |Début= mai 2020 |Fin= |Identité= Christain Fries |Parti= |Qualité= }}
+
+{{Élu actuel |Début = mai 2020 |Fin= |Identité=Christian Fries |Parti= |Qualité=Ingénieur et cadre technique d'entreprise<br><small>Réélu en 2026<ref name=RNE/></small>}}
+{{ÉluFin}}
+
+== Population et société ==
+=== Démographie ===
+==== Évolution démographique ====
+<!--Le paragraphe que vous essayez de modifier est rédigé automatiquement par un modèle. 
+Veuillez insérer votre texte après {{Population de France/section}} -->
+
+{{Population de France/section}}
+
+=== Enseignement ===
+Établissements d'enseignements<ref>[https://www.journaldesfemmes.fr/maman/ecole/garrebourg/ville-57244 Établissements d'enseignements]</ref> :
+* École maternelle et primaire,
+* Collège à Phalsbourg,
+* Lycées à Phalsbourg, Saverne.
+
+=== Santé ===
+Professionnels et établissements de santé<ref>[https://medecin-360.fr/57/garrebourg/ Professionnels et établissements de santé]</ref> :
+* Médecins à Dannelbourg, Arzviller, Phalsbourg, Dabo, Gottenhouse, Saverne,
+* Pharmacies à Garrebourg, Lutzelbourg, Phalsbourg, Dabo, Saverne,
+* Hôpitaux à Phalsbourg, Niderviller, Saverne.
+
+=== Cultes ===
+* Culte catholique, 4 Paroisses<ref>[https://4paroisses.fr/bin/horaires.php?cmd=&ville=Garrebourg&id=1672509043.403 4 Paroisses]</ref>, [[Diocèse de Metz]].
+
+=== Budget et fiscalité 2021 ===
+[[Fichier:Garrebourg Eglise.jpg|vignette|Mairie, église et grotte de Lourdes.]]
+En 2021, le budget de la commune était constitué ainsi<ref>[https://www.impots.gouv.fr/cll/zf1/communegfp/cll/zf1/accueil/flux.ex?_flowId=accueilcclloc-flow Les comptes de la commune]</ref> :
+* total des produits de fonctionnement : {{unité|389000|€}}, soit {{unité|771|€}} par habitant ;
+* total des charges de fonctionnement : {{unité|371000|€}}, soit {{unité|734|€}} par habitant ;
+* total des ressources d'investissement : {{unité|111000|€}}, soit {{unité|221|€}} par habitant ;
+* total des emplois d'investissement : {{unité|109000|€}}, soit {{unité|216|€}} par habitant ;
+* endettement : {{unité|2000|€}}, soit {{unité|5|€}} par habitant.
+ 
+Avec les taux de fiscalité suivants :
+* taxe d'habitation : 18,20 % ;
+* taxe foncière sur les propriétés bâties : 23,91 % ;
+* taxe foncière sur les propriétés non bâties : 84,01 % ;
+* taxe additionnelle à la taxe foncière sur les propriétés non bâties : 0,00 % ;
+* cotisation foncière des entreprises : 0,00 %.
+ 
+Chiffres clés Revenus et pauvreté des ménages en 2019 : médiane en 2019 du revenu disponible, par unité de consommation : {{unité|22130|€}}<ref>[https://www.insee.fr/fr/statistiques/2011101?geo=COM-57244 Chiffres clés Évolution et structure de la population. Dossier complet]</ref>.
+
+== Économie ==
+=== Entreprises et commerces ===
+==== Agriculture ====
+* Élevage d'ovins et de caprins.
+* Élevage d'autres bovins et de buffles.
+* Élevage d'autres animaux.
+
+==== Tourisme ====
+* Hébergements et restauration à Henridorff, Lutzelbourg, Haselbourg.
+
+==== Commerces ====
+* Commerces et services.
+* Débits de boissons.
+* Fabrication de verre creux.
+* Fabrication et façonnage d'autres articles en verre, y compris verre technique.
+
+== Culture locale et patrimoine ==
+[[Fichier:Garrebourg Église Saint-Coloman.jpg|vignette|Église Saint-Coloman]]
+[[Fichier:GrotteGarrebourg2008.jpg|vignette|[[Grotte de Lourdes]].]]
+=== Lieux et monuments ===
+* Ancien chemin romain<ref>[https://www.persee.fr/doc/rea_0035-2004_1932_num_34_3_2663 Une frontière romaine étudiée sur le terrain. Les limites de la Belgica et de la Germania en Lorraine], par Émile Linckenheld. Revue des Études Anciennes  Année 1932  34-3  pp. 265-287]</ref>.
+* Vestiges gallo-romains au lieu-dit ''Tiergarten''<ref>[https://hal.archives-ouvertes.fr/hal-01007619/document  Dossiers du programme européen “Rural Landscape in north-eastern Roman Gaul”], dirigé par Michel Reddé, directeur d’études à l’École pratique des Hautes Études (EPHE)]</ref>.
+* Stèles de [[Mercure (mythologie)|Mercure]], [[Rosmerta]], [[Épona]], [[Mars (mythologie)|Mars]]…) conservées au [[Musée du Pays de Sarrebourg]] (Lorraine) et stèle-maison au [[Musée du château des Rohan à Saverne|Musée archéologique de Saverne]] (Alsace)<ref>[https://archeographe.net/node/250 Les hameaux gallo-romains du piémont des Vosges]</ref>{{,}}<ref>{{ Base Palissy |IM67004144|stèle (38), stèle maison}}</ref>{{,}}<ref>{{ Base Palissy |IM67004113|stèle (6)}}</ref>.
+* Grotte des Francs-tireurs<ref>[https://www.tourisme-lorraine.fr/a-voir-a-faire/visites/sites-naturels/847000537-grotte-des-francs-tireurs-garrebourg Grotte des Francs-tireurs]</ref>, où les Garrebourgeois se sont réfugiés en 1870, à l’approche des troupes allemandes. Elle se situe à proximité du sentier de grande randonnée qui relie Lutzelbourg à Dabo par les crêtes.
+* [[Cristallerie Lehrer]], perpétuant un savoir-faire familial dans l'[[Cristal (verre)|art de la taille sur cristal]]<ref>[https://www.blelorraine.fr/2022/12/des-boules-de-noel-de-la-cristallerie-lehrer-a-garrebourg/ Boules de Noël de la cristallerie de Bruno Lehrer à Garrebourg], par Thomas Riboulet</ref>{{,}}<ref>[https://www.cristallehrer.com/ Christal Lehrer]</ref>.
+:: Pôle touristique majeur du [[Pays de Sarrebourg]] sur la Route du Verre et du Cristal en Lorraine<ref>[https://www.blelorraine.fr/2020/07/sur-la-route-du-verre-et-du-cristal-en-lorraine/ Sur la Route du Verre et du Cristal en Lorraine]</ref> (comme le site verrier de Meisenthal<ref>[https://www.blelorraine.fr/2022/05/un-nouvel-ecrin-pour-le-site-verrier-de-meisenthal/ Un nouvel écrin pour le site verrier de Meisenthal]</ref>).
+:: La [[cristallerie]] Lehrer, créée le {{date|1 juillet 1995}}<ref>[https://www.societe.com/societe/cristal-lehrer-bruno-401823232.html Présentation de la société Cristal Lehrer Bruno]</ref>, au pied du [[Plan incliné de Saint-Louis-Arzviller]] et le fameux [[Rocher de Dabo]], dans le Pays de Sarrebourg.
+
+==== Édifices religieux ====
+* Église dédiée à [[Colman de Stockerau|saint Coloman]]<ref>[https://www.patrimoine-religieux.fr/eglises_edifices/57-Moselle/57244-Garrebourg/165745-EgliseSaint-Coloman Église Saint Coloman], sur l'[[Observatoire du patrimoine religieux]]</ref>{{,}}<ref>[http://www.archives57.com/phocadownload/4._ARCHIVES_MODERNES/4.5_Affaires_militaires/4.5.2._Dommages_de_guerre/frad57%2010rdommages_guerre14-18%20v2.pdf Les dommages de la Grande Guerre en Moselle], 10R150</ref> (parfois orthographié Colman), ré-édifiée en 1730, restaurée en 1750, agrandie en 1863. Le {{date|30 mars 1835}}, le curé de Garrebourg, Michel Frédéric (1803-1856) a reçu un reliquaire certifié authentique par le pape comme contenant des reliques de [[Colman de Stockerau]]<ref>[http://www.passe-present.com/revue_pdf/REVUE_N10.pdf Passé présent. La Moselle dévoilée], pp. 40 à 42</ref>.
+:: Orgue de l'église Saint-Coloman de [[Dalstein-Haerpfer]] et Robert Kriess, facteurs d'orgues<ref>[http://orgue.free.fr/of57-149.html Orgue Dalstein-Haerpfer (1903)-Robert Kriess (1967)]</ref>.
+* [[Grotte de Lourdes]]<ref>[[Liste de répliques de la grotte de Lourdes]]</ref>{{,}}<ref>[http://grottesdelourdesenmoselleest.blogspot.com/p/repliques-des-grottes-de-lourdes-bitche.html Les grottes de Lourdes en Moselle-Est]. Garrebourg : Grotte de Lourdes érigée et bénie le {{date|10 juin 1904}} par l'évêque [[Willibrord Benzler]] de Metz</ref>.
+* Presbytère édifié en 1731.
+* Nombreux calvaires disséminés dans le village datant du milieu du {{s-|XIX}}, dont une croix, près de l'église, datant de 1745.
+*  Borne indiquant la partie de la forêt de Garrebourg appartenant à l'[[Abbaye Saint-Étienne de Marmoutier]]<ref>[http://piblo29.free.fr/wiki_chouette/index.php?title=Abornements_forestiers_anciens_dans_la_Marche_de_Marmoutier Abornements forestiers anciens dans la Marche de Marmoutier]</ref>.
+* Monument aux morts<ref>[https://monumentsmorts.univ-lille.fr/monument/55649/garrebourg-cimetierecommunal/?elm=24021 Monument aux morts] </ref> : Conflits commémorés : Guerre franco-allemande [[1914-1918]] - [[Guerre d'Algérie|AFN-Algérie (1954-1962)]].
+
+=== Personnalités liées à la commune ===
+* Elvira Amrhein (1957), artiste peintre née en Allemagne et installée à Garrebourg<ref>[http://elvira.amrhein.free.fr/gallery_menu.php?galerie=8 Elvira Amrhein]</ref>.
+* Joseph Winckler, premier curé de Haselbourg. Il habitait Garrebourg de 1728 à 1731. La Paroisse de Haselbourg fut en effet desservie par les curés de Dabo et de Garrebourg jusqu'en 1804<ref>[https://www1.haselbourg.fr/paroisse/ la Paroisse de Haselbourg]</ref>.
+
+=== Héraldique ===
+{{Article connexe|Armorial des communes de la Moselle}}
+{{Blason commune
+ | commune      = Garrebourg
+ | image        = Blason ville fr Garrebourg (Moselle).svg
+ | blasonnement = D'argent à la borne d'azur chargée d'une fleur de lys d'or, au chef coupé crénelé d'azur et d'argent, soutenu d'une divise de sable.
+ | explications = Armes parlantes, représentant la muraille du bourg fortifié, avec la borne armoiriée de 1661 qui se trouve en face de l'église, indiquant la possession royale<ref>[https://armorialdefrance.fr/page_blason.php?ville=7352 L'Armorial des villes et villages de France]</ref>.
+}}
+
+=== Articles connexes ===<!--Liens vers des pages de l'encyclopédie fr.wikipedia-->
+{{Autres projets
+ | commons = Category:Garrebourg
+ | wiktionary = Garrebourg
+}}
+* [[Liste des communes de la Moselle]]
+* [[Verrerie dans le massif des Vosges]]
+
+== Bibliographie ==
+* {{Article |auteur1=Manuela Marsac |titre=''Garrebourg, une aventure humaine'' : un film met en lumière le patrimoine local |périodique=[[Républicain Lorrain]] |date=8 novembre 2022 |lire en ligne=https://www.republicain-lorrain.fr/culture-loisirs/2022/11/08/garrebourg-un-film-met-en-lumiere-le-patrimoine-local}}
+* {{Lien web |titre=Photos aériennes de Garrebourg |url=https://www.leuropevueduciel.com/photos-aeriennes/france/lorraine/moselle/garrebourg/ |site=leuropevueduciel.com}}
+* {{Lien web |titre=Histoire et patrimoine de Garrebourg |url=https://www.charles-de-flahaut.fr/wordpress/histoire-et-patrimoine-de-garrebourg-moselle/ |site=Histoire de France - Communiqués |date=1 octobre 2022}}
+* {{Lien brisé |titre=Garrebourg, son histoire, son blason |url=http://www.garrebourg57.fr/fr/information/65019/garrebourg-histoire |brisé le=10 décembre 2026}}
+* {{Lien web |titre=Chiffres clés publiés par l'institut national de la statistique et des études économiques (INSEE). Dossier complet |url=https://www.insee.fr/fr/statistiques/2011101?geo=COM-57244 |site=[[Institut national de la statistique et des études économiques|Insee]]}}
+* {{Lien brisé |titre=Inventaire national du patrimoine naturel de la commune |url=https://inpn.mnhn.fr/collTerr/commune/57244/tab/especes |brisé le=10 décembre 2026 |note=HTTP 500}}
+
+=== Liens externes ===
+* [http://www.garrebourg57.fr/ Site officiel de la commune]
+* {{Bases}}
+* {{Autorité}}
+* [http://wikiwix.com/cache/?url=http://www.ign.fr/affiche_rubrique.asp?rbr_id=1087%26CommuneId=53116 Garrebourg sur le site de l'Institut géographique national]
+* [http://www2.culture.gouv.fr/culture/inventai/patrimoine/ Le patrimoine architectural et mobilier de la commune] sur le site officiel du [[Ministère de la Culture (France)|ministère français de la Culture]] (base architecture et patrimoine), archives de la médiathèque de l'architecture et du patrimoine, et service de l'inventaire général de la Région
+* {{fr}} [https://www.grand-est.developpement-durable.gouv.fr/ Site de la Direction Régionale de l’Environnement, de l'Aménagement et du Logement (DREAL)]
+* {{Lien web |titre= Climadiag Commune : diagnostiquez les enjeux climatiques de votre collectivité. |date =novembre 2022 |url=https://meteofrance.com/climadiag-commune |site=[[Météo-France]] |consulté le=31 octobre 2025}}. Site élaboré à partir des données de [[Réchauffement climatique en France#Scénarios à l’échelle nationale|projections climatiques de référence DRIAS-2020]]. Entrer le nom de la commune pour afficher une liste d’indicateurs climatiques caractérisant la commune aux horizons 2030, 2050 et 2100 et pouvoir ainsi s'[[Adaptation au changement climatique en France|adapter aux changements climatiques]].
+== Notes et références ==
+=== Notes et cartes ===
+* Notes
+{{Références|groupe=Note}}
+
+* Cartes
+{{Références|groupe=Carte}}
+
+=== Références ===
+{{Références}}
+
+{{Palette|Petits villages de Moselle}}
+{{Portail|Moselle|communes de France}}
+
+[[Catégorie:Commune en Moselle]]
+[[Catégorie:Localité sur la Zorn]]
+[[Catégorie:Histoire de l'archevêché de Strasbourg]]
+[[Catégorie:Pays de Sarrebourg]]
