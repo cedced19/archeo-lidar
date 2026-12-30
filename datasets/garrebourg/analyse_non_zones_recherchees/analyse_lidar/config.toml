@@ -1,0 +1,57 @@
+# Réglages de l'analyse des quatre secteurs peu étudiés de Garrebourg.
+# Positions : mètres (E, N) depuis l'origine (Lambert-93). Rectangles : [E min, N min, E max, N max].
+origine = [1010000, 6852000]
+
+[urbanise]            # moins strict que l'analyse générale : seuls les bâtiments et les routes sont écartés
+batiments_m = 10
+routes_m = 5
+rails_m = 15
+landuse = []
+leisure = ["pitch", "swimming_pool"]
+amenity = ["parking"]
+tourism = []
+routes = ["primary", "secondary", "tertiary", "unclassified", "residential", "service", "living_street"]
+
+# Secteurs : lieux-dits du cadastre quand ils existent, sinon rectangle.
+[secteurs]
+"Schlossgarten" = { cadastre = "SCHLOSSGARTEN" }
+"Holtzacker" = { cadastre = "HOLZACKER" }
+"Sud du Holtzacker" = { cadre = [560, 1380, 830, 1549] }
+"Schlossberg" = { cadre = [430, 2170, 690, 2790] }
+"Langenboest (cadastre)" = { cadastre = "LANGENBOEST" }
+"Entre Langenboest et Langenbust" = { cadre = [1440, 2850, 2060, 3150] }
+"Langenbust (sommet boisé)" = { cadre = [1420, 3150, 2050, 3620] }
+
+[temoins]             # occupation gallo-romaine connue
+"Tiergarten" = { cadre = [2380, 640, 3000, 1150] }
+"Wintersberg" = { cadre = [900, 580, 1650, 1120] }
+"Schladen" = { cadre = [1960, 1620, 2260, 2060] }
+
+[anneau]              # recherche d'un rempart autour du sommet du Langenbust
+centre = [1665, 3280]
+rayons = [120, 270]
+gradin_ouest = [210, 321, 140, 270] # directions suivies (degrés, 0 = nord, 90 = est), puis distances fouillées (m)
+temoins = { "Schladen n° 1" = [2131, 1754, 12, 30], "Schladen n° 2" = [2131, 1875, 12, 30] }
+
+[levees]              # levées de terre au sud du Holtzacker, relevées à l'œil
+"A" = [[620, 1494], [629, 1483], [642, 1465], [655, 1446], [653, 1436]]
+"B" = [[655, 1429], [643, 1418], [630, 1405]]
+"C" = [[575, 1427], [592, 1388], [617, 1403], [629, 1384]]
+"D" = [[702, 1519], [690, 1510], [683, 1497], [687, 1480], [693, 1476]]
+"E" = [[697, 1451], [722, 1458], [738, 1464]]
+"F" = [[728, 1484], [740, 1490], [773, 1513]]
+"G" = [[710, 1519], [720, 1497]]
+"H" = [[793, 1533], [811, 1509], [780, 1477]]
+
+[coupes]
+"Levée A" = [634.7, 1459.7, 649.3, 1470.3]
+"Levée B" = [637, 1423, 649, 1409]
+"Levée C" = [601, 1402, 608, 1390]
+"Levée F" = [750, 1509, 762, 1493]
+"Talus du Schlossberg" = [462, 2275, 474, 2255]
+"Chemin du Schlossberg" = [408, 2200, 416, 2180]
+"Creux au pied du rocher du Schlossberg" = [618, 2452, 650, 2450]
+"Gradin ouest du Langenbust" = [1440, 3290, 1530, 3290]
+"Gradin nord-est du Langenbust" = [1830, 3322, 1895, 3340]
+"Double tas du Langenbust" = [1672, 3226, 1680, 3198]
+"Anneau de 7 m du Langenbust" = [1624, 3269, 1646, 3268]

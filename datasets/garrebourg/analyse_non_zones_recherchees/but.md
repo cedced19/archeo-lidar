@@ -30,7 +30,7 @@ Les quatre secteurs retenus ont été très peu étudiés, ou leurs études rest
 | Position (WGS 84) | 48.7068, 7.2350 | 48.7138, 7.2234 | 48.7233, 7.2398 | 48.7084, 7.2253 |
 | Terrain | Croupe habitée, au sud du village | Éperon boisé au-dessus de la Zorn | Hauteur boisée, au nord du village | Au sud-ouest du village |
 | Ce que l'on sait | Nom au cadastre, « jardin du château ». Aucun texte trouvé. | Nom à l'IGN, « mont du château ». Une seule mention publiée, Kremer, 1988. | « Vestiges d'habitations » et carrés de pierres sèches signalés par Reusch en 1911. « Non relevé » en 2014. | Nom au cadastre (*Holzacker*), « champ du bois ». Des recherches y auraient eu lieu, mais aucune étude n'a été trouvée dans ce dépôt. |
-| Ce que montre le relief | Pas de fossé ni d'enceinte. Terrain cultivé puis bâti. | Deux barres rocheuses. Pas de fossé ni d'enceinte visible. | Environ 200 tertres groupés, des gradins, un petit anneau de 7 m | Des levées de terre aux formes anguleuses, d'origine inconnue |
+| Ce que montre le relief | Pas de fossé ni d'enceinte. Terrain cultivé puis bâti. | Deux barres rocheuses. Pas de fossé ni d'enceinte visible. | Environ 200 tertres groupés, des gradins, un petit anneau de 7 m | Des terrasses. Juste au sud, des levées de terre anguleuses, probablement récentes |
 | Document de départ | [schlossgarten_position.md](../schlossgarten_position.md) | [schlossberg_position.md](../schlossberg_position.md) | [RAPPORT.md](../analyse/RAPPORT.md) | [README, dalle 1010-6854](../../../README.md#1010-6854) |
 
 **Trois zones à revoir avant l'analyse LiDAR :**
@@ -157,6 +157,7 @@ Chaque affirmation doit être rangée dans l'une de ces catégories : **attesté
 
 ## Documents déjà disponibles
 
+- [Rapport LiDAR des quatre secteurs](analyse_lidar/RAPPORT.md)
 - [Rapport LiDAR de Garrebourg](../analyse/RAPPORT.md), avec ses [secteurs](../analyse/secteurs.csv) et ses [tertres](../analyse/tertres.csv)
 - [Rapport du Wasserwald et du Bannwald](../../bannwald-wasserwald/analyse/RAPPORT.md)
 - [Schlossberg](../schlossberg_position.md), [Schlossgarten](../schlossgarten_position.md) et [origine du nom Ehrenweg](../schlossgarten_sources/ehrenweg_origine.md)
