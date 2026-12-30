@@ -100,13 +100,13 @@ Ce sont des hypothèses, aucune n'est prouvée.
 2. **Un poste de guet disparu.** Le site s'y prête : un éperon étroit au-dessus de la vallée. C'est l'idée évoquée par Kremer, mais aucun vestige ni texte trouvé ne l'appuie.
 3. **Un lien de propriété avec un château.** Le nom désignerait alors une forêt du seigneur, comme à Lutzelbourg. Rien ne le montre pour Garrebourg.
 
-Le *Schlossgarten*, au sud du village, est aussi intéressant : ce second nom « de château » figure au cadastre, contrairement au Schlossberg. Il pourrait évoquer une demeure seigneuriale dans le village plutôt que sur l'éperon.
+Le [*Schlossgarten*](schlossgarten_position.md), au sud du village, est aussi intéressant : ce second nom « de château » figure au cadastre, contrairement au Schlossberg. Il pourrait évoquer une demeure seigneuriale dans le village plutôt que sur l'éperon.
 
 ## Ce qu'il reste à vérifier
 
 - **Le mémoire de Kremer (1988)**, à demander aux bibliothèques universitaires de Strasbourg. C'est la source la plus importante.
 - **Les cartes allemandes au 1:25 000** (1871-1918), que je n'ai pas consultées. Elles diraient si le nom existait avant l'IGN.
-- **Le cadastre napoléonien** de Garrebourg, aux archives départementales, pour le *Schlossgarten* et le *Schlossberg*.
+- **Les feuilles détaillées du cadastre napoléonien**, aux Archives départementales de la Moselle, cote 35 P 245. Le [plan d'ensemble](schlossgarten_sources/cadastre_napoleonien_tableau_assemblage.jpg) des années 1830 classe l'éperon en « forêt royale », sans nommer le Schlossberg.
 - **Une visite des deux rochers**, à la recherche d'entailles ou de maçonnerie. Sans creuser ni utiliser de détecteur : cela demande une autorisation.
 
 ## Ressources enregistrées

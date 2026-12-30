@@ -1,0 +1,52 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "nom": "Schlossgarten (Garrebourg), rectangle avec marge"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       7.2324,
+       48.705
+      ],
+      [
+       7.2378,
+       48.705
+      ],
+      [
+       7.2378,
+       48.7086
+      ],
+      [
+       7.2324,
+       48.7086
+      ],
+      [
+       7.2324,
+       48.705
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "nom": "Schlossgarten, point OpenStreetMap",
+    "osm": "node/8730253418"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.2348824,
+     48.7062411
+    ]
+   }
+  }
+ ]
+}
