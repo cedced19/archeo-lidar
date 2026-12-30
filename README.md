@@ -198,6 +198,13 @@ C'est la dalle la plus contrastée : 247 m de dénivelé et une pente supérieur
 - **Les chemins.** De longues routes forestières montent en écharpe dans le versant.
 - **La vallée.** Le Baerenbach suit le bas du versant sud puis tourne vers le nord. Un bassin rectangulaire et une station de pompage occupent le fond.
 
+## Pour aller plus loin : Wasserwald et Bannwald
+
+Une analyse séparée compare les plans archéologiques publiés de ces deux hameaux gallo-romains au relief LiDAR :
+
+- [le rapport](datasets/bannwald-wasserwald/analyse/RAPPORT.md), produit avec `scripts/analyser_wasserwald.py` ;
+- [la vue 3D interactive](datasets/bannwald-wasserwald/analyse/vue_3d.html), produite avec `scripts/visualiser_3d.py`.
+
 ## Pourquoi tant de barres rocheuses ?
 
 On retrouve une corniche presque continue sur la plupart des dalles. Le sous-sol régional est fait de grès du Trias, surmontés par endroits d'un conglomérat plus résistant à l'érosion. Les bancs durs forment des corniches, les niveaux tendres des pentes, et les blocs détachés s'accumulent au pied. Cette explication vaut pour les Vosges gréseuses en général : la couche exacte de chaque barre n'a pas été vérifiée sur une carte géologique.

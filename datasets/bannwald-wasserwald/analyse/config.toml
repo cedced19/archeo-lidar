@@ -10,6 +10,7 @@ pdf = "sources/meyer-nusslein-2014-habitats-parcellaires-vosges-du-nord.pdf"
 titre = "Wasserwald, plan d'après F. Pétry (fig. 6)"
 page = 5
 cadre = [53, 521, 540, 755]
+legende = [318, 683, 530, 765]   # zone effacée quand le plan est drapé en 3D
 modele = "similitude"
 recherche = 12
 site = [1130, 180, 1960, 760]

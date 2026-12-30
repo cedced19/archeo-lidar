@@ -1,0 +1,163 @@
+# Lieux cliquables de la vue 3D. E, N : mètres depuis l'origine de config.toml.
+# genre : plan (connu des plans publiés) ou lidar (lu sur le relief, non vérifié).
+# recul : distance de la caméra (m) ; azimut : direction du regard (0 = vers le nord, 90 = vers l'est).
+# images : page du PDF, cadre [x0, y0, x1, y1] en points, légende.
+emprise = [0, 100, 2100, 2100]
+
+[[point]]
+titre = "Viehweg, la voie principale"
+genre = "plan"
+E = 1652
+N = 541
+recul = 260
+azimut = 300
+texte = "Voie de près de 800 m bordée de deux murs. Sur le relief, les deux crêtes sont espacées de 5 m et dépassent la chaussée de 25 à 40 cm. Les murs des parcelles partent de cette voie."
+images = [{ page = 3, cadre = [5, 465, 277, 669], legende = "Fig. 2. Chemin antique bordé de deux murs, sans dégagement. La photo montre le site voisin du Tiergarten-Ditchelkopf, à Garrebourg." }]
+
+[[point]]
+titre = "Sanctuaire du Wasserwald"
+genre = "plan"
+E = 1597
+N = 650
+recul = 170
+azimut = 20
+texte = "Enclos de 30 à 33 m de côté avec une chapelle dans un angle. Fouillé entièrement : trois reliefs votifs, deux autels, une fosse à offrandes et 350 monnaies. L'intérieur du relief est chaotique, sans doute à cause des fouilles."
+images = [{ page = 30, cadre = [355, 288, 482, 436], legende = "Fig. 34 (extrait). Plan de l'enclos cultuel et objets trouvés." }]
+
+[[point]]
+titre = "Bâtiment L1"
+genre = "plan"
+E = 1476
+N = 562
+recul = 170
+azimut = 0
+texte = "L'une des deux plus grandes fermes du hameau : les ensembles L1 et L2 atteignent 600 à 700 m²."
+images = [{ page = 23, cadre = [52, 585, 232, 756], legende = "Fig. 28 (extrait). Bâtiment L1, d'après Pétry 1994." }]
+
+[[point]]
+titre = "Bâtiment L2"
+genre = "plan"
+E = 1408
+N = 567
+recul = 170
+azimut = 0
+texte = "Seconde grande ferme, à l'ouest de L1, dans une parcelle voisine."
+images = [{ page = 23, cadre = [250, 568, 412, 740], legende = "Fig. 28 (extrait). Bâtiment L2, d'après Pétry 1994." }]
+
+[[point]]
+titre = "Ferme T"
+genre = "plan"
+E = 1575
+N = 440
+recul = 190
+azimut = 330
+texte = "Long bâtiment fait de pièces juxtaposées, installé contre un mur de parcelle. Son enclos se devine sur le relief."
+images = [{ page = 23, cadre = [85, 380, 335, 580], legende = "Fig. 28 (extrait). « Ferme T »." }]
+
+[[point]]
+titre = "Bâtiment B"
+genre = "plan"
+E = 1659
+N = 569
+recul = 150
+azimut = 340
+texte = "Petit bâtiment carré, au nord de la voie. À cette taille, le LiDAR ne le distingue pas du sol irrégulier."
+images = [{ page = 23, cadre = [440, 130, 540, 262], legende = "Fig. 28 (extrait). Bâtiment B, d'après Pétry 1978." }]
+
+[[point]]
+titre = "Enclos 1972"
+genre = "plan"
+E = 1450
+N = 628
+recul = 170
+azimut = 0
+texte = "Parcelle fouillée en 1972, le long de la voie ouest. La route forestière actuelle la traverse."
+images = [{ page = 23, cadre = [52, 75, 150, 160], legende = "Fig. 28 (extrait). Construction de l'enclos 1972." },
+  { page = 23, cadre = [52, 160, 200, 282], legende = "Fig. 28 (extrait). Autre construction de l'enclos 1972, contre un mur." },
+  { page = 22, cadre = [105, 266, 476, 515], legende = "Fig. 26. Exemple de soubassement de bâtiment découvert en forêt, dans la région." }]
+
+[[point]]
+titre = "Grand mur sud-ouest"
+genre = "plan"
+E = 1332
+N = 340
+recul = 330
+azimut = 20
+texte = "Le mur le mieux conservé du site : il est détecté sur toute sa longueur, près de 350 m. Les petits monticules voisins sont des pierriers, tas de pierres retirées des champs."
+images = [{ page = 26, cadre = [82, 85, 507, 321], legende = "Fig. 31. Coupe d'un pierrier, au Tiergarten-Ditchelkopf (Garrebourg)." }]
+
+[[point]]
+titre = "Sanctuaire du Bannwald"
+genre = "plan"
+E = 318
+N = 755
+recul = 170
+azimut = 10
+texte = "Enclos d'environ 40 m sur 32 m longé par la voie. Le plan publié et le relief concordent à moins de 1 m."
+images = [{ page = 30, cadre = [412, 625, 535, 735], legende = "Fig. 34 (extrait). Plan de l'enclos cultuel du Bannwald." }]
+
+[[point]]
+titre = "Nœud de murs du Bannwald"
+genre = "plan"
+E = 558
+N = 1540
+recul = 330
+azimut = 10
+texte = "Plusieurs murs se rejoignent ici et délimitent de grandes parcelles. C'est l'un des repères les plus sûrs pour caler le plan de 1858."
+images = [{ page = 28, cadre = [418, 15, 797, 358], legende = "Fig. 32 (extrait). Plan général du secteur, d'après le relevé de 1858." }]
+
+[[point]]
+titre = "A. Enclos face au sanctuaire"
+genre = "lidar"
+E = 1658
+N = 645
+recul = 200
+azimut = 10
+texte = "Environ 37 ares, entourés d'une levée de 30 cm. Absent des plans consultés. Parcelle liée à la voie, peut-être une dépendance du sanctuaire."
+
+[[point]]
+titre = "B. Longue levée vers l'est"
+genre = "lidar"
+E = 1770
+N = 655
+recul = 330
+azimut = 30
+texte = "Environ 400 m de long et 50 cm de haut. Les plans n'en montrent que le début. À l'est, il peut s'agir d'un rebord naturel."
+
+[[point]]
+titre = "C. Tertre à cuvette"
+genre = "lidar"
+E = 1579
+N = 335
+recul = 120
+azimut = 0
+texte = "Environ 14 m de large et 1,7 m de haut, avec un creux de 60 cm au centre. Tas d'épierrement ou tertre funéraire ouvert : la forme est certaine, sa nature est inconnue."
+images = [{ page = 19, cadre = [43, 85, 199, 242], legende = "Fig. 22. À titre de comparaison, une tombe de la Croix-Guillaume (Saint-Quirin), 60-80 apr. J.-C." }]
+
+[[point]]
+titre = "D et E. Deux structures creuses"
+genre = "lidar"
+E = 472
+N = 1183
+recul = 170
+azimut = 340
+texte = "D est ovale (17 × 20 m), E est rectangulaire (22 × 14 m). Leurs bourrelets font 60 à 80 cm de haut. Ce sont peut-être des bâtiments effondrés, dans une zone où le plan n'en indique aucun."
+images = [{ page = 5, cadre = [112, 85, 485, 323], legende = "Fig. 5. À titre de comparaison, la ruine d'un bâtiment à la Croix-Guillaume (Saint-Quirin)." }]
+
+[[point]]
+titre = "F. Annexe du sanctuaire"
+genre = "lidar"
+E = 345
+N = 775
+recul = 110
+azimut = 350
+texte = "Petite construction d'environ 13 × 9 m, accolée à l'angle nord-est de l'enclos et coupée par la route. Absente du plan publié. Un effet du talus routier reste possible."
+
+[[point]]
+titre = "G à M. Champs entre les hameaux"
+genre = "lidar"
+E = 1000
+N = 460
+recul = 560
+azimut = 0
+texte = "Secteur laissé en blanc par la synthèse de 2014. Quatre lignes de murs coupent la crête, avec deux talus parallèles. L'une des parcelles couvre environ 2 ha. Les champs des deux hameaux se touchaient peut-être."

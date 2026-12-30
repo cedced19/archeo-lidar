@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wasserwald et Bannwald en 3D</title>
+<style>
+  :root { --encre:#22302b; --doux:#5b6963; --papier:#fbfaf6; --trait:#d9d8cf; --plan:#1f6fd6; --lidar:#f2b705; --actif:#1d5c4a; }
+  * { box-sizing:border-box; }
+  html, body { margin:0; height:100%; overflow:hidden; font:15px/1.5 "Segoe UI", system-ui, sans-serif; color:var(--encre); }
+  body { background:linear-gradient(#b9cdd6, #e9ece4 70%); }
+  canvas#scene { position:absolute; inset:0; width:100%; height:100%; display:block; touch-action:none; }
+  .panneau { position:absolute; z-index:5; background:var(--papier); border:1px solid var(--trait); border-radius:8px; box-shadow:0 6px 24px #0002; }
+  #reglages { left:14px; top:14px; width:268px; max-height:calc(100% - 28px); overflow:auto; padding:14px 16px; }
+  #fiche { right:14px; top:14px; width:360px; max-height:calc(100% - 28px); overflow:auto; padding:16px 18px; }
+  h1 { font-size:18px; line-height:1.25; margin:0 0 2px; }
+  h2 { font-size:18px; line-height:1.3; margin:0 0 6px; }
+  h3 { font-size:14px; margin:16px 0 6px; }
+  p { margin:0 0 10px; }
+  .note { color:var(--doux); font-size:13px; }
+  label { display:flex; gap:8px; align-items:center; padding:3px 0; cursor:pointer; }
+  label i { width:20px; height:0; border-top:3px solid; flex:none; }
+  label output { margin-left:auto; color:var(--doux); font-variant-numeric:tabular-nums; }
+  input[type=range] { width:100%; accent-color:var(--actif); margin:0 0 6px; }
+  input[type=checkbox], input[type=radio] { accent-color:var(--actif); margin:0; flex:none; }
+  button { font:inherit; color:inherit; cursor:pointer; background:#fff; border:1px solid var(--trait); border-radius:6px; padding:5px 10px; }
+  button:hover { border-color:var(--actif); }
+  button:focus-visible, input:focus-visible, summary:focus-visible { outline:3px solid #1f6fd688; outline-offset:2px; }
+  .rang { display:flex; gap:6px; flex-wrap:wrap; }
+  .legende { height:12px; border-radius:3px; margin:6px 0 2px; }
+  .bornes { display:flex; justify-content:space-between; font-size:12px; color:var(--doux); }
+  summary { cursor:pointer; font-weight:600; font-size:14px; margin-top:14px; }
+  #liste button { display:flex; gap:8px; align-items:center; width:100%; text-align:left; border-color:transparent; background:none; padding:3px 4px; }
+  #liste button:hover, #liste button[aria-current=true] { background:#e8ece4; }
+  .rond { width:11px; height:11px; border-radius:50%; flex:none; border:1.5px solid #fff; box-shadow:0 0 0 1px #0006; }
+  .plan { background:var(--plan); } .lidar { background:var(--lidar); }
+  #reperes { position:absolute; inset:0; overflow:hidden; pointer-events:none; }
+  .repere { position:absolute; left:0; top:0; pointer-events:auto; display:flex; gap:6px; align-items:center; padding:2px 9px 2px 6px; border-radius:20px; background:#fbfaf6e8; border:1px solid #0003; font-size:13px; white-space:nowrap; will-change:transform; }
+  .repere.cache { opacity:.35; } .repere[aria-current=true] { background:var(--encre); color:#fff; z-index:2; }
+  figure { margin:12px 0 0; } figure button { padding:0; border-radius:6px; overflow:hidden; width:100%; background:#fff; }
+  figure img { display:block; width:100%; max-height:300px; object-fit:contain; }
+  figcaption { font-size:13px; color:var(--doux); margin-top:5px; }
+  .genre { display:inline-flex; gap:7px; align-items:center; font-size:13px; color:var(--doux); margin-bottom:4px; }
+  #nav { display:flex; justify-content:space-between; gap:6px; margin-top:14px; }
+  #curseur { position:absolute; z-index:4; left:50%; bottom:12px; transform:translateX(-50%); padding:4px 12px; font-size:13px; font-variant-numeric:tabular-nums; pointer-events:none; white-space:nowrap; }
+  dialog { border:0; border-radius:8px; padding:14px; max-width:94vw; max-height:94vh; background:var(--papier); }
+  dialog::backdrop { background:#101815cc; }
+  dialog img { display:block; max-width:88vw; max-height:78vh; margin:0 auto 8px; background:#fff; min-height:min(60vh,560px); object-fit:contain; }
+  #attente { position:absolute; inset:0; display:grid; place-items:center; z-index:9; background:#e9ece4; font-size:17px; padding:20px; text-align:center; }
+  @media (max-width:820px) {
+    #reglages { width:auto; right:14px; max-height:27%; padding:10px 14px; }
+    #fiche { left:14px; width:auto; top:auto; bottom:14px; max-height:36%; }
+    #curseur { display:none; }
+  }
+</style>
+</head>
+<body>
+<canvas id="scene" aria-label="Relief 3D du Wasserwald et du Bannwald"></canvas>
+<div id="reperes"></div>
+
+<section id="reglages" class="panneau" aria-label="Réglages">
+  <h1>Wasserwald et Bannwald</h1>
+  <p class="note">Glisser pour tourner, clic droit pour déplacer, molette pour zoomer.</p>
+  <div class="rang" id="vues">
+    <button data-vue="ensemble">Ensemble</button><button data-vue="wasserwald">Wasserwald</button><button data-vue="bannwald">Bannwald</button><button data-vue="dessus">Du dessus</button>
+  </div>
+
+  <h3>Couleurs</h3>
+  <div id="modes">
+    <label><input type="radio" name="mode" value="0" checked> Altitude</label>
+    <label><input type="radio" name="mode" value="1"> Creux et bosses</label>
+    <label><input type="radio" name="mode" value="2"> Pente</label>
+    <label><input type="radio" name="mode" value="3"> Relief gris</label>
+  </div>
+  <div class="legende" id="degrade"></div><div class="bornes" id="bornes"></div>
+
+  <h3>Relief</h3>
+  <label for="ex">Hauteurs <output id="exv"></output></label><input id="ex" type="range" min="1" max="4" step="0.1" value="1.5">
+  <label for="mi">Murs et talus <output id="miv"></output></label><input id="mi" type="range" min="1" max="10" step="0.5" value="4">
+
+  <h3>Calques</h3>
+  <div id="calques"></div>
+  <label for="op">Opacité des calques <output id="opv"></output></label><input id="op" type="range" min="10" max="100" step="5" value="85">
+
+  <details open><summary>Lieux</summary><div id="liste"></div></details>
+</section>
+
+<section id="fiche" class="panneau" aria-live="polite"></section>
+<div id="curseur" class="panneau">Passer la souris sur le relief</div>
+<dialog id="zoom"><img alt=""><p class="note"></p><button autofocus>Fermer</button></dialog>
+<div id="attente">Chargement du relief…</div>
+
+<script>/*THREE*/</script>
+<script id="donnees" type="application/json">"DONNEES"</script>
+<script>
+"use strict";
+const $ = s => document.querySelector(s);
+const D = JSON.parse($("#donnees").textContent), R = D.relief;
+const [E0, N0, E1, N1] = R.emprise, CE = (E0 + E1) / 2, CN = (N0 + N1) / 2;
+const octets = t => Uint8Array.from(atob(t), c => c.charCodeAt(0));
+const Z = new Uint16Array(octets(R.z).buffer), M = new Int8Array(octets(R.m).buffer);
+const L = R.lignes, C = R.colonnes;
+const etat = { ex: 1.5, mi: 4, mode: 0, op: .85 };
+
+// --- Hauteurs --------------------------------------------------------------
+function lire(t, e, n) {
+  const c = Math.min(C - 1.001, Math.max(0, (e - E0) / R.pas - .5)), l = Math.min(L - 1.001, Math.max(0, (N1 - n) / R.pas - .5));
+  const c0 = c | 0, l0 = l | 0, u = c - c0, v = l - l0, i = l0 * C + c0;
+  return (t[i] * (1 - u) + t[i + 1] * u) * (1 - v) + (t[i + C] * (1 - u) + t[i + C + 1] * u) * v;
+}
+const altitude = (e, n) => R.zmin + lire(Z, e, n) / 100;
+// Hauteur affichée : relief étiré, plus le micro-relief amplifié à part.
+const hauteur = (e, n) => lire(Z, e, n) / 100 * etat.ex + lire(M, e, n) / 127 * R.micro_max * (etat.mi - 1);
+const place = (e, n, h = 0) => new THREE.Vector3(e - CE, hauteur(e, n) + h, CN - n);
+
+// --- Scène -----------------------------------------------------------------
+let rendu;
+try { rendu = new THREE.WebGLRenderer({ canvas: $("#scene"), antialias: true, alpha: true }); }
+catch (e) { $("#attente").textContent = "Ce navigateur n'affiche pas la 3D (WebGL indisponible)."; throw e; }
+rendu.setPixelRatio(Math.min(devicePixelRatio, 2));
+const scene = new THREE.Scene(), camera = new THREE.PerspectiveCamera(42, 1, 5, 9000);
+const orbite = new THREE.OrbitControls(camera, $("#scene"));
+Object.assign(orbite, { enableDamping: true, dampingFactor: .12, maxPolarAngle: 1.5, minDistance: 40, maxDistance: 4500, zoomToCursor: true });
+
+const TMAX = rendu.capabilities.maxTextureSize, PXM = Math.min(2, TMAX / (E1 - E0), TMAX / (N1 - N0));
+const toile = document.createElement("canvas");
+toile.width = Math.round((E1 - E0) * PXM); toile.height = Math.round((N1 - N0) * PXM);
+const dessin = toile.getContext("2d");
+const texture = t => Object.assign(t, { anisotropy: rendu.capabilities.getMaxAnisotropy(), minFilter: THREE.LinearMipmapLinearFilter, magFilter: THREE.LinearFilter, generateMipmaps: true, needsUpdate: true });
+const tCalques = texture(new THREE.CanvasTexture(toile));
+const image = src => new Promise((ok, non) => { const i = new Image(); i.onload = () => ok(i); i.onerror = non; i.src = src; });
+
+const matiere = new THREE.ShaderMaterial({
+  uniforms: { ex: { value: 1 }, mi: { value: 1 }, mode: { value: 0 }, op: { value: 1 }, zmax: { value: R.zmax - R.zmin }, mmax: { value: R.micro_max },
+    tO: { value: null }, tM: { value: null }, tC: { value: tCalques } },
+  vertexShader: `
+    attribute float aZ, aM; uniform float ex, mi, mmax; varying vec2 vUv; varying vec3 vP;
+    void main() {
+      vUv = uv; vP = vec3(position.x, aZ, position.z);
+      gl_Position = projectionMatrix * modelViewMatrix * vec4(position.x, aZ * ex + aM * mmax * (mi - 1.), position.z, 1.);
+    }`,
+  fragmentShader: `
+    uniform sampler2D tO, tM, tC; uniform float op, zmax; uniform int mode; varying vec2 vUv; varying vec3 vP;
+    vec3 rampe(float t, vec3 a, vec3 b, vec3 c, vec3 d, vec3 e) {
+      t = clamp(t, 0., 1.) * 4.;
+      return t < 1. ? mix(a, b, t) : t < 2. ? mix(b, c, t - 1.) : t < 3. ? mix(c, d, t - 2.) : mix(d, e, t - 3.);
+    }
+    void main() {
+      float o = texture2D(tO, vUv).r, m = texture2D(tM, vUv).r;
+      vec3 k = vec3(.93);
+      if (mode == 0) k = rampe(pow(max(vP.y, 0.) / zmax, 2.4), vec3(.10,.36,.38), vec3(.30,.60,.42), vec3(.80,.80,.45), vec3(.91,.64,.33), vec3(.70,.28,.24));
+      if (mode == 1) k = rampe((m - .5) * 1.7 + .5, vec3(.10,.30,.62), vec3(.45,.68,.88), vec3(.90,.90,.87), vec3(.93,.60,.42), vec3(.66,.16,.12));
+      if (mode == 2) {
+        vec3 n = normalize(cross(dFdx(vP), dFdy(vP)));
+        k = rampe(degrees(acos(min(1., abs(n.y)))) / 45., vec3(.98,.95,.80), vec3(.96,.76,.46), vec3(.87,.45,.36), vec3(.60,.22,.42), vec3(.27,.10,.35));
+      }
+      vec3 c = k * (.30 + 1.05 * o);
+      vec4 p = texture2D(tC, vUv);
+      if (p.a > .003) c = mix(c, p.rgb / p.a, p.a * op);
+      gl_FragColor = vec4(c, 1.);
+    }`
+});
+tCalques.premultiplyAlpha = true;
+
+function terrain() {
+  const n = L * C, pos = new Float32Array(n * 3), uv = new Float32Array(n * 2), z = new Float32Array(n), m = new Float32Array(n);
+  for (let l = 0, i = 0; l < L; l++) for (let c = 0; c < C; c++, i++) {
+    const e = E0 + (c + .5) * R.pas, no = N1 - (l + .5) * R.pas;
+    pos[i * 3] = e - CE; pos[i * 3 + 2] = CN - no;
+    uv[i * 2] = (e - E0) / (E1 - E0); uv[i * 2 + 1] = (no - N0) / (N1 - N0);
+    z[i] = Z[i] / 100; m[i] = M[i] / 127;
+  }
+  const idx = new Uint32Array((L - 1) * (C - 1) * 6);
+  for (let l = 0, k = 0; l < L - 1; l++) for (let c = 0; c < C - 1; c++) {
+    const a = l * C + c, b = a + 1, d = a + C, e = d + 1;
+    idx[k++] = a; idx[k++] = d; idx[k++] = b; idx[k++] = b; idx[k++] = d; idx[k++] = e;
+  }
+  const g = new THREE.BufferGeometry(), att = (nom, t, k) => g.setAttribute(nom, new THREE.BufferAttribute(t, k));
+  att("position", pos, 3); att("uv", uv, 2); att("aZ", z, 1); att("aM", m, 1);
+  g.setIndex(new THREE.BufferAttribute(idx, 1));
+  const maille = new THREE.Mesh(g, matiere); maille.frustumCulled = false; scene.add(maille);
+}
+
+// --- Calques drapés ----------------------------------------------------------
+const MURS = { "détecté": "#1f6fd6", "incertain": "#ffd23f", "non détecté": "#e0218a", "sous la route": "#111111" };
+const CALQUES = [
+  { id: "murs", nom: "Murs du plan, selon le test", actif: true, coul: "#1f6fd6" },
+  { id: "lidar", nom: "Formes absentes des plans", actif: true, coul: "#ff7a1a" },
+  { id: "plan_wasserwald", nom: "Plan du Wasserwald (fig. 6)", actif: false, coul: "#111" },
+  { id: "plan_bannwald", nom: "Plan de 1858, Bannwald (fig. 32)", actif: false, coul: "#111" },
+  { id: "plan_sanctuaires", nom: "Plans des sanctuaires (fig. 34)", actif: false, coul: "#111" },
+];
+const X = e => (e - E0) * PXM, Y = n => (N1 - n) * PXM;
+function ligne(pts, coul, larg, tirets = []) {
+  for (const [c, w] of [["#ffffffaa", larg + .8], [coul, larg]]) {
+    dessin.beginPath(); pts.forEach(([e, n], i) => i ? dessin.lineTo(X(e), Y(n)) : dessin.moveTo(X(e), Y(n)));
+    dessin.strokeStyle = c; dessin.lineWidth = w * PXM; dessin.setLineDash(c === coul ? tirets.map(t => t * PXM) : []); dessin.stroke();
+  }
+}
+function peindre() {
+  dessin.setTransform(1, 0, 0, 1, 0, 0); dessin.clearRect(0, 0, toile.width, toile.height); dessin.lineJoin = "round";
+  for (const k of CALQUES) if (k.actif && D.calques[k.id]) for (const f of D.calques[k.id]) {
+    const [a, b, c] = f.coins.map(([e, n]) => [X(e), Y(n)]), { width: w, height: h } = f.bitmap;
+    dessin.setTransform((b[0] - a[0]) / w, (b[1] - a[1]) / w, (c[0] - a[0]) / h, (c[1] - a[1]) / h, a[0], a[1]);
+    dessin.fillStyle = "#ffffff99"; dessin.fillRect(0, 0, w, h); dessin.drawImage(f.bitmap, 0, 0);
+  }
+  dessin.setTransform(1, 0, 0, 1, 0, 0);
+  if (CALQUES[0].actif) for (const m of D.murs) ligne(m.pts, MURS[m.classe], 1.2, m.classe === "détecté" ? [] : m.classe === "incertain" ? [8, 3] : [3, 3]);
+  if (CALQUES[1].actif) {
+    for (const t of D.lidar.traits) ligne(t.pts, "#ff7a1a", 1.4);
+    for (const r of D.lidar.ronds) ligne(Array.from({ length: 49 }, (_, i) => [r.centre[0] + r.rayon * Math.cos(i * Math.PI / 24), r.centre[1] + r.rayon * Math.sin(i * Math.PI / 24)]), "#ff7a1a", .9);
+  }
+  tCalques.needsUpdate = true; demander();
+}
+
+// --- Caméra ------------------------------------------------------------------
+let vol = null, aRendre = true;
+const demander = () => { aRendre = true; };
+function viser(e, n, recul, azimut, plongee = 38, direct = false) {
+  const cible = place(e, n), a = azimut * Math.PI / 180, p = plongee * Math.PI / 180;
+  const oeil = cible.clone().add(new THREE.Vector3(-Math.sin(a) * Math.cos(p), Math.sin(p), Math.cos(a) * Math.cos(p)).multiplyScalar(recul));
+  if (direct || matchMedia("(prefers-reduced-motion: reduce)").matches) { camera.position.copy(oeil); orbite.target.copy(cible); vol = null; }
+  else vol = { t: performance.now(), p0: camera.position.clone(), c0: orbite.target.clone(), p1: oeil, c1: cible };
+  demander();
+}
+const VUES = { ensemble: [1050, 1050, 2500, 20, 36], wasserwald: [1530, 480, 900, 0, 42], bannwald: [440, 1250, 1500, 20, 42], dessus: [1050, 1100, 2900, 0, 88.5] };
+$("#vues").onclick = e => { const v = VUES[e.target.dataset.vue]; if (v) viser(...v); };
+
+// --- Fiches et repères -------------------------------------------------------
+let courant = -1;
+const boutons = [], lignes = [];
+const el = (nom, props = {}, ...enfants) => { const x = Object.assign(document.createElement(nom), props); x.append(...enfants); return x; };
+D.points.forEach((p, i) => {
+  const court = p.titre.split(/[,.] /)[0].length > 3 ? p.titre.split(", ")[0] : p.titre.split(". ")[0];
+  const b = el("button", { className: "repere", title: p.titre, onclick: () => ouvrir(i) }, el("span", { className: "rond " + p.genre }), court);
+  const l = el("button", { onclick: () => ouvrir(i) }, el("span", { className: "rond " + p.genre }), p.titre);
+  $("#reperes").append(b); $("#liste").append(l); boutons.push(b); lignes.push(l);
+});
+function accueil() {
+  courant = -1; marquer();
+  $("#fiche").replaceChildren(
+    el("h2", { textContent: "Deux hameaux gallo-romains sous la forêt" }),
+    el("p", { textContent: "Le relief vient du LiDAR HD de l'IGN, relevé en février 2022 : les arbres ont été retirés. Les plans et les images viennent de l'étude de N. Meyer et A. Nüsslein (2014)." }),
+    el("p", { className: "genre" }, el("span", { className: "rond plan" }), "Lieu connu des plans publiés"), el("br"),
+    el("p", { className: "genre" }, el("span", { className: "rond lidar" }), "Forme lue sur le relief, non vérifiée sur place"),
+    el("p", { className: "note", textContent: "Les hauteurs sont exagérées au départ pour rendre les murs visibles. Les deux curseurs « Relief » à 1 redonnent les vraies proportions." }),
+    el("div", { id: "nav" }, el("button", { textContent: "Commencer la visite", onclick: () => ouvrir(0) })));
+}
+function marquer() { [boutons, lignes].forEach(t => t.forEach((b, i) => b.setAttribute("aria-current", i === courant))); demander(); }
+function ouvrir(i) {
+  courant = (i + D.points.length) % D.points.length; marquer();
+  const p = D.points[courant];
+  $("#fiche").replaceChildren(
+    el("span", { className: "genre" }, el("span", { className: "rond " + p.genre }), p.genre === "plan" ? "Connu des plans publiés" : "Lu sur le relief, non vérifié"),
+    el("h2", { textContent: p.titre }), el("p", { textContent: p.texte }),
+    ...p.images.map(im => el("figure", {}, el("button", { title: "Agrandir", onclick: () => agrandir(im) }, el("img", { src: im.src, alt: im.legende })),
+      el("figcaption", { textContent: `${im.legende} Meyer et Nüsslein 2014, page ${im.page} du PDF.` }))),
+    el("div", { id: "nav" }, el("button", { textContent: "Précédent", onclick: () => ouvrir(courant - 1) }), el("button", { textContent: "Présentation", onclick: accueil }), el("button", { textContent: "Suivant", onclick: () => ouvrir(courant + 1) })));
+  $("#fiche").scrollTop = 0;
+  viser(p.E, p.N, p.recul, p.azimut);
+}
+function agrandir(im) { const d = $("#zoom"); d.querySelector("img").src = im.src; d.querySelector("img").alt = im.legende; d.querySelector("p").textContent = im.legende; d.showModal(); }
+$("#zoom button").onclick = () => $("#zoom").close();
+$("#zoom").onclick = e => { if (e.target === $("#zoom")) $("#zoom").close(); };
+
+function masque(p) {          // le relief cache-t-il ce point ?
+  const d = camera.position.clone().sub(p);
+  for (let i = 1; i < 40; i++) { const q = p.clone().addScaledVector(d, (i / 40) ** 2), e = q.x + CE, n = CN - q.z;
+    if (e > E0 && e < E1 && n > N0 && n < N1 && q.y < hauteur(e, n)) return true; }
+  return false;
+}
+function placerReperes() {
+  const w = innerWidth, h = innerHeight, pris = [];
+  const ordre = D.points.map((p, i) => ({ i, p: place(p.E, p.N, 6) })).map(o => ({ ...o, d: o.p.distanceTo(camera.position) - (o.i === courant ? 1e6 : 0) })).sort((a, b) => a.d - b.d);
+  for (const { i, p } of ordre) {
+    const v = p.clone().project(camera), b = boutons[i], x = (v.x + 1) / 2 * w, y = (1 - v.y) / 2 * h, large = b.offsetWidth || 120;
+    const hors = v.z > 1 || x < -20 || x > w + 20 || y < 0 || y > h;
+    const gene = pris.some(q => x < q.x + q.l && x + large > q.x && Math.abs(y - q.y) < 27);
+    b.style.visibility = hors || gene ? "hidden" : "visible";
+    if (hors || gene) continue;
+    pris.push({ x, y, l: large }); b.style.transform = `translate(${x - 11}px,${y - 13}px)`; b.classList.toggle("cache", masque(p));
+  }
+}
+
+// --- Lecture sous la souris ----------------------------------------------------
+$("#scene").addEventListener("pointermove", e => {
+  if (e.buttons) return;
+  const dir = new THREE.Vector3(e.clientX / innerWidth * 2 - 1, 1 - e.clientY / innerHeight * 2, .5).unproject(camera).sub(camera.position).normalize();
+  const q = camera.position.clone(); let avant = 0, t = 0, trouve = false;
+  for (let i = 0; i < 900 && t < 7000; i++) {
+    const a = q.x + CE, n = CN - q.z, dans = a > E0 && a < E1 && n > N0 && n < N1, ecart = dans ? q.y - hauteur(a, n) : 50;
+    if (ecart < 0) { trouve = true; break; }
+    avant = Math.max(1, ecart * .5); t += avant; q.addScaledVector(dir, avant);
+  }
+  if (!trouve) { $("#curseur").textContent = "Passer la souris sur le relief"; return; }
+  for (let i = 0; i < 8; i++) { avant /= 2; q.addScaledVector(dir, q.y < hauteur(q.x + CE, CN - q.z) ? -avant : avant); }
+  const a = q.x + CE, n = CN - q.z;
+  $("#curseur").textContent = `Altitude ${altitude(a, n).toFixed(1).replace(".", ",")} m, E ${a.toFixed(0)}, N ${n.toFixed(0)}`;
+});
+
+// --- Réglages --------------------------------------------------------------------
+const DEGRADES = [
+  // Couleurs resserrées vers le haut, là où se trouvent les deux sites (même exposant que dans le shader).
+  [["26,92,97", "77,153,107", "204,204,115", "232,163,84", "179,71,61"].map((c, i) => `rgb(${c}) ${100 * (i / 4) ** (1 / 2.4)}%`).join(), `${Math.round(R.zmin)} m`, `${Math.round(R.zmax)} m`],
+  ["rgb(26,77,158),rgb(115,173,224),rgb(230,230,222),rgb(237,153,107),rgb(168,41,31)", "Creux, 60 cm", "Bosse, 60 cm"],
+  ["rgb(250,242,204),rgb(245,194,117),rgb(222,115,92),rgb(153,56,107),rgb(69,26,89)", "Plat", "45° et plus"],
+  ["#444,#eee", "Ombre", "Lumière"]];
+function appliquer() {
+  const u = matiere.uniforms; u.ex.value = etat.ex; u.mi.value = etat.mi; u.mode.value = etat.mode; u.op.value = etat.op;
+  $("#exv").value = "× " + String(etat.ex).replace(".", ","); $("#miv").value = "× " + String(etat.mi).replace(".", ","); $("#opv").value = Math.round(etat.op * 100) + " %";
+  const [g, a, b] = DEGRADES[etat.mode]; $("#degrade").style.background = `linear-gradient(90deg,${g})`; $("#bornes").replaceChildren(el("span", { textContent: a }), el("span", { textContent: b }));
+  demander();
+}
+$("#ex").oninput = e => { const y = orbite.target.clone(), h0 = hauteur(y.x + CE, CN - y.z); etat.ex = +e.target.value; const d = hauteur(y.x + CE, CN - y.z) - h0; orbite.target.y += d; camera.position.y += d; appliquer(); };
+$("#mi").oninput = e => { etat.mi = +e.target.value; appliquer(); };
+$("#op").oninput = e => { etat.op = e.target.value / 100; appliquer(); };
+$("#modes").onchange = e => { etat.mode = +e.target.value; appliquer(); };
+CALQUES.forEach(k => {
+  const c = el("input", { type: "checkbox", checked: k.actif, onchange: () => { k.actif = c.checked; peindre(); } }), i = el("i"); i.style.color = k.coul;
+  $("#calques").append(el("label", {}, c, i, k.nom));
+  if (k.id === "murs") for (const [n, coul] of Object.entries(MURS)) { const j = el("i"); j.style.cssText = `color:${coul};width:14px;border-top-style:${n === "détecté" ? "solid" : n === "incertain" ? "dashed" : "dotted"}`; const l = el("label", { className: "note" }, j, "Mur " + n); l.style.cssText = "padding:0 0 0 22px;cursor:default"; $("#calques").append(l); }
+});
+
+function taille() { rendu.setSize(innerWidth, innerHeight, false); camera.aspect = innerWidth / innerHeight;
+  // Décale l'image pour que la cible reste au centre de l'espace libre entre les panneaux.
+  if (innerWidth > 820) camera.setViewOffset(innerWidth, innerHeight, 40, 0, innerWidth, innerHeight); else camera.clearViewOffset();
+  camera.updateProjectionMatrix(); demander(); }
+addEventListener("resize", taille);
+orbite.addEventListener("change", demander);
+orbite.addEventListener("start", () => { vol = null; });
+function boucle(t) {
+  requestAnimationFrame(boucle);
+  if (vol) {
+    const k = Math.min(1, (t - vol.t) / 1400), s = k * k * (3 - 2 * k);
+    if (k >= 0) { camera.position.lerpVectors(vol.p0, vol.p1, s); camera.position.y += Math.sin(Math.PI * s) * vol.p0.distanceTo(vol.p1) * .12; orbite.target.lerpVectors(vol.c0, vol.c1, s); demander(); }
+    if (k >= 1) vol = null;
+  }
+  orbite.update();
+  const p = camera.position, e = p.x + CE, n = CN - p.z;      // la caméra reste au-dessus du sol
+  if (e > E0 && e < E1 && n > N0 && n < N1) { const sol = hauteur(e, n) + 12; if (p.y < sol) { p.y = sol; demander(); } }
+  if (aRendre) { aRendre = false; rendu.render(scene, camera); placerReperes(); }
+}
+
+(async () => {
+  const [o, m] = await Promise.all([image(R.ombre), image(R.micro)]);
+  for (const f of Object.values(D.calques).flat()) f.bitmap = await image(f.image);
+  matiere.uniforms.tO.value = texture(new THREE.Texture(o)); matiere.uniforms.tM.value = texture(new THREE.Texture(m));
+  terrain(); taille(); appliquer(); peindre();
+  const ancre = decodeURIComponent(location.hash.slice(1)), i = D.points.findIndex(p => p.titre === ancre);
+  viser(...VUES.ensemble, true); accueil(); if (i >= 0) { ouvrir(i); }
+  if (VUES[ancre]) viser(...VUES[ancre], true);
+  requestAnimationFrame(boucle); $("#attente").remove();
+})();
+</script>
+</body>
+</html>
