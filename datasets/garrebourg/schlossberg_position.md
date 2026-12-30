@@ -76,6 +76,7 @@ C'est une **hypothèse sur l'origine du nom du village**, pas le récit d'une d�
 Ces sources décrivent les vestiges de Garrebourg sans citer le Schlossberg :
 
 - F. X. Kraus, *Kunst und Alterthum in Elsass-Lothringen*, notice *Garburg* (publication de 1876-1892) ;
+- Reusch, [*Keltische Siedelungen in den Vogesen*](schlossberg_sources/autres_sources/reusch-1911-keltische-siedelungen-in-den-vogesen.pdf), 1911, pages 433 à 435 sur Garrebourg. Sa carte signale les châteaux médiévaux, mais aucun à Garrebourg ;
 - M. Toussaint, *Répertoire archéologique de la Moselle*, 1950 ;
 - N. Meyer et A. Nüsslein, étude des habitats des Vosges du Nord, 2014 ;
 - la page d'histoire du site de la commune ;
@@ -106,7 +107,6 @@ Le *Schlossgarten*, au sud du village, est aussi intéressant : ce second nom «
 - **Le mémoire de Kremer (1988)**, à demander aux bibliothèques universitaires de Strasbourg. C'est la source la plus importante.
 - **Les cartes allemandes au 1:25 000** (1871-1918), que je n'ai pas consultées. Elles diraient si le nom existait avant l'IGN.
 - **Le cadastre napoléonien** de Garrebourg, aux archives départementales, pour le *Schlossgarten* et le *Schlossberg*.
-- **L'article d'Adam Reusch (1911)** sur les habitats anciens des Vosges, repéré mais non lu.
 - **Une visite des deux rochers**, à la recherche d'entailles ou de maçonnerie. Sans creuser ni utiliser de détecteur : cela demande une autorisation.
 
 ## Ressources enregistrées
@@ -124,6 +124,7 @@ Dossier [schlossberg_sources](schlossberg_sources/), consulté et enregistré le
 | [wikipedia_garrebourg.wiki.txt](schlossberg_sources/wikipedia_garrebourg.wiki.txt) | Article complet avec ses notes | [Wikipédia](https://fr.wikipedia.org/wiki/Garrebourg), CC BY-SA |
 | [commune_histoire.txt](schlossberg_sources/commune_histoire.txt) | Page d'histoire du village | [Commune de Garrebourg](https://garrebourg57.fr/fr/rb/2293982/garrebourg-son-histoire-son-blason) |
 | [extraits_numistral.txt](schlossberg_sources/extraits_numistral.txt) | Pages de [*Au pays de Lutzelbourg*](https://www.numistral.fr/ark:/12148/bpt6k9756532f) et de [Kraus](https://www.numistral.fr/ark:/12148/bpt6k32161380) | BNU de Strasbourg, domaine public |
+| [reusch-1911…pdf](schlossberg_sources/autres_sources/reusch-1911-keltische-siedelungen-in-den-vogesen.pdf) | Article complet de Reusch, pages 417 à 446, avec sa carte | [Gallica / BnF](https://gallica.bnf.fr/ark:/12148/bpt6k33666w) |
 
 Déjà présents dans le projet : [Toussaint 1950](analyse/sources/toussaint-1950-repertoire-archeologique-moselle.pdf) et [Meyer et Nüsslein 2014](analyse/sources/meyer-nusslein-2014-habitats-parcellaires-vosges-du-nord.pdf).
 
