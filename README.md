@@ -39,7 +39,7 @@ Une dalle absente de `annotations.toml` est tout de même traitée, sans nom de 
 | `scripts/visualiser_dalles.py` | Tout le traitement |
 | `annotations.toml` | Titres, noms de lieux, zooms et points de mesure |
 | `visualisations/*.png` | Une planche par dalle, plus la carte de situation |
-| `visualisations/statistiques.csv` | Altitudes, pentes et métadonnées de chaque dalle |
+| `visualisations/statistiques.csv` | Altitudes, pentes, rugosité et métadonnées de chaque dalle |
 | `visualisations/mesures.csv` | Dénivelés cités dans ce document |
 
 ## Démarche
@@ -48,7 +48,7 @@ Une dalle absente de `annotations.toml` est tout de même traitée, sans nom de 
 
 Chaque dalle est une grille de 2000 × 2000 altitudes, une tous les 50 cm, en projection Lambert-93 (EPSG:2154) et dans le système d'altitude IGN69. Les huit dalles viennent d'une même campagne aérienne, les 26 et 27 février 2022, donc hors période de feuillaison. Aucun pixel ne manque.
 
-L'IGN calcule ce MNT à partir des points classés « sol » et « eau » et de « points virtuels » ([fiche du produit](https://www.data.gouv.fr/datasets/mnt-lidar-hd)).
+L'IGN calcule ce MNT à partir des points classés « sol » et « eau » et de « points virtuels » ([documentation du produit](https://ecologie.data.gouv.fr/datasets/mnt-lidar-hd)).
 
 Le nom d'une dalle donne son coin **nord-ouest** en kilomètres : 1010-6854 couvre X de 1010 à 1011 et Y de 6853 à 6854. Les fichiers TIF n'indiquent pas eux-mêmes leur projection. Il faut donc la préciser à la main si on les ouvre dans un SIG.
 
@@ -64,6 +64,29 @@ Les planches distinguent deux types de repères :
 
 - **Point plein** : nom ou objet présent dans la BD TOPO ou le Plan IGN, consultés en décembre 2026.
 - **Point évidé, en italique** : forme lue dans le relief. C'est une interprétation, qui n'a pas été vérifiée sur le terrain.
+
+### Quelle finesse de détail ?
+
+**Dans ces images, à une date donnée.** Une forme doit être assez large et assez haute pour se distinguer du bruit :
+
+| | Terrain plat | Versant de 20 à 35° |
+|---|---|---|
+| Largeur minimale | 1 à 2 m | 1 à 2 m |
+| Irrégularité normale du sol dans le MNT (écart-type) | 3 à 5 cm | 8 à 11 cm |
+| Hauteur à partir de laquelle une forme ressort nettement | environ 10 à 15 cm | environ 25 à 30 cm |
+
+La largeur vient du pas de la grille : il faut au moins deux à quatre pixels de 50 cm pour dessiner un objet. L'irrégularité est mesurée sur ces huit dalles, par carrés de 5 m (colonnes `rugosite_*` de `statistiques.csv`). La hauteur est fixée à environ trois fois cette valeur. Une forme longue et régulière, comme un muret ou un chemin, se repère un peu en dessous de ces seuils. Sous une végétation dense, peu d'impulsions atteignent le sol et le détail se dégrade.
+
+**Entre deux dates.** Ces dalles ne montrent aucun changement dans le temps, puisqu'elles proviennent d'un seul relevé, celui de février 2022. Il faudrait un second relevé à comparer. L'IGN annonce pour le LiDAR HD une [précision absolue de 10 cm en altitude et 50 cm en position](https://www.openig.org/sites/default/files/2025-12/IGN-ATELIER%20LIDAR-2025.pdf). En comparant deux relevés de cette qualité, on obtient les ordres de grandeur suivants :
+
+| Situation | Changement d'altitude détectable |
+|---|---|
+| Terrain plat | environ 30 cm |
+| Versant de 30° | environ 85 cm |
+
+Le seuil monte sur un versant parce qu'un décalage horizontal de 50 cm y crée à lui seul 29 cm d'écart d'altitude. Recaler les deux relevés sur des zones stables, comme des routes, abaisse nettement ces seuils. Un glissement de terrain, une carrière ou un nouveau chemin seraient donc visibles. Une érosion de quelques centimètres par an ne le serait qu'après plusieurs années.
+
+*Calcul : seuil à 95 % = 1,96 × √2 × σ, où σ combine l'erreur d'altitude (10 cm) et l'erreur de position multipliée par la pente (50 cm × tan 30°). Les valeurs de l'IGN sont prises comme des écarts-types et portent sur le nuage de points. La documentation du MNT ne donne pas de précision propre.*
 
 ### Limites
 
@@ -181,7 +204,8 @@ On retrouve une corniche presque continue sur la plupart des dalles. Le sous-sol
 
 ## Sources
 
-- Données : IGN, [MNT LiDAR HD](https://www.data.gouv.fr/datasets/mnt-lidar-hd), Licence Ouverte 2.0. Noms et objets : IGN, BD TOPO et Plan IGN.
+- Données : IGN, [MNT LiDAR HD : documentation et accès](https://ecologie.data.gouv.fr/datasets/mnt-lidar-hd), Licence Ouverte 2.0. Noms et objets : IGN, BD TOPO et Plan IGN.
+- Précision du LiDAR HD : IGN, [atelier LiDAR 2025](https://www.openig.org/sites/default/files/2025-12/IGN-ATELIER%20LIDAR-2025.pdf) (PDF).
 - Plan incliné : [Wikipédia (en anglais)](https://en.wikipedia.org/wiki/Saint-Louis-Arzviller_inclined_plane).
 - Tunnels : [Inventaire des tunnels ferroviaires de France, fiche 57244.1](https://www.tunnels-ferroviaires.org/fiches/tu57/57244.1.pdf).
 - Wasserwald : N. Meyer et A. Nüsslein, [*Une partie de la campagne gallo-romaine du Haut-Empire […] préservée par la forêt*](https://hal.science/hal-01007619v1), 2014 ; [notice PA67000098](https://monumentum.fr/monument-historique/pa67000098/haegen-vestiges-gallo-romains-du-wasserwald).

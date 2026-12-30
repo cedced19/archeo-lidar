@@ -113,11 +113,31 @@ def micro_relief(z, pas):
     return np.where(valide, z - lisse[marge:-marge, marge:-marge], np.nan)
 
 
+def rugosite(z, pas, cote=5):
+    """Écart-type (cm) des altitudes autour d'un plan ajusté sur des carrés de `cote` mètres.
+
+    Renvoie la médiane des carrés quasi plats (< 5°) et celle des versants (20 à 35°).
+    Le résultat cumule bruit de mesure et irrégularités réelles du sol.
+    """
+    k = int(cote / pas)
+    nl, nc = z.shape[0] // k, z.shape[1] // k
+    blocs = z[:nl * k, :nc * k].reshape(nl, k, nc, k).swapaxes(1, 2).reshape(-1, k * k)
+    blocs = blocs[np.isfinite(blocs).all(axis=1)]
+    y, x = np.mgrid[:k, :k] * pas
+    a = np.c_[x.ravel(), y.ravel(), np.ones(k * k)]
+    plans, *_ = np.linalg.lstsq(a, blocs.T, rcond=None)
+    ecart = 100 * np.sqrt(((blocs - (a @ plans).T) ** 2).sum(axis=1) / (k * k - 3))
+    pente = np.degrees(np.arctan(np.hypot(plans[0], plans[1])))
+    return [round(float(np.median(ecart[c])), 1) if c.any() else ""
+            for c in (pente < 5, (pente > 20) & (pente < 35))]
+
+
 def statistiques(ident, z, pas, meta):
     gx, gy = gradient(z, pas)
     pente = np.degrees(np.arctan(np.hypot(gx, gy)))
     pente = pente[np.isfinite(pente)]
     m = meta.get("metadata", {})
+    plat, versant = rugosite(z, pas)
     return {
         "dalle": ident,
         "altitude_min_m": round(float(np.nanmin(z)), 1),
@@ -127,6 +147,8 @@ def statistiques(ident, z, pas, meta):
         "pente_mediane_deg": round(float(np.median(pente)), 1),
         "part_pente_inf_5deg_pct": round(100 * float(np.mean(pente < 5)), 1),
         "part_pente_sup_30deg_pct": round(100 * float(np.mean(pente > 30)), 1),
+        "rugosite_plat_cm": plat,
+        "rugosite_versant_cm": versant,
         "pixels_sans_donnee": int(np.isnan(z).sum()),
         "points_lidar": m.get("nombre_points", ""),
         "acquisition": m.get("date_fin_acquisition", ""),

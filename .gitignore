@@ -3,3 +3,6 @@ __pycache__/
 
 # Donnée source volumineuse
 /export.zip
+datasets/bannwald-wasserwald/bannwald-wasserwald.zip
+datasets/garrebourg/garrebourg.zip
+datasets/phalsbourg-trois-maisons/phalsbourg.zip
