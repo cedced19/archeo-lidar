@@ -1,0 +1,126 @@
+# Annotations facultatives, dalle par dalle. Une dalle absente de ce fichier est
+# quand même traitée : sans repères, avec un zoom choisi automatiquement.
+#
+# Positions : [E, N] en mètres depuis le coin sud-ouest de la dalle.
+#   X Lambert-93 = 1000 * X_nom + E        Y Lambert-93 = 1000 * (Y_nom - 1) + N
+#
+# reperes = [E, N, "texte", source]   source : "ign"   = nom ou objet de la BD TOPO / du Plan IGN
+#                                              "relief" = forme lue dans le MNT
+# zoom    = centre [E, N] et côté du carré (m)
+# mesures = différence d'altitude entre deux groupes de points (médianes)
+#
+# Un 5e élément "bas" dans un repère place le nom sous le point.
+
+[1010_6854]
+titre = "Éperon de Garrebourg : terrasses et rebord rocheux"
+zoom = { centre = [820, 820], cote = 360, titre = "Terrasses en courbes de niveau" }
+reperes = [
+  [90, 800, "la Zorn", "ign"],
+  [60, 150, "Ruisseau l'Andlau", "ign"],
+  [27, 272, "Sparsbrod", "ign"],
+  [824, 559, "Holzacker", "ign"],
+  [480, 90, "Barre rocheuse", "relief"],
+  [620, 870, "Terrasses", "relief"],
+]
+mesures = [
+  { nom = "Barre rocheuse, point le plus abrupt", haut = [[559.5, 111.5]], bas = [[565.5, 105.5]] },
+]
+
+[1010_6855]
+titre = "Plan incliné de Saint-Louis-Arzviller"
+zoom = { centre = [215, 480], cote = 300, titre = "L'ascenseur à bateaux" }
+reperes = [
+  [207, 492, "Plan incliné", "ign", "bas"],
+  [43, 764, "Canal (bief amont)", "ign"],
+  [386, 507, "Canal (bief aval)", "ign"],
+  [149, 275, "Étang", "ign"],
+  [349, 859, "Hofmuhl", "ign"],
+  [350, 975, "Voie ferrée", "ign"],
+  [740, 721, "Dietersthal", "ign"],
+  [591, 273, "Schlossberg", "ign"],
+]
+mesures = [
+  { nom = "Canal : bief amont - bief aval du plan incliné", haut = [[43, 764], [60, 745], [80, 725], [100, 700], [120, 680], [135, 650], [150, 628]], bas = [[330, 400], [360, 430], [386, 507], [420, 560], [460, 630], [500, 700], [560, 760]] },
+  { nom = "Rampe du plan incliné", haut = [[150, 503.25]], bas = [[260, 484]] },
+  { nom = "Bief aval - fosse au pied de la rampe", haut = [[386, 507]], bas = [[270, 489]] },
+]
+
+[1011_6856]
+titre = "Tunnels de Hofmühl et butte du Langenbust"
+zoom = { centre = [265, 595], cote = 340, titre = "Têtes des tunnels ferroviaires" }
+reperes = [
+  [222, 829, "Écluse n° 19", "ign"],
+  [600, 890, "Canal de la Marne au Rhin", "ign"],
+  [149, 503, "Tunnels (tête ouest)", "ign"],
+  [365, 690, "Tunnels (tête est)", "ign"],
+  [240, 575, "Barre rocheuse", "relief"],
+  [658, 208, "Langenbust", "ign"],
+]
+mesures = [
+  { nom = "Barre rocheuse, point le plus abrupt", haut = [[208.5, 537.5]], bas = [[202.5, 543.5]] },
+]
+
+[1013_6858]
+titre = "Versant du Buergerwald et vallée de la Zorn"
+zoom = { centre = [420, 190], cote = 340, titre = "Malslach, ravins et canal" }
+reperes = [
+  [446, 200, "Malslach", "ign"],
+  [433, 493, "Buergerwald", "ign"],
+  [720, 155, "Canal de la Marne au Rhin", "ign"],
+  [615, 40, "la Zorn", "ign"],
+  [850, 850, "Cloisonnements forestiers", "relief"],
+]
+
+[1014_6855]
+titre = "Plateau du Grosslimersberg"
+zoom = { centre = [740, 330], cote = 340, titre = "Talus rectilignes sous forêt" }
+reperes = [
+  [221, 482, "Grosslimersberg", "ign"],
+  [705, 320, "Talus rectilignes", "relief"],
+  [380, 560, "Champ de bosses", "relief"],
+  [700, 860, "Vallon", "relief"],
+]
+
+[1014_6858]
+titre = "Promontoire de Bellevue et vallon du Brunnenthal"
+zoom = { centre = [470, 160], cote = 320, titre = "Gradins rocheux du promontoire" }
+reperes = [
+  [80, 75, "Écluse n° 23", "ign"],
+  [378, 58, "Bellevue", "ign"],
+  [698, 565, "Ruisseau de Brunnenthal", "ign"],
+  [898, 503, "Pilsfels", "ign"],
+  [825, 664, "s'Muehlbrunnen", "ign"],
+  [960, 281, "Roche Plate", "ign"],
+]
+mesures = [
+  { nom = "Barre rocheuse près du Pilsfels", haut = [[899.5, 479.5]], bas = [[893.5, 473.5]] },
+]
+
+[1015_6855]
+titre = "Site gallo-romain du Wasserwald"
+zoom = { centre = [620, 560], cote = 440, titre = "Vestiges du Wasserwald" }
+reperes = [
+  [590, 527, "Voie bordée de murs", "ign", "bas"],
+  [663, 568, "Ruines", "ign"],
+  [450, 502, "Ruines", "ign", "bas"],
+  [545, 740, "Chemins creux", "relief"],
+  [570, 60, "Barre rocheuse", "relief"],
+]
+mesures = [
+  { nom = "Barre rocheuse, point le plus abrupt", haut = [[586.5, 46.5]], bas = [[592.5, 40.5]] },
+]
+
+[1016_6855]
+titre = "Éperon du Rocher Lorenzo et vallée du Baerenbach"
+zoom = { centre = [600, 770], cote = 320, titre = "Pointe rocheuse de l'éperon" }
+reperes = [
+  [118, 863, "Rocher Lorenzo", "ign"],
+  [408, 975, "Sandthal", "ign"],
+  [668, 800, "Barre rocheuse", "relief"],
+  [580, 324, "Croix", "ign"],
+  [830, 248, "Station de pompage", "ign"],
+  [500, 137, "Baerenbach", "ign", "bas"],
+]
+mesures = [
+  { nom = "Barre rocheuse, point le plus abrupt", haut = [[551, 791.5]], bas = [[549, 797.5]] },
+]
