@@ -1,0 +1,74 @@
+# Réglages de l'analyse de Garrebourg.
+# Positions terrain : mètres (E, N) depuis l'origine (Lambert-93). Plans : points PDF, y vers le bas.
+origine = [1010000, 6852000]
+pdf = "sources/meyer-nusslein-2014-habitats-parcellaires-vosges-du-nord.pdf"
+
+[urbanise]            # zones exclues, d'après OpenStreetMap
+batiments_m = 30      # marge autour des bâtiments
+routes_m = 8          # demi-largeur exclue le long des routes carrossables
+rails_m = 15
+landuse = ["residential", "industrial", "farmyard", "cemetery", "railway", "retail", "commercial", "recreation_ground"]
+leisure = ["pitch", "swimming_pool", "playground"]
+amenity = ["parking", "school", "place_of_worship"]
+tourism = ["camp_site"]
+routes = ["primary", "secondary", "tertiary", "unclassified", "residential", "service", "living_street"]
+
+[tertres]
+saillie_m = 0.30      # hauteur minimale au-dessus d'un anneau de 5,5 m de rayon, dans toutes les directions
+pente_max = 20        # degrés, pente générale
+abrupt_max = 33       # degrés, pente locale maximale à moins de 6 m (falaises, talus de route)
+rondeur_min = 0.35    # rapport des deux courbures (1 = parfaitement rond)
+voies_m = 9           # distance minimale à une route, piste, voie ferrée ou cours d'eau
+groupe = [50, 5]      # un tertre est « groupé » s'il en a au moins 5 autres à moins de 50 m
+
+# Secteurs : [E min, N min, E max, N max]
+[secteurs]
+"Langenbust" = [1420, 3150, 2050, 3620]
+"Kinchelberg" = [2440, 2380, 2980, 2760]
+"Le Kels" = [0, 20, 420, 320]
+"Gewinnwald" = [2560, 3040, 3000, 3260]
+"Schladen" = [1960, 1620, 2260, 2060]
+"Wintersberg" = [900, 580, 1650, 1120]
+"Kreuzkopf" = [1700, 330, 2350, 870]
+"Tiergarten" = [2380, 640, 3000, 1150]
+"Éperon sud-ouest" = [400, 1130, 760, 1660]
+"Plateau nord-ouest" = [0, 3300, 560, 3950]
+
+# Figure 10 : croix Lambert-93 imprimées sur le plan, aucun ajustement sur le relief.
+[tiergarten]
+croix = [[238.10, 108.35, 2500, 1500], [466.78, 108.35, 3000, 1500], [238.10, 337.03, 2500, 1000], [466.78, 337.03, 3000, 1000]]
+controle = [2675, 835, 2990, 912]     # voie et sanctuaire, pour mesurer le décalage
+emprise = [2540, 640, 3000, 1010]
+
+# Figure 34 : angles des enclos cultuels (N, E, S, O).
+[enclos."Schladen n° 1"]
+cadre = [47, 325, 110, 408]
+reperes = [[88.5, 331.6, 2131, 1778], [126.6, 364.7, 2159, 1755], [97.4, 404.5, 2135, 1730], [49.6, 372.3, 2101, 1752]]
+[enclos."Schladen n° 2"]
+cadre = [192, 628, 268, 707]
+reperes = [[231.2, 631.1, 2132, 1899], [265.1, 667.9, 2156, 1874], [226.6, 703.9, 2130, 1851], [194.8, 667.9, 2107, 1875]]
+
+# Figure 32 : trois morceaux calés séparément.
+[[figure32]]
+nom = "Wintersberg"
+modele = "similitude"
+reperes = [[149.4, 481.86, 1600, 890], [76.5, 531.36, 1060, 620], [132.3, 489.42, 1450, 838], [122.4, 500.76, 1390, 805], [85.5, 521.46, 1130, 685], [112.5, 503.46, 1290, 765]]
+[[figure32]]
+nom = "Kreuzkopf"
+modele = "affine"
+reperes = [[233.46, 510.66, 2250, 665], [229.86, 503.1, 2228, 718], [237.6, 494.46, 2262, 762], [224.1, 519.12, 2178, 613], [226.26, 522.36, 2188, 598], [189.54, 494.46, 1893, 803], [208.98, 521.1, 2060, 628]]
+[[figure32]]
+nom = "Tiergarten"
+modele = "similitude"
+reperes = [[317.16, 493.02, 2817, 870], [284.76, 503.1, 2548, 782], [275.4, 509.22, 2478, 742], [327.6, 494.46, 2905, 868], [338.04, 498.42, 2975, 845]]
+
+# Coupes : [E1, N1, E2, N2]
+[coupes]
+"Schladen n° 1" = [2105, 1773.5, 2158, 1734]
+"Schladen n° 2" = [2108, 1898, 2154, 1852]
+"Talus entre les enclos" = [2082, 1842, 2114, 1826]
+"Trois pierriers du Langenbust" = [1507, 3288.5, 1546, 3289.5]
+"Anneau du Langenbust" = [1624, 3269, 1646, 3268]
+"Creux du Kreuzkopf" = [2196, 457, 2236, 509]
+"Grand tertre du Kinchelberg" = [2519, 2551, 2544, 2551]
+"Talus du plateau nord-ouest" = [150, 3620, 480, 3620]

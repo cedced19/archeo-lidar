@@ -8,7 +8,7 @@ Meyer & Nüsslein 2014 (plans vectoriels). Sorties : figures et tableaux dans an
 import csv
 import os
 import tomllib
-from concurrent.futures import ProcessPoolExecutor
+from concurrent.futures import ProcessPoolExecutor, ThreadPoolExecutor
 from functools import partial
 
 import matplotlib
@@ -51,13 +51,15 @@ class Terrain:
         self.z = z
         self.e0 = min(xs) * 1000 - origine[0]
         self.n1 = max(ys) * 1000 - origine[1]
-        self.micro = micro_relief(z, self.pas)
-        self.ombre = ombrage(z, self.pas)
         plein = np.nan_to_num(z, nan=np.nanmean(z))
         # Crêtes étroites : détail d'environ 1 m moins relief d'environ 3 m, borné pour
         # qu'un talus de route ne pèse pas plus qu'un mur.
         s = 1 / self.pas
-        self.crete = np.clip(gaussian_filter(plein, .8 * s) - gaussian_filter(plein, 3 * s), -.10, .15)
+        with ThreadPoolExecutor() as ex:          # quatre calculs indépendants
+            micro, ombre = ex.submit(micro_relief, z, self.pas), ex.submit(ombrage, z, self.pas)
+            fin, large = (ex.submit(gaussian_filter, plein, k * s) for k in (.8, 3))
+            self.micro, self.ombre = micro.result(), ombre.result()
+            self.crete = np.clip(fin.result() - large.result(), -.10, .15)
 
     def lire(self, grille, pts, ordre=1):
         pts = np.asarray(pts, float)

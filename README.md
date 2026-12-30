@@ -205,6 +205,10 @@ Une analyse séparée compare les plans archéologiques publiés de ces deux ham
 - [le rapport](datasets/bannwald-wasserwald/analyse/RAPPORT.md), produit avec `scripts/analyser_wasserwald.py` ;
 - [la vue 3D interactive](datasets/bannwald-wasserwald/analyse/vue_3d.html), produite avec `scripts/visualiser_3d.py`.
 
+## Pour aller plus loin : Garrebourg
+
+[Le rapport sur Garrebourg](datasets/garrebourg/analyse/RAPPORT.md) étudie les vestiges autour du village, hors zones urbanisées d'après OpenStreetMap. Il est produit avec `scripts/analyser_garrebourg.py`.
+
 ## Pourquoi tant de barres rocheuses ?
 
 On retrouve une corniche presque continue sur la plupart des dalles. Le sous-sol régional est fait de grès du Trias, surmontés par endroits d'un conglomérat plus résistant à l'érosion. Les bancs durs forment des corniches, les niveaux tendres des pentes, et les blocs détachés s'accumulent au pied. Cette explication vaut pour les Vosges gréseuses en général : la couche exacte de chaque barre n'a pas été vérifiée sur une carte géologique.
