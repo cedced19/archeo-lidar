@@ -52,8 +52,8 @@ def reduire(a, k):
     return a[:h * k, :w * k].reshape(h, k, w, k).mean((1, 3))
 
 
-def relief(terrain, emprise):
-    k = round(PAS / terrain.pas)
+def relief(terrain, emprise, pas=PAS):
+    k = round(pas / terrain.pas)
     z = decouper(terrain, terrain.z, emprise)
     if np.isnan(z).any():
         raise SystemExit("L'emprise de points_3d.toml dépasse les dalles disponibles.")
@@ -63,7 +63,7 @@ def relief(terrain, emprise):
     zr, mr = reduire(z, k), reduire(micro, k)
     zmin = float(np.floor(zr.min()))
     return {
-        "lignes": zr.shape[0], "colonnes": zr.shape[1], "pas": PAS, "emprise": emprise, "zmin": zmin,
+        "lignes": zr.shape[0], "colonnes": zr.shape[1], "pas": pas, "emprise": emprise, "zmin": zmin,
         "zmax": float(zr.max()), "micro_max": MICRO,
         "z": b64(np.round((zr - zmin) * 100).astype("<u2").tobytes()),
         "m": b64(np.round(np.clip(mr / MICRO, -1, 1) * 127).astype("int8").tobytes()),

@@ -39,7 +39,8 @@ class Terrain:
     """Mosaïque des dalles, adressée en mètres (E, N) depuis l'origine locale."""
 
     def __init__(self, source, origine):
-        dalles = [(ident, *lire(chemin)) for ident, chemin, _ in lister_dalles(source)]
+        sources = source if isinstance(source, (list, tuple)) else [source]       # une ou plusieurs archives
+        dalles = [(ident, *lire(chemin)) for s in sources for ident, chemin, _ in lister_dalles(s)]
         self.pas = dalles[0][2]
         xs = [int(i[:4]) for i, *_ in dalles]
         ys = [int(i[5:]) for i, *_ in dalles]

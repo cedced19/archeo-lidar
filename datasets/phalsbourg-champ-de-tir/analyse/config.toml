@@ -1,0 +1,38 @@
+# Réglages de l'analyse du champ de tir de Phalsbourg (commune de Vilsberg, près de Pfalzweyer).
+# Positions : mètres (E, N) depuis l'origine (Lambert-93). Rectangles : [E min, N min, E max, N max].
+origine = [1013000, 6863000]
+archives = ["champ-de-tir.zip", "champ-de-tir-nord.zip"]
+cadre_sources = [40, 100, 960, 1360]   # emprise des cartes et photos anciennes de sources/
+
+# Pas de tir : axe relevé à l'œil, du tireur (sud) vers la butte (nord), et demi-largeur de mesure (m).
+# seuil : hauteur des talus au-dessus du fond à partir de laquelle le couloir est considéré comme aménagé.
+[pas]
+"Grand pas" = { axe = [413, 390, 494.5, 1030], demi = 24, seuil = 1.0 }
+"Pas 1" = { axe = [521, 620, 560.2, 908], demi = 11, seuil = 0.3 }
+"Pas 2" = { axe = [552, 590, 593, 905], demi = 11, seuil = 0.3 }
+"Pas 3" = { axe = [580, 550, 623.5, 905], demi = 11, seuil = 0.3 }
+"Pas 4" = { axe = [614, 595, 655, 900], demi = 11, seuil = 0.25, sans_butte = true }
+
+# Bande basse à l'ouest des pas courts, presque arasée : axe seulement.
+[bande]
+axe = [472.6, 490, 524, 898]
+
+[monticules]          # sommets relevés sur le relief
+"Monticule creux" = [505, 490]
+"Monticule sud-ouest" = [474.5, 495]
+"Monticule nord-ouest" = [480.5, 545]
+
+# Buttes : centre, demi-longueur (est-ouest) et demi-largeur (nord-sud) de la zone mesurée, cap de l'ouvrage.
+[buttes]
+"Grande butte et fosse" = { centre = [494, 1019], demi = [30, 23] }
+"Butte 1" = { centre = [561, 905], demi = [15, 9] }
+"Butte 2" = { centre = [593, 901], demi = [15, 9] }
+"Butte 3" = { centre = [625, 896], demi = [15, 9] }
+"Butte en U" = { centre = [541, 619], demi = [24, 19] }
+
+[coupes]              # [E, N, E, N], d'ouest en est ou du sud au nord
+"En travers, près des buttes" = [412, 882, 690, 847]
+"En travers, à mi-longueur" = [404, 721, 682, 686]
+"Creux ouest" = [130, 163, 206, 163]
+"Creux est" = [212, 147, 290, 147]
+"Creux de la clairière" = [88, 272, 156, 272]

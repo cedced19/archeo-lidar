@@ -1,0 +1,6 @@
+﻿ouvrage,hauteur_m,longueur_m,volume_butte_m3,volume_creux_m3,creux_max_m,residu_pourtour_m
+Grande butte et fosse,5.338,54.0,2354.61,1621.293,2.602,0.116
+Butte 1,4.266,27.5,686.029,12.804,0.424,0.397
+Butte 2,4.606,28.5,769.103,25.021,0.474,0.539
+Butte 3,4.93,26.5,936.476,-0.0,0.145,0.166
+Butte en U,4.269,37.5,1897.615,181.122,0.767,0.145

@@ -211,6 +211,21 @@ Une analyse séparée compare les plans archéologiques publiés de ces deux ham
 
 Quatre secteurs peu étudiés (Schlossgarten, Schlossberg, Langenbust, Holtzacker) ont [leur propre rapport](datasets/garrebourg/analyse_non_zones_recherchees/analyse_lidar/RAPPORT.md) et [une vue 3D interactive](https://cedric-jung.eu/archeo-lidar/garrebourg/) ([fichier](datasets/garrebourg/analyse_non_zones_recherchees/analyse_lidar/vue_3d.html)), produite avec `scripts/visualiser_3d_secteurs.py`.
 
+## Pour aller plus loin : Phalsbourg, Les Trois-Maisons
+
+Neuf dalles, dont deux déjà décrites plus haut, couvrent les forêts entre Phalsbourg et Lutzelbourg : le Bürgerwald, le Gewinnwald et le Finstingerkopf.
+
+- [Le rapport](datasets/phalsbourg-trois-maisons/analyse/RAPPORT.md) décrit les terrasses, talus et tas visibles sous la forêt, et les études qui en parlent. Il est produit avec `scripts/analyser_phalsbourg.py`.
+- [La vue 3D interactive](https://cedric-jung.eu/archeo-lidar/phalsbourg/) ([fichier](datasets/phalsbourg-trois-maisons/analyse/vue_3d.html)) est produite avec `scripts/visualiser_3d_phalsbourg.py`.
+
+## Pour aller plus loin : le champ de tir de Phalsbourg
+
+Entre Vilsberg et Pfalzweyer, la forêt cache un champ de tir militaire allemand, daté de 1889 par la mémoire locale.
+
+- [Le rapport](datasets/phalsbourg-champ-de-tir/analyse/RAPPORT.md) compare le relief, les récits de Théo Schmidt et les documents anciens. Il est produit avec `scripts/analyser_champ_de_tir.py`.
+- [La vue 3D interactive](https://cedric-jung.eu/archeo-lidar/champ-de-tir/) ([fichier](datasets/phalsbourg-champ-de-tir/analyse/vue_3d.html)) est produite avec `scripts/visualiser_3d_champ_de_tir.py`.
+- [Les transcriptions](datasets/phalsbourg-champ-de-tir/analyse/TRANSCRIPTIONS.md) donnent le texte des douze enregistrements de Découverto.
+
 ## Pourquoi tant de barres rocheuses ?
 
 On retrouve une corniche presque continue sur la plupart des dalles. Le sous-sol régional est fait de grès du Trias, surmontés par endroits d'un conglomérat plus résistant à l'érosion. Les bancs durs forment des corniches, les niveaux tendres des pentes, et les blocs détachés s'accumulent au pied. Cette explication vaut pour les Vosges gréseuses en général : la couche exacte de chaque barre n'a pas été vérifiée sur une carte géologique.

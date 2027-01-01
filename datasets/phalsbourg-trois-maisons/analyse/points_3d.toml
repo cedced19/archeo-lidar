@@ -1,0 +1,266 @@
+# Lieux cliquables de la vue 3D. E, N : mètres depuis l'origine de config.toml (1 012 000 ; 6 856 000).
+# recul : distance de la caméra (m) ; azimut : direction du regard (0 = vers le nord, 90 = vers l'est).
+# court : nom affiché sur le relief. images : extrait d'une carte ou photo (cadre en mètres) ou coupe de config.toml.
+emprise = [600, 0, 2640, 2300]        # le Finstingerkopf, plus au nord-est, n'est que dans le rapport
+entourer = [[1658, 1775, 24], [1762, 1720, 21], [1234, 1626, 6], [1895, 2003, 6], [1387, 287, 7], [1355, 293, 6]]
+
+[page]
+titre = "Phalsbourg, Les Trois-Maisons"
+exposant = 1.0
+accueil_titre = "Les Trois-Maisons : d'anciens champs sous la forêt ?"
+accueil = [
+  "Entre Phalsbourg et Lutzelbourg, le Bürgerwald et le Gewinnwald cachent des talus, des terrasses et des tas que les arbres masquent sur les photos.",
+  "Reusch signalait déjà ces terrasses en 1911, sans en publier de plan. Le LiDAR les montre en détail, mais le relief seul ne donne pas de date. Rien n'a été vérifié sur place.",
+  "Le relief vient du LiDAR HD de l'IGN, relevé le 27 février 2022 : les arbres et les maisons ont été retirés.",
+]
+# vise : E, N, recul (m), azimut, plongée (degrés)
+vues = [
+  { id = "ensemble", nom = "Ensemble", vise = [1600, 1150, 3500, 12, 40] },
+  { id = "burgerwald", nom = "Bürgerwald", vise = [1650, 1760, 1250, 0, 42] },
+  { id = "gewinnwald", nom = "Gewinnwald", vise = [1450, 300, 1150, 0, 42] },
+  { id = "chateau", nom = "Château", vise = [720, 450, 480, 20, 38] },
+  { id = "dessus", nom = "Du dessus", vise = [1620, 1150, 3350, 0, 88.5] },
+]
+
+[page.genres]
+publie = { coul = "#1c9a5b", court = "Signalé dans une publication", long = "Lieu signalé dans une publication", prioritaire = true }
+lidar = { coul = "#f2b705", court = "Lu sur le relief, non vérifié", long = "Forme lue sur le relief, non vérifiée sur place" }
+repere = { coul = "#5f7fa8", court = "Repère : relief naturel ou récent", long = "Repère : relief naturel ou récent" }
+
+[[point]]
+titre = "Bürgerwald"
+genre = "publie"
+E = 1560
+N = 1800
+recul = 1100
+azimut = 0
+texte = "Le « bois des bourgeois ». En 1911, dans un article sur les habitats celtiques des Vosges, Reusch y signale des tas de pierres et des terrasses. Les cartes montrent déjà une forêt ici aux XVIIIe et XIXe siècles. Si ces terrasses étaient des champs, ils sont donc plus anciens : antiques, médiévaux ou du début de l'époque moderne."
+images = [
+  { fichier = "carte_cassini", cadre = [700, 1100, 2100, 2500], legende = "Carte de Cassini : le « Bois au Roy » au sud des « 3 Maisons ». La position est approximative." },
+  { fichier = "carte_etat_major", cadre = [1000, 1400, 2300, 2300], legende = "Carte d'état-major : le « Burger-Wald » est en forêt." },
+  { fichier = "photo_1950-1965", cadre = [1000, 1400, 2300, 2300], legende = "Une plantation dense de conifères, avec trois petites clairières." },
+]
+
+[[point]]
+titre = "Levée B1"
+genre = "lidar"
+E = 1310
+N = 1680
+recul = 300
+azimut = 20
+texte = "La forme la plus intrigante du Bürgerwald : une levée droite de 138 m, haute d'environ 75 cm, qui coupe les terrasses en biais. Elle ne suit ni une limite de parcelle actuelle ni un chemin des cartes anciennes. Mur effondré, limite ou chemin surélevé : seule une visite peut le dire."
+images = [{ coupe = "Levée B1", legende = "Coupe de la levée, du sud-ouest au nord-est, pente générale retirée." }]
+
+[[point]]
+titre = "Talus B2"
+genre = "lidar"
+E = 1545
+N = 1753
+recul = 280
+azimut = 0
+texte = "Un talus presque droit de 172 m retient un replat large et peu incliné au nord. C'est le profil d'une terrasse de culture. La route forestière actuelle en coupe l'extrémité ouest."
+images = [{ coupe = "Talus B2", legende = "Coupe du talus, du sud au nord, pente générale retirée." }]
+
+[[point]]
+titre = "Bord de plateau B3"
+court = "Talus B3"
+genre = "lidar"
+E = 1235
+N = 1748
+recul = 330
+azimut = 10
+texte = "Ce talus de 260 m suit le bord du plateau. Attention : sa moitié ouest longe la lisière des champs dessinée au XIXe siècle. Cette partie peut donc être récente."
+images = [{ fichier = "carte_etat_major", cadre = [1050, 1560, 1500, 1880], legende = "Les champs (en rose) s'étendaient alors plus au sud qu'aujourd'hui." }]
+
+[[point]]
+titre = "Deux tas du Buergerkopf"
+court = "Deux tas"
+genre = "lidar"
+E = 1710
+N = 1748
+recul = 300
+azimut = 0
+texte = "Deux buttes irrégulières et creusées, larges de 35 à 45 m. Celle de l'ouest dépasse d'environ 1,50 m, celle de l'est de 60 cm. Ruines, déblais d'une petite carrière ou rochers : le relief ne permet pas de choisir. C'est le premier endroit à aller voir."
+images = [
+  { coupe = "Tas ouest du Buergerkopf", legende = "Tas ouest, d'ouest en est." },
+  { coupe = "Tas est du Buergerkopf", legende = "Tas est, d'ouest en est." },
+]
+
+[[point]]
+titre = "Sommet du Buergerkopf"
+genre = "repere"
+E = 1970
+N = 1775
+recul = 480
+azimut = 0
+texte = "Un gradin ovale entoure le sommet. Il ressemble à celui du Langenbust, à Garrebourg, et s'explique sans doute de la même façon : un banc de grès plus dur que les autres."
+
+[[point]]
+titre = "Terrasses du versant nord"
+court = "Talus B7 et B8"
+genre = "lidar"
+E = 1790
+N = 1965
+recul = 430
+azimut = 180
+texte = "De longs talus suivent la pente, tous les 28 m environ. Les fines stries nord-sud, espacées de 15 à 20 m, sont récentes : ce sont les passages des engins forestiers."
+
+[[point]]
+titre = "Talus courbes du vallon"
+court = "Talus B9"
+genre = "lidar"
+E = 1620
+N = 2010
+recul = 330
+azimut = 0
+texte = "Dans le vallon, plusieurs talus courbes tournent avec la pente. B9 mesure 217 m. Les champs encore visibles plus au nord, aux Trois-Maisons, suivent la même logique mais sont deux fois plus serrés."
+
+[[point]]
+titre = "Talus du versant sud"
+court = "Talus B10"
+genre = "lidar"
+E = 1940
+N = 1502
+recul = 420
+azimut = 0
+texte = "B10 court presque droit sur 314 m, au bord du versant qui descend vers la Zorn. Il peut marquer la limite basse des terrasses, mais un banc de grès donnerait une forme voisine."
+
+[[point]]
+titre = "Champs en terrasses des Trois-Maisons"
+court = "Champs en terrasses"
+genre = "repere"
+E = 1590
+N = 2215
+recul = 420
+azimut = 0
+texte = "Des champs en lanières, encore cultivés vers 1950-1965. Leurs marches reviennent tous les 12 à 16 m, contre 28 à 38 m sous la forêt du Bürgerwald. Les deux ensembles ne viennent donc sans doute pas du même découpage."
+images = [{ fichier = "photo_1950-1965", cadre = [1250, 2080, 1750, 2480], legende = "Les champs en lanières, avant l'extension du quartier." }]
+
+[[point]]
+titre = "Les Trois-Maisons"
+genre = "repere"
+E = 1056
+N = 2149
+recul = 600
+azimut = 0
+texte = "Le quartier apparaît sous le nom « les 3 Maisons » sur la carte de Cassini, au XVIIIe siècle. Il a beaucoup grandi depuis : les maisons récentes ont effacé ou recouvert d'éventuelles traces."
+images = [{ fichier = "carte_etat_major", cadre = [750, 1900, 1550, 2500], legende = "Le hameau au XIXe siècle, le long des chemins." }]
+
+[[point]]
+titre = "Éperon du Krappenfels"
+court = "Krappenfels"
+genre = "repere"
+E = 880
+N = 1250
+recul = 620
+azimut = 0
+texte = "Un éperon bordé de falaises, qui domine Lutzelbourg. C'est un endroit facile à défendre, mais aucun fossé ni rempart n'en barre l'accès sur le LiDAR."
+
+[[point]]
+titre = "Promontoire de Bellevue"
+court = "Bellevue"
+genre = "repere"
+E = 2400
+N = 1230
+recul = 620
+azimut = 0
+texte = "Deux gradins rocheux se superposent au-dessus de la Zorn. Comme au Krappenfels, aucun ouvrage de défense n'est visible."
+
+[[point]]
+titre = "Château de Lutzelbourg"
+genre = "publie"
+E = 700
+N = 480
+recul = 380
+azimut = 20
+texte = "Bâti vers 1090 et démantelé au XVIe siècle. Un fossé profond d'environ 6 m sépare la plateforme triangulaire du plateau ; il a aussi servi de carrière. L'idée d'un fort romain plus ancien reste une hypothèse. Le château est classé monument historique."
+images = [{ coupe = "Fossé du château de Lutzelbourg", legende = "Coupe du château, à gauche, au plateau, à droite." }]
+
+[[point]]
+titre = "Plateforme au sud du château"
+court = "Plateforme"
+genre = "lidar"
+E = 795
+N = 355
+recul = 260
+azimut = 0
+texte = "Une longue plateforme aplanie, à bords nets. Elle n'apparaît pas clairement sur la photo de 1950-1965, qui montre une prairie et une rangée d'arbres. Elle est donc probablement récente, mais son âge reste à vérifier."
+images = [{ fichier = "photo_1950-1965", cadre = [640, 250, 900, 560], legende = "Le château, en haut à gauche, et la prairie." }]
+
+[[point]]
+titre = "Gewinnwald"
+genre = "publie"
+E = 1560
+N = 330
+recul = 900
+azimut = 0
+texte = "En 1950, Toussaint y décrit des vestiges agricoles antiques « particulièrement nombreux ». Une partie se trouve sans doute plus au sud, hors de la vue. En 2017, l'Inrap a étudié 925 m de tracé de piste sur la commune : trois excavations, un chemin et deux carrières, le tout non daté."
+images = [{ fichier = "carte_etat_major", cadre = [1000, 0, 1960, 700], legende = "Le même secteur au XIXe siècle, déjà en forêt." }]
+
+[[point]]
+titre = "Levées G1 et G2"
+genre = "lidar"
+E = 1400
+N = 190
+recul = 420
+azimut = 340
+texte = "G1 est parfaitement droite sur 290 m et haute d'environ 70 cm. G2 la prolonge vers l'ouest sur 160 m. Elles séparent deux pentes différentes et ne suivent aucune limite de parcelle actuelle. Une longue limite de champ ou de domaine est l'idée la plus simple."
+images = [{ coupe = "Levée G1", legende = "Coupe de G1, du sud au nord, pente générale retirée." }]
+
+[[point]]
+titre = "Ligne G5"
+genre = "lidar"
+E = 1305
+N = 75
+recul = 300
+azimut = 0
+texte = "Une ligne nord-sud très basse, droite sur 274 m. Sa hauteur n'est pas supérieure à ce que donnerait le hasard. Il s'agit sans doute d'une limite forestière récente."
+
+[[point]]
+titre = "Talus G4"
+genre = "lidar"
+E = 1420
+N = 519
+recul = 240
+azimut = 140
+texte = "Un talus court mais très marqué, haut d'environ 1,50 m. Il domine la route forestière. Terrasse ou bord de rocher : à vérifier."
+images = [{ coupe = "Talus G4", legende = "Coupe du talus, du nord-ouest au sud-est, pente générale retirée." }]
+
+[[point]]
+titre = "Tertres du Gewinnwald"
+court = "Tertres"
+genre = "lidar"
+E = 1700
+N = 540
+recul = 380
+azimut = 0
+texte = "Des dizaines de petites bosses, hautes de 30 à 50 cm. Ce sont peut-être des pierres retirées des champs. À l'œil, environ quatre détections sur dix semblent réelles ici ; les autres sont des rochers, des souches ou des bords de chemin."
+
+[[point]]
+titre = "Chemins creux"
+genre = "lidar"
+E = 1660
+N = 200
+recul = 420
+azimut = 30
+texte = "Un faisceau de chemins creusés par le passage répété descend vers le vallon. Plusieurs tracés parallèles indiquent un long usage, sans date connue."
+
+[[point]]
+titre = "Carrière du Gewinnwald"
+court = "Carrière"
+genre = "repere"
+E = 1108
+N = 68
+recul = 260
+azimut = 0
+texte = "Une carrière de grès et ses déblais. Les « tertres » détectés tout autour sont des tas de carrière, pas des vestiges agricoles."
+
+[[point]]
+titre = "Sommet du Markwald"
+court = "Markwald"
+genre = "repere"
+E = 2490
+N = 70
+recul = 420
+azimut = 0
+texte = "Des gradins concentriques entourent ce sommet, coupé par le bord sud des données. Une enceinte ferait une forme semblable, mais un banc de grès est plus probable, comme au Langenbust."

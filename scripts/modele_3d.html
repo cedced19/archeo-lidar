@@ -40,6 +40,7 @@
   figure img { display:block; width:100%; max-height:300px; object-fit:contain; }
   figcaption { font-size:13px; color:var(--doux); margin-top:5px; }
   .genre { display:inline-flex; gap:7px; align-items:center; font-size:13px; color:var(--doux); margin-bottom:4px; }
+  .recit { margin:0 0 8px; padding:0 0 0 12px; border-left:3px solid var(--trait); } .recit summary { margin-top:0; } .recit p { margin:6px 0; } .recit a { color:var(--actif); font-size:13px; }
   #nav { display:flex; justify-content:space-between; gap:6px; margin-top:14px; }
   #curseur { position:absolute; z-index:4; left:50%; bottom:12px; transform:translateX(-50%); padding:4px 12px; font-size:13px; font-variant-numeric:tabular-nums; pointer-events:none; white-space:nowrap; }
   dialog { border:0; border-radius:8px; padding:14px; max-width:94vw; max-height:94vh; background:var(--papier); }
@@ -97,7 +98,7 @@ const [E0, N0, E1, N1] = R.emprise, CE = (E0 + E1) / 2, CN = (N0 + N1) / 2;
 const octets = t => Uint8Array.from(atob(t), c => c.charCodeAt(0));
 const Z = new Uint16Array(octets(R.z).buffer), M = new Int8Array(octets(R.m).buffer);
 const L = R.lignes, C = R.colonnes;
-const etat = { ex: 1.5, mi: 4, mode: 0, op: .85 };
+const etat = { ex: 1.5, mi: 4, mode: 0, op: .85, ...PAGE.depart };      // depart : réglages propres à une page
 
 // --- Hauteurs --------------------------------------------------------------
 function lire(t, e, n) {
@@ -243,6 +244,8 @@ function ouvrir(i) {
   $("#fiche").replaceChildren(
     el("span", { className: "genre" }, rond(p.genre), PAGE.genres[p.genre].court),
     el("h2", { textContent: p.titre }), el("p", { textContent: p.texte }),
+    ...(p.recits || []).map(r => el("details", { className: "recit" }, el("summary", { textContent: r.titre }), ...r.texte.map(t => el("p", { textContent: t })),
+      ...(r.note ? [el("p", { className: "note", textContent: "Remarque : " + r.note })] : []), el("a", { href: r.url, target: "_blank", rel: "noopener", textContent: "Écouter l'enregistrement" }))),
     ...p.images.map(im => el("figure", {}, el("button", { title: "Agrandir", onclick: () => agrandir(im) }, el("img", { src: im.src, alt: im.legende })),
       el("figcaption", { textContent: [im.legende, im.source].filter(Boolean).join(" ") }))),
     el("div", { id: "nav" }, el("button", { textContent: "Précédent", onclick: () => ouvrir(courant - 1) }), el("button", { textContent: "Présentation", onclick: accueil }), el("button", { textContent: "Suivant", onclick: () => ouvrir(courant + 1) })));
@@ -295,6 +298,7 @@ const DEGRADES = [
   ["rgb(26,77,158),rgb(115,173,224),rgb(230,230,222),rgb(237,153,107),rgb(168,41,31)", "Creux, 60 cm", "Bosse, 60 cm"],
   ["rgb(250,242,204),rgb(245,194,117),rgb(222,115,92),rgb(153,56,107),rgb(69,26,89)", "Plat", "45° et plus"],
   ["#444,#eee", "Ombre", "Lumière"]];
+$("#ex").value = etat.ex; $("#mi").value = etat.mi;
 function appliquer() {
   const u = matiere.uniforms; u.ex.value = etat.ex; u.mi.value = etat.mi; u.mode.value = etat.mode; u.op.value = etat.op;
   $("#exv").value = "× " + String(etat.ex).replace(".", ","); $("#miv").value = "× " + String(etat.mi).replace(".", ","); $("#opv").value = Math.round(etat.op * 100) + " %";

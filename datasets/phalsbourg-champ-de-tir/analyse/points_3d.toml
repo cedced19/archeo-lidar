@@ -1,0 +1,197 @@
+# Lieux cliquables de la vue 3D. E, N : mètres depuis l'origine de config.toml (1 013 000 ; 6 863 000).
+# recul : distance de la caméra (m) ; azimut : direction du regard (0 = vers le nord, 90 = vers l'est).
+# recits : identifiants de transcriptions.toml. images : carte ou photo ancienne (source, cadre en mètres),
+# coupe ou profil mesuré, photo prise sur place (decouverto).
+emprise = [40, 100, 960, 1360]
+maille = 1            # relief au pas de 1 m : les talus ne font que 5 à 8 m de large
+
+[page]
+titre = "Champ de tir de Phalsbourg"
+exposant = 1.0
+depart = { ex = 1.5, mi = 1.5 }       # talus de 2 à 5 m : inutile d'amplifier les petites formes
+accueil_titre = "Un champ de tir allemand sous la forêt"
+accueil = [
+  "Entre Vilsberg et Pfalzweyer, la garnison allemande de Phalsbourg s'entraînait ici au tir, depuis 1889 d'après la mémoire locale. Les talus sont encore debout sous les arbres.",
+  "Cette vue réunit le relief mesuré par LiDAR, les récits de Théo Schmidt enregistrés par Découverto, et les cartes et photos anciennes.",
+  "Le relief donne les formes et leurs dimensions. Il ne donne pas les dates : elles viennent des récits et des documents.",
+  "Le site est en forêt, avec des ferrailles, du béton et des trous. Ne touchez à aucun objet métallique : il peut s'agir de munitions.",
+]
+vues = [
+  { id = "ensemble", nom = "Ensemble", vise = [500, 720, 1250, 15, 40] },
+  { id = "tireur", nom = "Comme le tireur", vise = [455, 720, 560, 7, 16] },
+  { id = "courts", nom = "Pas courts", vise = [590, 760, 480, 340, 40] },
+  { id = "butte", nom = "Grande butte", vise = [494, 1005, 240, 200, 32] },
+  { id = "dessus", nom = "Du dessus", vise = [500, 730, 1900, 0, 88.5] },
+]
+
+[page.genres]
+ouvrage = { coul = "#1f6fd6", court = "Ouvrage mesuré sur le relief", long = "Ouvrage du champ de tir, mesuré sur le relief", prioritaire = true }
+recit = { coul = "#1c9a5b", court = "Récit de Théo Schmidt", long = "Récit de Théo Schmidt, enregistré par Découverto" }
+lidar = { coul = "#f2b705", court = "Lu sur le relief, non vérifié", long = "Forme lue sur le relief, non vérifiée sur place" }
+
+[[point]]
+titre = "Le champ de tir de la garnison"
+court = "Champ de tir"
+genre = "recit"
+E = 560
+N = 960
+recul = 800
+azimut = 10
+texte = "Un grand couloir de 600 m et plusieurs couloirs plus courts, tous orientés presque plein nord. En 1902, un géologue allemand cite « les stands de tir de la garnison de Phalsbourg dans la forêt de Vilsberg » : c'est la plus ancienne mention imprimée que j'aie trouvée."
+recits = ["depart", "theo"]
+images = [
+  { fichier = "schumacher-1902-p27-extrait.jpg", legende = "« den Schiessständen der Garnison Pfalzburg im Wilsberger Wald ».", source = "E. Schumacher, 1902, p. 27, e-rara." },
+  { carte = "carte_ign_1950", cadre = [220, 340, 820, 1100], legende = "Vers 1950, la carte indique « Ancien champ de tir ».", source = "IGN, carte au 1:50 000." },
+]
+
+[[point]]
+titre = "Avant 1889 : la guerre et l'annexion"
+court = "Avant 1889"
+genre = "recit"
+E = 289
+N = 964
+recul = 420
+azimut = 60
+texte = "Phalsbourg capitule en décembre 1870 et devient allemande en 1871. La carte d'état-major, levée avant le champ de tir, ne montre ici que la forêt et ses chemins."
+recits = ["histoire1", "histoire2", "histoire3", "histoire4"]
+images = [{ carte = "carte_etat_major", cadre = [220, 340, 820, 1100], legende = "Même endroit, avant le champ de tir : la forêt dite « Wilsberger ».", source = "Carte d'état-major, XIXe siècle, IGN." }]
+
+[[point]]
+titre = "1889 : la construction"
+court = "1889, construction"
+genre = "recit"
+E = 405
+N = 845
+recul = 330
+azimut = 60
+texte = "L'année 1889 vient du récit familial. Elle coïncide avec l'arrivée à Phalsbourg du régiment d'infanterie n° 99, la même année. Le fond des couloirs monte doucement vers les buttes, de 1,5 à 2,7 % : l'eau s'écoule vers le sud, comme le dit le récit."
+recits = ["construction"]
+images = [{ decouverto = "couloir.jpg", legende = "Le champ de tir aujourd'hui. L'endroit exact n'est pas indiqué." }]
+
+[[point]]
+titre = "Grand pas de tir, 600 m"
+court = "Grand pas, 600 m"
+genre = "ouvrage"
+E = 448
+N = 670
+recul = 430
+azimut = 7
+texte = "Un couloir de 601 m de long et 20 m de large, bordé de deux talus hauts d'environ 2 m. Le récit donne 500 m sur 20 m : la largeur concorde, la longueur est plus grande. Le fond a été aplani dans la pente."
+recits = ["tranchees6"]
+images = [
+  { coupe = "En travers, à mi-longueur", legende = "Coupe d'ouest en est. Le grand pas est à gauche, entre ses deux talus. Hauteurs très agrandies." },
+  { carte = "photo_1950-1965", cadre = [340, 380, 700, 1060], legende = "Le grand pas est encore dégagé au nord, mais déjà boisé dans son tiers sud.", source = "Photo aérienne IGN, 1950-1965." },
+]
+
+[[point]]
+titre = "Grande butte et sa fosse"
+court = "Grande butte"
+genre = "ouvrage"
+E = 494
+N = 1014
+recul = 190
+azimut = 200
+texte = "Cette butte de 54 m de long et d'environ 5 m de haut arrêtait les balles du grand pas. Juste derrière, une fosse profonde de 2,6 m a fourni une bonne partie de la terre : environ 1 600 m³ de creux pour 2 400 m³ de butte."
+images = [{ carte = "photo_1965-1980", cadre = [380, 930, 620, 1110], legende = "Après une coupe de bois, la butte et le bout du couloir ressortent nettement.", source = "Photo aérienne IGN, 1965-1980." }]
+
+[[point]]
+titre = "Pas 1, 2 et 3"
+court = "Pas 1 à 3"
+genre = "ouvrage"
+E = 585
+N = 800
+recul = 300
+azimut = 5
+texte = "Trois couloirs creusés dans le sol, avec un fond de 6 m de large. Près des buttes, leurs bords dépassent le fond de 3 m. Le récit décrit bien trois tranchées de 5 m de large avec des bords de 3 m. Mais il leur donne 150 m de long, alors que le relief en montre 250 à 310."
+recits = ["tranchees"]
+images = [
+  { coupe = "En travers, près des buttes", legende = "Coupe d'ouest en est. Les pas 1, 2 et 3 sont les trois entailles profondes. Hauteurs très agrandies." },
+  { decouverto = "fosse.jpg", legende = "Le champ de tir aujourd'hui. L'endroit exact n'est pas indiqué." },
+]
+
+[[point]]
+titre = "Une marque tous les 50 m"
+court = "Marques de 50 m"
+genre = "ouvrage"
+E = 603
+N = 735
+recul = 230
+azimut = 20
+texte = "De petites bosses traversent le fond des trois pas courts à environ 50, 100, 150 et 200 m des buttes, et aussi à 250 m dans le pas 3. Cette régularité n'est pas due au hasard. Ce sont sans doute les positions des tireurs. Le chiffre de 150 m du récit pourrait désigner l'une de ces distances."
+images = [{ profil = "Pas 3", legende = "Fond du pas 3, du tireur (à gauche) vers la butte (à droite)." }]
+
+[[point]]
+titre = "Buttes 1, 2 et 3"
+court = "Buttes 1 à 3"
+genre = "ouvrage"
+E = 593
+N = 902
+recul = 190
+azimut = 190
+texte = "Les « énormes remblais » du récit : trois buttes d'environ 27 m de long, hautes de 4,3 à 4,9 m au-dessus du terrain. Vues du fond des couloirs, elles montent à plus de 6 m."
+
+[[point]]
+titre = "Butte en U"
+genre = "ouvrage"
+E = 541
+N = 622
+recul = 210
+azimut = 20
+texte = "Cette butte ouverte vers le sud ferme les pas 1 et 2, qui s'arrêtent juste derrière elle. Elle a donc été construite après eux. Le stand de mitrailleuse de 1940-1941 dont parle le récit est une bonne explication, mais rien ne le prouve encore."
+recits = ["mitrailleuses"]
+images = [{ decouverto = "abri_beton.jpg", legende = "Un abri en béton du champ de tir. L'endroit exact n'est pas indiqué." }]
+
+[[point]]
+titre = "Monticule creux"
+genre = "lidar"
+E = 505
+N = 490
+recul = 130
+azimut = 10
+texte = "Un petit tertre avec un creux au centre, dans l'axe du pas 1, à 404 m de sa butte. Ce pouvait être le poste de tir à 400 m, avant la butte en U. Le récit parle aussi d'une mitrailleuse posée sur un « support rond » : ce creux pourrait en garder la trace. À vérifier sur place."
+images = [{ decouverto = "niche_beton.jpg", legende = "Une niche en béton du champ de tir. L'endroit exact n'est pas indiqué." }]
+
+[[point]]
+titre = "Bande effacée"
+genre = "lidar"
+E = 496
+N = 690
+recul = 330
+azimut = 10
+texte = "Une bande basse, haute de 20 à 40 cm, suit la même direction que les pas de tir. Deux monticules la jalonnent, à environ 350 et 400 m de son bout nord. C'est peut-être un ancien pas de 400 m, comblé ou jamais terminé."
+
+[[point]]
+titre = "Pas 4 et traverses"
+court = "Pas 4"
+genre = "lidar"
+E = 634
+N = 790
+recul = 210
+azimut = 330
+texte = "Un quatrième couloir, à peine creusé et sans butte. Entre lui et le pas 3, trois petites levées barrent le terrain, à 51 et 28 m l'une de l'autre. Le récit cite trois buttes espacées de 25 à 30 m pour lancer des grenades : ce sont peut-être elles, mais l'écart ne correspond qu'une fois sur deux."
+recits = ["grenades"]
+
+[[point]]
+titre = "L'abandon"
+genre = "recit"
+E = 388
+N = 368
+recul = 360
+azimut = 20
+texte = "La carte de 1950 parle déjà d'un « ancien » champ de tir, et la forêt le recouvre peu à peu. Le récit ajoute un dernier épisode : en 1970, l'armée française pense le remettre en service, puis renonce."
+recits = ["abandon"]
+images = [
+  { carte = "photo_1965-1980", cadre = [340, 380, 700, 1060], legende = "La forêt a gagné presque tout le champ de tir.", source = "Photo aérienne IGN, 1965-1980." },
+  { decouverto = "abris_couloir.jpg", legende = "Abris en béton au bord d'un couloir. L'endroit exact n'est pas indiqué." },
+]
+
+[[point]]
+titre = "Clairière et creux au sud-ouest"
+court = "Clairière et creux"
+genre = "lidar"
+E = 190
+N = 250
+recul = 380
+azimut = 340
+texte = "Un fossé entoure une ancienne clairière, déjà cultivée ou fauchée sur la carte d'état-major. Trois creux de 20 à 30 m de large l'accompagnent. Ils peuvent être des mares, des mardelles ou de petites extractions d'argile. Rien ne les relie au champ de tir."
+images = [{ coupe = "Creux est", legende = "Coupe du creux est, d'ouest en est." }]

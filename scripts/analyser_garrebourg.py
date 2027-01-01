@@ -54,9 +54,9 @@ def lire_mns(terrain):
     return s - terrain.z[::2, ::2]
 
 
-def lire_osm(cfg, forme):
+def lire_osm(cfg, forme, fichier=SORTIE / "osm_garrebourg.json"):
     """Masque urbanisé et distance (m) à la voie ou au cours d'eau le plus proche, au pas de 1 m."""
-    osm = json.loads((SORTIE / "osm_garrebourg.json").read_text(encoding="utf-8"))
+    osm = json.loads(fichier.read_text(encoding="utf-8"))
     u, (e0, n0) = cfg["urbanise"], cfg["origine"]
     groupes = {"bati": [], "surface": [], "route": [], "rail": [], "voie": []}
     for o in osm["objets"]:

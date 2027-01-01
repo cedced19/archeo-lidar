@@ -29,10 +29,12 @@ jobs:
       - uses: actions/checkout@v7
       - name: Assembler le site
         run: |
-          mkdir -p _site/wasserwald _site/garrebourg
+          mkdir -p _site/wasserwald _site/garrebourg _site/phalsbourg _site/champ-de-tir
           cp site/index.html _site/
           cp datasets/bannwald-wasserwald/analyse/vue_3d.html _site/wasserwald/index.html
           cp datasets/garrebourg/analyse_non_zones_recherchees/analyse_lidar/vue_3d.html _site/garrebourg/index.html
+          cp datasets/phalsbourg-trois-maisons/analyse/vue_3d.html _site/phalsbourg/index.html
+          cp datasets/phalsbourg-champ-de-tir/analyse/vue_3d.html _site/champ-de-tir/index.html
       - uses: actions/upload-pages-artifact@v5
         with:
           path: _site
