@@ -117,7 +117,7 @@ E = 603
 N = 735
 recul = 230
 azimut = 20
-texte = "De petites bosses traversent le fond des trois pas courts à environ 50, 100, 150 et 200 m des buttes, et aussi à 250 m dans le pas 3. Cette régularité n'est pas due au hasard. Ce sont sans doute les positions des tireurs. Le chiffre de 150 m du récit pourrait désigner l'une de ces distances."
+texte = "De petites bosses traversent le fond des trois pas courts à environ 50, 100, 150 et 200 m des buttes, et aussi vers 250 et 295 m dans le pas 3. Un tel alignement est très improbable par hasard. Ce sont sans doute les positions des tireurs. Le chiffre de 150 m du récit pourrait désigner l'une de ces distances."
 images = [{ profil = "Pas 3", legende = "Fond du pas 3, du tireur (à gauche) vers la butte (à droite)." }]
 
 [[point]]

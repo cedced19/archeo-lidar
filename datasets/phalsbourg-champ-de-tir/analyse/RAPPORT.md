@@ -42,9 +42,9 @@ Le relief donne des formes et des dimensions, **pas de dates**. Rien n'a été v
 
 ![Coupes](03_coupes.png)
 
-- **Deux façons de construire (observé).** Le grand pas est un couloir aplani entre deux talus. Les pas courts sont creusés dans le sol, de plus en plus profondément vers la butte. Leurs bords sont rehaussés sur les 45 derniers mètres.
-- **Une marque tous les 50 m (observé).** De petites bosses traversent le fond des pas 1, 2 et 3, à environ 50, 100, 150 et 200 m du pied des buttes, et aussi à 250 m dans le pas 3. Quatre des 17 bosses détectées ne suivent pas cette règle. Sur 20 000 tirages au hasard, aucun ne s'aligne aussi bien. **Déduit** : ce sont les positions des tireurs.
-- **Rien de tel dans le grand pas.** Le même test n'y trouve aucune régularité.
+- **Deux façons de construire (observé).** Le grand pas est un couloir aplani entre deux talus. Les pas courts sont creusés dans le sol, de plus en plus profondément vers la butte. Leurs bords sont rehaussés sur les 50 derniers mètres environ.
+- **Une marque tous les 50 m (observé).** De petites bosses traversent le fond des pas 1, 2 et 3, à environ 50, 100, 150 et 200 m du pied des buttes, et aussi vers 250 et 295 m dans le pas 3. Trois des 17 bosses détectées ne suivent pas cette règle. Sur 20 000 tirages au hasard, aucun ne s'aligne aussi bien. **Déduit** : ce sont les positions des tireurs.
+- **Rien de tel ailleurs.** Le même test ne trouve aucune régularité dans le grand pas. Les quatre bosses du pas 4, qui n'a pas de butte, ne suivent pas non plus la règle.
 
 ### Les buttes
 
@@ -97,7 +97,7 @@ Le relief donne des formes et des dimensions, **pas de dates**. Rien n'a été v
 
 ![Cartes et photos anciennes](05_cartes_et_photos.png)
 
-- **1889 est une date solide, mais pas prouvée.** Le récit familial, le titre de presse [2] et l'arrivée du régiment concordent. Le titre de presse peut toutefois venir de la même mémoire locale. Une page de randonnée donne 1872 pour les premières tranchées et 1889 pour leur allongement [6], sans dire d'où vient l'information.
+- **1889 est une date probable, mais pas prouvée.** Le récit familial, le titre de presse [2] et l'arrivée du régiment concordent. Le titre de presse peut toutefois venir de la même mémoire locale. Une page de randonnée donne 1872 pour les premières tranchées et 1889 pour leur allongement [6], sans dire d'où vient l'information.
 - **L'épisode de 1970 est cohérent.** Le 1er régiment de chasseurs était bien à Phalsbourg de 1969 à 1976 [5].
 - **Une erreur probable dans le récit.** Il attribue le fort de Mutzig à Frédéric III, qui n'a régné que quelques mois en 1888. Le chantier a commencé en 1893 [7].
 - **« Unique en France » n'est pas vérifié.** Je n'ai pas trouvé d'inventaire qui permette de le dire.
