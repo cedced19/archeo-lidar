@@ -1,6 +1,14 @@
 # Index des sources
 
-Cartes, photos et limites de parcelles utilisées par l'analyse. Les études écrites sont citées dans le [rapport](../RAPPORT.md).
+Études, cartes, photos et limites de parcelles utilisées par l'analyse. Le [rapport](../RAPPORT.md) explique ce que chaque étude apporte.
+
+## Études écrites
+
+| Étude | Fichier | Passage utile | Origine |
+|---|---|---|---|
+| H. Reusch, 1911 | [original](../../../garrebourg/schlossberg_sources/autres_sources/reusch-1911-keltische-siedelungen-in-den-vogesen.pdf), [traduction](../../../garrebourg/schlossberg_sources/autres_sources/reusch-1911-traduction-fr.pdf) | p. 436 ; p. 7 de la traduction | Déjà dans le dossier Garrebourg |
+| M. Toussaint, 1950 | [répertoire](../../../garrebourg/analyse/sources/toussaint-1950-repertoire-archeologique-moselle.pdf) | p. 150 et 156-157 du PDF | Déjà dans le dossier Garrebourg ; [en ligne](https://als.univ-lorraine.fr/wp-content/uploads/bulletin/ALS_1950_1.pdf) |
+| L. Forelle (Inrap), 2017 | [notice](inrap-2017-lutzelbourg-pistes-forestieres.pdf) | p. 1 | [ADLFI](https://journals.openedition.org/adlfi/66599), consulté le 1er janvier 2027. Mention « Tous droits réservés » |
 
 ## Cartes et photos anciennes
 

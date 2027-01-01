@@ -185,7 +185,7 @@ uv run python scripts/visualiser_3d_phalsbourg.py
 Les cartes et photos anciennes sont décrites dans l'[index des sources](sources/index.md).
 
 - H. Reusch, *Keltische Siedelungen in den Vogesen*, 1911, p. 436 ([original](../../garrebourg/schlossberg_sources/autres_sources/reusch-1911-keltische-siedelungen-in-den-vogesen.pdf), [traduction](../../garrebourg/schlossberg_sources/autres_sources/reusch-1911-traduction-fr.pdf), p. 7).
-- M. Toussaint, *Répertoire archéologique du département de la Moselle*, 1950, notices Danne-et-Quatre-Vents, Lutzelbourg et Phalsbourg ([en ligne](https://als.univ-lorraine.fr/wp-content/uploads/bulletin/ALS_1950_1.pdf)).
+- M. Toussaint, *Répertoire archéologique du département de la Moselle*, 1950, notices Danne-et-Quatre-Vents, Lutzelbourg et Phalsbourg, p. 150 et 156-157 du PDF ([copie](../../garrebourg/analyse/sources/toussaint-1950-repertoire-archeologique-moselle.pdf), [en ligne](https://als.univ-lorraine.fr/wp-content/uploads/bulletin/ALS_1950_1.pdf)).
 - G. Giuliato, étude sur les châteaux, avec une notice sur Lutzelbourg, p. 9 à 13 ([en ligne](https://halshs.archives-ouvertes.fr/halshs-03013646v1)).
-- L. Forelle (Inrap), *Lutzelbourg – Pistes forestières 95-96, projet 81, Galgenfeld, rocher du Moulin*, diagnostic de 2017 ([notice](https://journals.openedition.org/adlfi/66599)).
+- L. Forelle (Inrap), *Lutzelbourg – Pistes forestières 95-96, projet 81, Galgenfeld, rocher du Moulin*, diagnostic de 2017 ([copie](sources/inrap-2017-lutzelbourg-pistes-forestieres.pdf), [en ligne](https://journals.openedition.org/adlfi/66599)).
 - Les deux articles à lire sont cités dans la bibliographie de Nüsslein et al. ([en ligne](https://shs.hal.science/halshs-02369535v1), p. 99 et 101 du PDF).
