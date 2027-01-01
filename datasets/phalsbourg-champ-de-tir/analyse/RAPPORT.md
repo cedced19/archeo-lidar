@@ -77,7 +77,7 @@ Le relief donne des formes et des dimensions, **pas de dates**. Rien n'a été v
 | 150 m de long | 246 à 310 m | **Non.** 150 m est peut-être une distance de tir, puisqu'une marque s'y trouve |
 | Un champ de combat de 500 m sur 20 m | 601 m sur 20 m | Largeur oui, longueur non |
 | Un terrain en légère pente, qui évacue l'eau | Fond incliné de 1,5 à 2,7 % vers le sud | Oui |
-| 3 m de glaise sans roche | Fosse de 2,6 m sans rebord rocheux visible | Compatible, non démontré |
+| 3 m de glaise sans roche | Fosse de 2,6 m sans rebord rocheux visible. Mais un banc de roche affleure au champ de tir d'après [1], p. 107 | Incertain |
 | Trois buttes espacées de 25 à 30 m pour les grenades | Trois petites levées entre les pas 3 et 4, espacées de 51 et 28 m | Incertain |
 | Un stand de mitrailleuse aménagé en 1940-1941 | Une butte en U plus récente que les pas 1 et 2 | Ordre compatible, date non prouvée |
 | Un support rond pour la mitrailleuse | Un monticule avec un creux central | Possible, à vérifier |
@@ -106,7 +106,7 @@ Le relief donne des formes et des dimensions, **pas de dates**. Rien n'a été v
 
 ![Autres formes](06_autres_formes.png)
 
-- **Une ancienne clairière (observé)** au sud-ouest, entourée d'un fossé. Elle figure déjà sur la carte d'état-major et reste ouverte sur la photo de 1950-1965.
+- **Une ancienne clairière (observé)** au sud-ouest, entourée d'un fossé. Elle figure déjà sur la carte d'état-major et reste ouverte sur la photo de 1950-1965. **Déduit** : c'est sans doute la « prairie forestière » citée en 1902 au sud-ouest des stands de tir, avec une forte source à son extrémité basse ([1], p. 135).
 - **Trois creux de 20 à 30 m de large (observé)**, profonds de 1 à 2 m. **Supposé** : des mares, des mardelles ou de petites extractions d'argile.
 - **Pas d'indice gallo-romain.** La recherche automatique de tertres utilisée à Garrebourg donne ici 0,7 tertre par hectare, contre environ 8 au Langenbust et au Schladen. Les plus nets appartiennent au champ de tir lui-même.
 
@@ -157,7 +157,7 @@ Les positions E et N des fichiers de réglage sont en mètres depuis le point La
 ## Sources
 
 - **Récits** : Théo Schmidt et Sylvain Lorich, Découverto, [parcours 1](https://decouverto.fr/rando/QBvIOBF) et [parcours 2](https://decouverto.fr/rando/YWmL5g3).
-- **[1]** E. Schumacher, [*Erläuterungen zu Blatt Pfalzburg*](https://doi.org/10.3931/e-rara-146832), Geologische Specialkarte von Elsass-Lothringen, 1902, p. 27. Passage vérifié sur la page numérisée.
+- **[1]** E. Schumacher, [*Erläuterungen zu Blatt Pfalzburg*](https://doi.org/10.3931/e-rara-146832), Geologische Specialkarte von Elsass-Lothringen, 1902, p. 27, 107 et 135. Passages vérifiés sur les pages numérisées et [traduits en français](sources/schumacher-1902-traduction.md).
 - **[4]** [Infanterie-Regiment n° 99](https://de.wikipedia.org/wiki/2._Oberrheinisches_Infanterie-Regiment_Nr._99), Wikipédia en allemand.
 - **[5]** [Phalsbourg](https://fr.wikipedia.org/wiki/Phalsbourg), Wikipédia.
 - **[7]** [Fort de Mutzig](https://structurae.net/fr/ouvrages/fort-de-mutzig), Structurae.

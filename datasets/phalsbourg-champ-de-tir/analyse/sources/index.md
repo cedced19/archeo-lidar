@@ -23,6 +23,8 @@ La couche 1980-1995 est vide à cet endroit.
 
 Traduction : « entre les stands de tir de la garnison de Phalsbourg, dans la forêt de Vilsberg, et l'angle nord-est de la feuille ».
 
+[schumacher-1902-traduction.md](schumacher-1902-traduction.md) : traduction française du paragraphe entier, de celui qui précède et de celui qui suit, avec le texte allemand. Les deux autres mentions des stands de tir (pages 107 et 135) y sont aussi.
+
 ## Photos du site
 
 Dossier [decouverto/](decouverto/) : cinq photos des pages [parcours 1](https://decouverto.fr/rando/QBvIOBF) et [parcours 2](https://decouverto.fr/rando/YWmL5g3) de Découverto. Les pages ne précisent ni l'endroit exact ni la date des prises de vue.
