@@ -8,7 +8,7 @@ maille = 1            # relief au pas de 1 m : les talus ne font que 5 à 8 m de
 [page]
 titre = "Champ de tir de Phalsbourg"
 exposant = 1.0
-depart = { ex = 1.5, mi = 1.5 }       # talus de 2 à 5 m : inutile d'amplifier les petites formes
+depart = { ex = 1, mi = 1, mode = 1, op = 0.8 }       # vraies proportions, couleurs « Creux et bosses », calques à 80 %
 accueil_titre = "Un champ de tir allemand sous la forêt"
 accueil = [
   "Entre Vilsberg et Pfalzweyer, la garnison allemande de Phalsbourg s'entraînait ici au tir, depuis 1889 d'après la mémoire locale. Les talus sont encore debout sous les arbres.",

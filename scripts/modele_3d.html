@@ -99,6 +99,7 @@ const octets = t => Uint8Array.from(atob(t), c => c.charCodeAt(0));
 const Z = new Uint16Array(octets(R.z).buffer), M = new Int8Array(octets(R.m).buffer);
 const L = R.lignes, C = R.colonnes;
 const etat = { ex: 1.5, mi: 4, mode: 0, op: .85, ...PAGE.depart };      // depart : réglages propres à une page
+const DEPART_REEL = etat.ex === 1 && etat.mi === 1;
 
 // --- Hauteurs --------------------------------------------------------------
 function lire(t, e, n) {
@@ -234,7 +235,7 @@ function accueil() {
   $("#fiche").replaceChildren(
     el("h2", { textContent: PAGE.accueil_titre }), ...PAGE.accueil.map(t => el("p", { textContent: t })),
     ...Object.entries(PAGE.genres).map(([g, { long }]) => el("div", {}, el("p", { className: "genre" }, rond(g), long))),
-    el("p", { className: "note", textContent: "Les hauteurs sont exagérées au départ pour rendre les petites formes visibles. Les deux curseurs « Relief » à 1 redonnent les vraies proportions." }),
+    el("p", { className: "note", textContent: DEPART_REEL ? "Le relief est montré à ses vraies proportions. Les deux curseurs « Relief » accentuent les petites formes." : "Les hauteurs sont exagérées au départ pour rendre les petites formes visibles. Les deux curseurs « Relief » à 1 redonnent les vraies proportions." }),
     el("div", { id: "nav" }, el("button", { textContent: "Commencer la visite", onclick: () => ouvrir(0) })));
 }
 function marquer() { [boutons, lignes].forEach(t => t.forEach((b, i) => b.setAttribute("aria-current", i === courant))); demander(); }
@@ -298,7 +299,8 @@ const DEGRADES = [
   ["rgb(26,77,158),rgb(115,173,224),rgb(230,230,222),rgb(237,153,107),rgb(168,41,31)", "Creux, 60 cm", "Bosse, 60 cm"],
   ["rgb(250,242,204),rgb(245,194,117),rgb(222,115,92),rgb(153,56,107),rgb(69,26,89)", "Plat", "45° et plus"],
   ["#444,#eee", "Ombre", "Lumière"]];
-$("#ex").value = etat.ex; $("#mi").value = etat.mi;
+$("#ex").value = etat.ex; $("#mi").value = etat.mi; $("#op").value = Math.round(etat.op * 100);
+$(`input[name=mode][value="${etat.mode}"]`).checked = true;
 function appliquer() {
   const u = matiere.uniforms; u.ex.value = etat.ex; u.mi.value = etat.mi; u.mode.value = etat.mode; u.op.value = etat.op;
   $("#exv").value = "× " + String(etat.ex).replace(".", ","); $("#miv").value = "× " + String(etat.mi).replace(".", ","); $("#opv").value = Math.round(etat.op * 100) + " %";
